@@ -1,0 +1,10 @@
+<?php require_once __DIR__.'/includes/bootstrap.php'; $pageTitle='Ressources & sources'; $activePage=''; require __DIR__.'/includes/header.php'; ?><main id="main-content" class="page-content prose-page"><span class="eyebrow">FoodShare</span><h1 class="page-title"><?= fs_text('Ressources & sources') ?></h1><p class="page-lead"><?= fs_text('Les ressources utilisées dans le projet sont créditées ici. Les visuels sont conservés localement.') ?></p>
+<section><h2><?= fs_text('Technologies utilisées') ?></h2><p>PHP 8+ · PDO · MySQL/MariaDB · HTML5 · CSS3 · JavaScript</p><p><?= fs_text('Sans framework ni dépendance JavaScript ajoutée. Illustrations SVG et monogramme FS dessinés pour FoodShare.') ?></p></section>
+<section><h2><?= fs_text('Polices') ?></h2><p>Poppins · Inter · Noto Sans Arabic · <a href="https://fonts.google.com/" rel="noopener noreferrer">Google Fonts ↗</a></p></section>
+<section><h2><?= fs_text('Crédits des images') ?></h2><div class="resource-grid">
+<a href="https://www.pexels.com/photo/1300972/" rel="noopener noreferrer">Pexels · 1300972 · legumes.jpg ↗</a>
+<a href="https://unsplash.com/photos/lMcRyBx4G50" rel="noopener noreferrer">Ella Olsson · Unsplash · repas.jpg ↗</a>
+<a href="https://www.pexels.com/photo/6995201/" rel="noopener noreferrer">Julia M Cameron · Pexels · hero-sharing-stock.jpg ↗</a>
+<a href="https://unsplash.com/photos/M4mJQPaIjnk" rel="noopener noreferrer">Carl Tronders · Unsplash · hero-farmer.jpg ↗</a>
+<a href="https://images.unsplash.com/photo-1610832958506-aa56368176cf" rel="noopener noreferrer">Unsplash · fruits.jpg ↗</a></div><p><?= fs_text('hero-foodshare.jpg, pains.jpg, laitages.jpg et epicerie.jpg : images générées pour ce projet, selon les crédits déjà présents. Les références détaillées sont conservées dans assets/images/CREDITS.md.') ?></p></section>
+<section><h2><?= fs_text('Pour aller plus loin') ?></h2><p><?= fs_text('Aucune statistique environnementale externe n’est utilisée sur le site. Les ressources pédagogiques supplémentaires restent à sélectionner et à vérifier par l’équipe.') ?></p></section></main><?php require __DIR__.'/includes/footer.php'; ?>

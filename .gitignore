@@ -1,0 +1,8 @@
+# Local editor and development runtime files.
+.env
+.env.local
+*.log
+Thumbs.db
+.DS_Store
+/tests/chrome-profile/
+/tests/tmp/

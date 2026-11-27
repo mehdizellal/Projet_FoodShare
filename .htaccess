@@ -1,0 +1,17 @@
+Options -Indexes
+AddDefaultCharset UTF-8
+
+# Apache / XAMPP : les sources de données et fichiers internes ne sont pas publics.
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(?:config|data|database|tests|includes|Microsoft|\.git|\.codex|\.agents|\.aws)(?:/|$) - [F,L,NC]
+</IfModule>
+<FilesMatch "^(?:\.env(?:\..*)?|README\.md|AGENTS\.md|composer\.(?:json|lock))$">
+    Require all denied
+</FilesMatch>
+
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    Header always set X-Frame-Options "SAMEORIGIN"
+</IfModule>

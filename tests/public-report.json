@@ -1,0 +1,16 @@
+{
+  "origin": "http://127.0.0.1:8089",
+  "checks": [
+    "Home and catalogue are distinct; logo and active navigation work",
+    "Search, category/city filters, empty state, pagination, price and geolocation sorting",
+    "Visitor favourites persist and filter; guest modal and server-side reservation/CSRF restrictions",
+    "Language and theme persist across routes; Arabic RTL; user content remains unchanged",
+    "All 18 FAQ intents match in three languages; chatbot, links and fallback work",
+    "12 public pages in FR/EN/AR at 360px and 1440px: 72 responsive checks",
+    "Additional breakpoints, mobile menu/filters, password strength/visibility/matching, public roles and unconfigured contact",
+    "Internal navigation links work; configuration, translations and SQL remain protected",
+    "No uncaught JavaScript exceptions"
+  ],
+  "javascriptErrors": [],
+  "completed": "2026-11-06T17:19:57.540Z"
+}

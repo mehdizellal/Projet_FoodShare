@@ -1,0 +1,2067 @@
+{
+  "Découvrir les offres": {
+    "fr": "Découvrir les offres",
+    "en": "Explore offers",
+    "ar": "اكتشف العروض"
+  },
+  "Rejoindre FoodShare": {
+    "fr": "Rejoindre FoodShare",
+    "en": "Join FoodShare",
+    "ar": "انضم إلى FoodShare"
+  },
+  "Comment ça marche": {
+    "fr": "Comment ça marche",
+    "en": "How it works",
+    "ar": "كيف تعمل المنصة"
+  },
+  "Le bon réflexe, près de chez vous": {
+    "fr": "Le bon réflexe, près de chez vous",
+    "en": "A good habit, close to home",
+    "ar": "عادة طيبة بالقرب منك"
+  },
+  "Moins de gaspillage.": {
+    "fr": "Moins de gaspillage.",
+    "en": "Less waste.",
+    "ar": "هدر أقل."
+  },
+  "Plus de belles rencontres.": {
+    "fr": "Plus de belles rencontres.",
+    "en": "More meaningful connections.",
+    "ar": "لقاءات أجمل."
+  },
+  "Un panier en trop peut faire toute la différence. Découvrez des aliments à partager et donnez une seconde vie aux bons produits de votre quartier.": {
+    "fr": "Un panier en trop peut faire toute la différence. Découvrez des aliments à partager et donnez une seconde vie aux bons produits de votre quartier.",
+    "en": "One extra basket can make a difference. Discover food to share and give good local produce a second life.",
+    "ar": "سلة إضافية قد تصنع الفارق. اكتشف أطعمة للمشاركة وامنح منتجات حيك الجيدة فرصة ثانية."
+  },
+  "Local & solidaire": {
+    "fr": "Local & solidaire",
+    "en": "Local & caring",
+    "ar": "محلي وتضامني"
+  },
+  "Des dons sans frais": {
+    "fr": "Des dons sans frais",
+    "en": "No fees on donations",
+    "ar": "تبرعات دون رسوم"
+  },
+  "Des produits alimentaires préparés pour être partagés": {
+    "fr": "Des produits alimentaires préparés pour être partagés",
+    "en": "Food prepared for sharing",
+    "ar": "منتجات غذائية جاهزة للمشاركة"
+  },
+  "Chaque aliment compte.": {
+    "fr": "Chaque aliment compte.",
+    "en": "Every bite counts.",
+    "ar": "كل طعام له قيمة."
+  },
+  "Et chaque geste aussi.": {
+    "fr": "Et chaque geste aussi.",
+    "en": "And every act of kindness, too.",
+    "ar": "وكل مبادرة لها قيمة أيضاً."
+  },
+  "Visuel illustratif FoodShare": {
+    "fr": "Visuel illustratif FoodShare",
+    "en": "FoodShare illustration",
+    "ar": "صورة توضيحية لـ FoodShare"
+  },
+  "PARTAGER A DU SENS": {
+    "fr": "PARTAGER A DU SENS",
+    "en": "SHARING MAKES SENSE",
+    "ar": "المشاركة تصنع الفرق"
+  },
+  "Bon pour votre quartier.": {
+    "fr": "Bon pour votre quartier.",
+    "en": "Good for your neighbourhood.",
+    "ar": "خير لحيك."
+  },
+  "Bon pour la planète.": {
+    "fr": "Bon pour la planète.",
+    "en": "Good for the planet.",
+    "ar": "خير للكوكب."
+  },
+  "Bon à partager.": {
+    "fr": "Bon à partager.",
+    "en": "Good to share.",
+    "ar": "خير يستحق المشاركة."
+  },
+  "Un petit geste, une grande idée": {
+    "fr": "Un petit geste, une grande idée",
+    "en": "A small gesture, a great idea",
+    "ar": "خطوة صغيرة وفكرة كبيرة"
+  },
+  "Le partage commence tout près.": {
+    "fr": "Le partage commence tout près.",
+    "en": "Sharing starts close to home.",
+    "ar": "المشاركة تبدأ بالقرب منك."
+  },
+  "Une communauté à construire ensemble": {
+    "fr": "Une communauté à construire ensemble",
+    "en": "A community we build together",
+    "ar": "مجتمع نبنيه معاً"
+  },
+  "Votre prochain panier vous attend peut-être ici.": {
+    "fr": "Votre prochain panier vous attend peut-être ici.",
+    "en": "Your next basket might be waiting here.",
+    "ar": "قد تكون سلتك القادمة بانتظارك هنا."
+  },
+  "Consultez librement les offres. La réservation est réservée aux bénéficiaires connectés.": {
+    "fr": "Consultez librement les offres. La réservation est réservée aux bénéficiaires connectés.",
+    "en": "Browse freely. Reservations are available to signed-in beneficiaries.",
+    "ar": "تصفح العروض بحرية. الحجز متاح للمستفيدين بعد تسجيل الدخول."
+  },
+  "Notre raison d’être": {
+    "fr": "Notre raison d’être",
+    "en": "Why we are here",
+    "ar": "سبب وجودنا"
+  },
+  "FoodShare — Ensemble contre le gaspillage alimentaire": {
+    "fr": "FoodShare — Ensemble contre le gaspillage alimentaire",
+    "en": "FoodShare — Together against food waste",
+    "ar": "FoodShare — معاً ضد هدر الطعام"
+  },
+  "FoodShare met en relation les personnes et établissements disposant de surplus alimentaires avec les bénéficiaires intéressés. Le gaspillage prive des aliments encore bons de leur utilité : le partage local leur offre une seconde chance.": {
+    "fr": "FoodShare met en relation les personnes et établissements disposant de surplus alimentaires avec les bénéficiaires intéressés. Le gaspillage prive des aliments encore bons de leur utilité : le partage local leur offre une seconde chance.",
+    "en": "FoodShare connects people and businesses with surplus food to interested beneficiaries. Waste takes useful food out of circulation; local sharing gives it a second chance.",
+    "ar": "تربط FoodShare الأفراد والمؤسسات التي لديها فائض غذائي بالمستفيدين المهتمين. يهدر التبذير طعاماً ما زال صالحاً؛ وتمنحه المشاركة المحلية فرصة ثانية."
+  },
+  "Le partage alimentaire en illustration": {
+    "fr": "Le partage alimentaire en illustration",
+    "en": "An illustration of food sharing",
+    "ar": "صورة توضيحية لمشاركة الطعام"
+  },
+  "Notre mission": {
+    "fr": "Notre mission",
+    "en": "Our mission",
+    "ar": "مهمتنا"
+  },
+  "Réduire le gaspillage, valoriser les invendus et rapprocher les surplus alimentaires des personnes qui en ont besoin. Chaque partage encourage une consommation responsable et une solidarité locale.": {
+    "fr": "Réduire le gaspillage, valoriser les invendus et rapprocher les surplus alimentaires des personnes qui en ont besoin. Chaque partage encourage une consommation responsable et une solidarité locale.",
+    "en": "Reduce waste, give surplus food a purpose and connect it with people who need it. Every exchange supports responsible consumption and local solidarity.",
+    "ar": "تقليل الهدر وتثمين الفائض الغذائي وربطه بمن يحتاجه. تشجع كل مشاركة الاستهلاك المسؤول والتضامن المحلي."
+  },
+  "Notre vision": {
+    "fr": "Notre vision",
+    "en": "Our vision",
+    "ar": "رؤيتنا"
+  },
+  "Construire une communauté où redistribuer des aliments encore consommables devient un réflexe simple. Une solution numérique locale rend les offres visibles et facilite la rencontre entre donneurs et bénéficiaires.": {
+    "fr": "Construire une communauté où redistribuer des aliments encore consommables devient un réflexe simple. Une solution numérique locale rend les offres visibles et facilite la rencontre entre donneurs et bénéficiaires.",
+    "en": "Build a community where redistributing edible food becomes a simple habit. A local digital platform makes offers visible and connects donors with beneficiaries.",
+    "ar": "بناء مجتمع تصبح فيه إعادة توزيع الطعام الصالح للاستهلاك عادة بسيطة. تُظهر منصة رقمية محلية العروض وتسهّل التواصل بين المتبرعين والمستفيدين."
+  },
+  "Chacun a sa place": {
+    "fr": "Chacun a sa place",
+    "en": "There is a place for everyone",
+    "ar": "مكان للجميع"
+  },
+  "Trois façons de faire la différence": {
+    "fr": "Trois façons de faire la différence",
+    "en": "Three ways to make a difference",
+    "ar": "ثلاث طرق لصنع الفارق"
+  },
+  "Visiteur": {
+    "fr": "Visiteur",
+    "en": "Visitor",
+    "ar": "زائر"
+  },
+  "Découvrez, recherchez et filtrez les offres. Gardez vos favoris dans ce navigateur, puis inscrivez-vous pour réserver.": {
+    "fr": "Découvrez, recherchez et filtrez les offres. Gardez vos favoris dans ce navigateur, puis inscrivez-vous pour réserver.",
+    "en": "Discover, search and filter offers. Save favourites in this browser, then sign up to reserve.",
+    "ar": "اكتشف العروض وابحث فيها وصَفِّها. احفظ مفضلتك في هذا المتصفح ثم أنشئ حساباً للحجز."
+  },
+  "Donneur": {
+    "fr": "Donneur",
+    "en": "Donor",
+    "ar": "متبرع"
+  },
+  "La mission du donneur : présenter les aliments, quantités et créneaux, puis gérer les offres et les réservations. Dans cette version, le compte donneur existe ; son espace de publication reste à développer.": {
+    "fr": "La mission du donneur : présenter les aliments, quantités et créneaux, puis gérer les offres et les réservations. Dans cette version, le compte donneur existe ; son espace de publication reste à développer.",
+    "en": "A donor lists food, quantities and pickup times, then manages offers and reservations. This version supports donor accounts; the publishing workspace is still to be developed.",
+    "ar": "يقدم المتبرع الطعام والكميات ومواعيد الاستلام ويدير العروض والحجوزات. حساب المتبرع متاح في هذه النسخة؛ مساحة النشر ما زالت قيد التطوير."
+  },
+  "Bénéficiaire": {
+    "fr": "Bénéficiaire",
+    "en": "Beneficiary",
+    "ar": "مستفيد"
+  },
+  "Recherchez les offres, réservez avec votre compte, retrouvez vos commandes et récupérez les aliments au créneau prévu.": {
+    "fr": "Recherchez les offres, réservez avec votre compte, retrouvez vos commandes et récupérez les aliments au créneau prévu.",
+    "en": "Search offers, reserve with your account, view your orders and collect food at the agreed time.",
+    "ar": "ابحث عن العروض واحجز بحسابك وتابع طلباتك واستلم الطعام في الموعد المحدد."
+  },
+  "Nos valeurs": {
+    "fr": "Nos valeurs",
+    "en": "Our values",
+    "ar": "قيمنا"
+  },
+  "Solidarité": {
+    "fr": "Solidarité",
+    "en": "Solidarity",
+    "ar": "التضامن"
+  },
+  "Partager avec respect et sans stigmatisation.": {
+    "fr": "Partager avec respect et sans stigmatisation.",
+    "en": "Share respectfully and without stigma.",
+    "ar": "المشاركة باحترام ودون وصم."
+  },
+  "Durabilité": {
+    "fr": "Durabilité",
+    "en": "Sustainability",
+    "ar": "الاستدامة"
+  },
+  "Préserver les ressources en valorisant les surplus.": {
+    "fr": "Préserver les ressources en valorisant les surplus.",
+    "en": "Protect resources by making use of surplus food.",
+    "ar": "حماية الموارد بتثمين الفائض الغذائي."
+  },
+  "Responsabilité": {
+    "fr": "Responsabilité",
+    "en": "Responsibility",
+    "ar": "المسؤولية"
+  },
+  "Respecter les créneaux, la conservation et les informations des offres.": {
+    "fr": "Respecter les créneaux, la conservation et les informations des offres.",
+    "en": "Respect pickup times, food storage and offer details.",
+    "ar": "احترام المواعيد وشروط الحفظ ومعلومات العروض."
+  },
+  "Confiance": {
+    "fr": "Confiance",
+    "en": "Trust",
+    "ar": "الثقة"
+  },
+  "Donner des informations claires et tenir ses engagements.": {
+    "fr": "Donner des informations claires et tenir ses engagements.",
+    "en": "Provide clear information and honour commitments.",
+    "ar": "تقديم معلومات واضحة والوفاء بالالتزامات."
+  },
+  "Un impact à mesurer avec transparence": {
+    "fr": "Un impact à mesurer avec transparence",
+    "en": "Measuring impact transparently",
+    "ar": "قياس الأثر بشفافية"
+  },
+  "Chaque partage a de la valeur.": {
+    "fr": "Chaque partage a de la valeur.",
+    "en": "Every exchange matters.",
+    "ar": "كل مشاركة لها قيمة."
+  },
+  "Aucune statistique d’impact n’est déduite du catalogue de démonstration. Un suivi vérifié sera nécessaire pour publier ces indicateurs.": {
+    "fr": "Aucune statistique d’impact n’est déduite du catalogue de démonstration. Un suivi vérifié sera nécessaire pour publier ces indicateurs.",
+    "en": "No impact statistics are inferred from the demonstration catalogue. Verified tracking is needed before publishing these indicators.",
+    "ar": "لا نستنتج إحصاءات الأثر من كتالوج العرض التجريبي. يلزم تتبع موثوق قبل نشر هذه المؤشرات."
+  },
+  "Découvrez les offres": {
+    "fr": "Découvrez les offres",
+    "en": "Explore offers",
+    "ar": "اكتشف العروض"
+  },
+  "Recherchez un aliment, une ville ou une catégorie. La consultation est ouverte à tous.": {
+    "fr": "Recherchez un aliment, une ville ou une catégorie. La consultation est ouverte à tous.",
+    "en": "Search for food, a city or a category. Everyone can browse.",
+    "ar": "ابحث عن طعام أو مدينة أو فئة. التصفح متاح للجميع."
+  },
+  "Rechercher": {
+    "fr": "Rechercher",
+    "en": "Search",
+    "ar": "بحث"
+  },
+  "Consultez les détails": {
+    "fr": "Consultez les détails",
+    "en": "View the details",
+    "ar": "اطلع على التفاصيل"
+  },
+  "Ouvrez une offre pour consulter sa description, sa catégorie, sa quantité, sa ville et son créneau public.": {
+    "fr": "Ouvrez une offre pour consulter sa description, sa catégorie, sa quantité, sa ville et son créneau public.",
+    "en": "Open an offer to view its description, category, quantity, city and public pickup time.",
+    "ar": "افتح العرض للاطلاع على وصفه وفئته وكميته ومدينته وموعد الاستلام."
+  },
+  "Détail de l’offre": {
+    "fr": "Détail de l’offre",
+    "en": "Offer details",
+    "ar": "تفاصيل العرض"
+  },
+  "Créez votre compte": {
+    "fr": "Créez votre compte",
+    "en": "Create your account",
+    "ar": "أنشئ حسابك"
+  },
+  "Inscrivez-vous ou connectez-vous avec un compte bénéficiaire pour accéder à la réservation.": {
+    "fr": "Inscrivez-vous ou connectez-vous avec un compte bénéficiaire pour accéder à la réservation.",
+    "en": "Sign up or sign in with a beneficiary account to make a reservation.",
+    "ar": "أنشئ حساب مستفيد أو سجل الدخول للحجز."
+  },
+  "Créer un compte": {
+    "fr": "Créer un compte",
+    "en": "Create an account",
+    "ar": "إنشاء حساب"
+  },
+  "Réservez une offre": {
+    "fr": "Réservez une offre",
+    "en": "Reserve an offer",
+    "ar": "احجز عرضاً"
+  },
+  "Une fois connecté comme bénéficiaire, choisissez la quantité disponible et confirmez. Retrouvez ensuite la réservation dans Mes commandes.": {
+    "fr": "Une fois connecté comme bénéficiaire, choisissez la quantité disponible et confirmez. Retrouvez ensuite la réservation dans Mes commandes.",
+    "en": "Once signed in as a beneficiary, choose an available quantity and confirm. View the reservation in My orders.",
+    "ar": "بعد الدخول كمستفيد، اختر الكمية المتاحة وأكد الحجز. يمكنك متابعة الحجز في طلباتي."
+  },
+  "Réserver cette offre": {
+    "fr": "Réserver cette offre",
+    "en": "Reserve this offer",
+    "ar": "احجز هذا العرض"
+  },
+  "Récupérez vos aliments": {
+    "fr": "Récupérez vos aliments",
+    "en": "Collect your food",
+    "ar": "استلم طعامك"
+  },
+  "Présentez votre numéro de réservation au créneau prévu. Respectez les instructions du donneur et utilisez un sac adapté. La confirmation de remise dans l’application reste à développer.": {
+    "fr": "Présentez votre numéro de réservation au créneau prévu. Respectez les instructions du donneur et utilisez un sac adapté. La confirmation de remise dans l’application reste à développer.",
+    "en": "Present your reservation number at the agreed time. Follow the donor instructions and bring a suitable bag. In-app handover confirmation is still to be developed.",
+    "ar": "قدم رقم الحجز في الموعد المحدد واتبع تعليمات المتبرع وأحضر حقيبة مناسبة. تأكيد التسليم داخل التطبيق ما زال قيد التطوير."
+  },
+  "Mes commandes": {
+    "fr": "Mes commandes",
+    "en": "My orders",
+    "ar": "طلباتي"
+  },
+  "Le partage, tout simplement": {
+    "fr": "Le partage, tout simplement",
+    "en": "Sharing, made simple",
+    "ar": "المشاركة بكل بساطة"
+  },
+  "De la découverte au partage, en cinq étapes.": {
+    "fr": "De la découverte au partage, en cinq étapes.",
+    "en": "From discovery to sharing, in five steps.",
+    "ar": "من الاكتشاف إلى المشاركة في خمس خطوات."
+  },
+  "Un guide pour découvrir les offres, créer votre compte et organiser votre retrait.": {
+    "fr": "Un guide pour découvrir les offres, créer votre compte et organiser votre retrait.",
+    "en": "A guide to discovering offers, creating your account and arranging collection.",
+    "ar": "دليل لاكتشاف العروض وإنشاء حسابك وتنظيم الاستلام."
+  },
+  "Démonstration visuelle de l’interface": {
+    "fr": "Démonstration visuelle de l’interface",
+    "en": "Visual interface demonstration",
+    "ar": "عرض توضيحي للواجهة"
+  },
+  "Besoin d’un coup de main ?": {
+    "fr": "Besoin d’un coup de main ?",
+    "en": "Need a hand?",
+    "ar": "هل تحتاج إلى مساعدة؟"
+  },
+  "Les questions fréquentes": {
+    "fr": "Les questions fréquentes",
+    "en": "Frequently asked questions",
+    "ar": "الأسئلة الشائعة"
+  },
+  "Discuter avec FoodShare Assistant": {
+    "fr": "Discuter avec FoodShare Assistant",
+    "en": "Chat with FoodShare Assistant",
+    "ar": "تحدث مع مساعد FoodShare"
+  },
+  "Projet universitaire": {
+    "fr": "Projet universitaire",
+    "en": "University project",
+    "ar": "مشروع جامعي"
+  },
+  "Notre équipe": {
+    "fr": "Notre équipe",
+    "en": "Our team",
+    "ar": "فريقنا"
+  },
+  "Qu’est-ce que FoodShare ?": {
+    "fr": "Qu’est-ce que FoodShare ?",
+    "en": "What is FoodShare?",
+    "ar": "ما هي FoodShare؟"
+  },
+  "FoodShare met en relation les personnes ou établissements ayant des surplus alimentaires et les bénéficiaires intéressés, pour limiter le gaspillage.": {
+    "fr": "FoodShare met en relation les personnes ou établissements ayant des surplus alimentaires et les bénéficiaires intéressés, pour limiter le gaspillage.",
+    "en": "FoodShare connects people and businesses with surplus food to interested beneficiaries to reduce waste.",
+    "ar": "تربط FoodShare الأفراد والمؤسسات التي لديها فائض غذائي بالمستفيدين المهتمين للحد من الهدر."
+  },
+  "Comment fonctionne FoodShare ?": {
+    "fr": "Comment fonctionne FoodShare ?",
+    "en": "How does FoodShare work?",
+    "ar": "كيف تعمل FoodShare؟"
+  },
+  "Découvrez une offre, consultez ses détails, connectez-vous comme bénéficiaire, réservez puis récupérez les aliments au créneau indiqué.": {
+    "fr": "Découvrez une offre, consultez ses détails, connectez-vous comme bénéficiaire, réservez puis récupérez les aliments au créneau indiqué.",
+    "en": "Find an offer, view its details, sign in as a beneficiary, reserve and collect the food at the stated time.",
+    "ar": "اكتشف عرضاً واطلع على تفاصيله ثم سجل الدخول كمستفيد واحجز واستلم الطعام في الموعد المحدد."
+  },
+  "Comment créer un compte ?": {
+    "fr": "Comment créer un compte ?",
+    "en": "How do I create an account?",
+    "ar": "كيف أنشئ حساباً؟"
+  },
+  "Ouvrez Inscription, renseignez vos informations et choisissez un compte bénéficiaire ou donneur. Confirmez votre mot de passe et acceptez les conditions. MySQL doit être configuré.": {
+    "fr": "Ouvrez Inscription, renseignez vos informations et choisissez un compte bénéficiaire ou donneur. Confirmez votre mot de passe et acceptez les conditions. MySQL doit être configuré.",
+    "en": "Open Sign up, enter your details and choose a beneficiary or donor account. Confirm your password and accept the terms. MySQL must be configured.",
+    "ar": "افتح صفحة التسجيل وأدخل معلوماتك واختر حساب مستفيد أو متبرع. أكد كلمة المرور واقبل الشروط. يجب إعداد MySQL."
+  },
+  "Comment se connecter ?": {
+    "fr": "Comment se connecter ?",
+    "en": "How do I sign in?",
+    "ar": "كيف أسجل الدخول؟"
+  },
+  "Ouvrez Connexion et saisissez l’e-mail et le mot de passe de votre compte. La récupération de mot de passe n’est pas disponible dans cette version.": {
+    "fr": "Ouvrez Connexion et saisissez l’e-mail et le mot de passe de votre compte. La récupération de mot de passe n’est pas disponible dans cette version.",
+    "en": "Open Sign in and enter your account email and password. Password recovery is not available in this version.",
+    "ar": "افتح صفحة الدخول وأدخل البريد الإلكتروني وكلمة مرور حسابك. استعادة كلمة المرور غير متاحة في هذه النسخة."
+  },
+  "Comment devenir bénéficiaire ?": {
+    "fr": "Comment devenir bénéficiaire ?",
+    "en": "How do I become a beneficiary?",
+    "ar": "كيف أصبح مستفيداً؟"
+  },
+  "Lors de l’inscription, choisissez Bénéficiaire. Seul ce rôle peut réserver les offres disponibles après connexion.": {
+    "fr": "Lors de l’inscription, choisissez Bénéficiaire. Seul ce rôle peut réserver les offres disponibles après connexion.",
+    "en": "Choose Beneficiary during registration. Only this role can reserve available offers after signing in.",
+    "ar": "اختر مستفيداً عند التسجيل. هذا الدور وحده يمكنه حجز العروض المتاحة بعد الدخول."
+  },
+  "Comment réserver une offre alimentaire ?": {
+    "fr": "Comment réserver une offre alimentaire ?",
+    "en": "How do I reserve food?",
+    "ar": "كيف أحجز عرضاً غذائياً؟"
+  },
+  "Pour réserver une offre, vous devez créer un compte bénéficiaire ou vous connecter. Ouvrez l’offre, choisissez la quantité disponible puis confirmez votre réservation.": {
+    "fr": "Pour réserver une offre, vous devez créer un compte bénéficiaire ou vous connecter. Ouvrez l’offre, choisissez la quantité disponible puis confirmez votre réservation.",
+    "en": "To reserve an offer, create a beneficiary account or sign in. Open the offer, choose an available quantity and confirm your reservation.",
+    "ar": "لحجز عرض، يجب إنشاء حساب مستفيد أو تسجيل الدخول. افتح العرض واختر الكمية المتاحة ثم أكد حجزك."
+  },
+  "Peut-on réserver sans inscription ?": {
+    "fr": "Peut-on réserver sans inscription ?",
+    "en": "Can I reserve without signing up?",
+    "ar": "هل يمكن الحجز دون تسجيل؟"
+  },
+  "Non. Pour réserver une offre, vous devez créer un compte bénéficiaire ou vous connecter. Les visiteurs peuvent consulter, rechercher et garder des favoris locaux.": {
+    "fr": "Non. Pour réserver une offre, vous devez créer un compte bénéficiaire ou vous connecter. Les visiteurs peuvent consulter, rechercher et garder des favoris locaux.",
+    "en": "No. To reserve an offer, create a beneficiary account or sign in. Visitors can browse, search and save local favourites.",
+    "ar": "لا. لحجز عرض، يجب إنشاء حساب مستفيد أو الدخول. يمكن للزوار التصفح والبحث وحفظ المفضلة محلياً."
+  },
+  "Comment ajouter une offre aux favoris ?": {
+    "fr": "Comment ajouter une offre aux favoris ?",
+    "en": "How do I save an offer as a favourite?",
+    "ar": "كيف أضيف عرضاً إلى المفضلة؟"
+  },
+  "Cliquez sur le cœur d’une offre. Le filtre Mes favoris retrouve votre sélection. Sans compte, elle reste dans ce navigateur et peut disparaître si ses données sont effacées. Les favoris d’un compte sont distincts ; aucune fusion automatique n’est effectuée.": {
+    "fr": "Cliquez sur le cœur d’une offre. Le filtre Mes favoris retrouve votre sélection. Sans compte, elle reste dans ce navigateur et peut disparaître si ses données sont effacées. Les favoris d’un compte sont distincts ; aucune fusion automatique n’est effectuée.",
+    "en": "Click the heart on an offer. Use My favourites to view your selection. Without an account, it stays in this browser and may disappear if browser data is cleared. Account favourites are separate; no automatic merge occurs.",
+    "ar": "انقر على القلب في العرض. استخدم مفضلتي لعرض اختيارك. دون حساب، تُحفظ المفضلة في هذا المتصفح وقد تختفي عند مسح بياناته. مفضلة الحساب منفصلة ولا تُدمج تلقائياً."
+  },
+  "Comment trouver des offres proches de chez moi ?": {
+    "fr": "Comment trouver des offres proches de chez moi ?",
+    "en": "How do I find offers near me?",
+    "ar": "كيف أجد عروضاً قريبة مني؟"
+  },
+  "Saisissez une ville ou un code postal. Le tri Proches de moi utilise votre position uniquement avec votre autorisation. Aucune adresse privée de donneur n’est exposée aux visiteurs.": {
+    "fr": "Saisissez une ville ou un code postal. Le tri Proches de moi utilise votre position uniquement avec votre autorisation. Aucune adresse privée de donneur n’est exposée aux visiteurs.",
+    "en": "Enter a city or postal code. The Near me sorting option uses your location only with permission. Visitors cannot see private donor addresses.",
+    "ar": "أدخل مدينة أو رمزاً بريدياً. يستخدم ترتيب الأقرب موقعك بإذنك فقط. لا تُعرض عناوين المتبرعين الخاصة للزوار."
+  },
+  "Comment filtrer les annonces par catégorie ?": {
+    "fr": "Comment filtrer les annonces par catégorie ?",
+    "en": "How do I filter offers by category?",
+    "ar": "كيف أصفي العروض حسب الفئة؟"
+  },
+  "Dans Offres, ouvrez Filtres et choisissez une catégorie. Vous pouvez combiner la ville, la disponibilité et le type de donneur, puis réinitialiser les filtres.": {
+    "fr": "Dans Offres, ouvrez Filtres et choisissez une catégorie. Vous pouvez combiner la ville, la disponibilité et le type de donneur, puis réinitialiser les filtres.",
+    "en": "On Offers, open Filters and choose a category. Combine city, availability and donor type, then reset the filters if needed.",
+    "ar": "في العروض، افتح المرشحات واختر فئة. يمكنك الجمع بين المدينة والتوفر ونوع المتبرع ثم إعادة ضبط المرشحات."
+  },
+  "Comment devenir donneur ?": {
+    "fr": "Comment devenir donneur ?",
+    "en": "How do I become a donor?",
+    "ar": "كيف أصبح متبرعاً؟"
+  },
+  "Choisissez un compte Donneur lors de l’inscription, puis particulier, commerce ou association. L’espace de gestion et de publication des donneurs n’est pas encore développé.": {
+    "fr": "Choisissez un compte Donneur lors de l’inscription, puis particulier, commerce ou association. L’espace de gestion et de publication des donneurs n’est pas encore développé.",
+    "en": "Choose a Donor account at registration, then individual, business or association. The donor management and publishing workspace has not been developed yet.",
+    "ar": "اختر حساب متبرع عند التسجيل ثم فرداً أو مؤسسة تجارية أو جمعية. مساحة إدارة ونشر المتبرعين لم تُطوَّر بعد."
+  },
+  "Comment publier une annonce ?": {
+    "fr": "Comment publier une annonce ?",
+    "en": "How do I publish an offer?",
+    "ar": "كيف أنشر عرضاً؟"
+  },
+  "La publication et la gestion d’annonces ne sont pas disponibles dans cette version. Les comptes donneurs peuvent être créés, mais aucun bouton de publication opérationnel n’est proposé.": {
+    "fr": "La publication et la gestion d’annonces ne sont pas disponibles dans cette version. Les comptes donneurs peuvent être créés, mais aucun bouton de publication opérationnel n’est proposé.",
+    "en": "Publishing and managing offers are not available in this version. Donor accounts can be created, but there is no working publishing action yet.",
+    "ar": "نشر العروض وإدارتها غير متاحين في هذه النسخة. يمكن إنشاء حسابات المتبرعين لكن إجراء النشر لم يُفعَّل بعد."
+  },
+  "Comment récupérer une commande ?": {
+    "fr": "Comment récupérer une commande ?",
+    "en": "How do I collect an order?",
+    "ar": "كيف أستلم طلباً؟"
+  },
+  "Retrouvez le numéro et le créneau dans Mes commandes. Présentez-vous au lieu convenu et suivez les instructions du donneur. La confirmation de remise dans l’application reste à développer.": {
+    "fr": "Retrouvez le numéro et le créneau dans Mes commandes. Présentez-vous au lieu convenu et suivez les instructions du donneur. La confirmation de remise dans l’application reste à développer.",
+    "en": "Find the number and pickup time in My orders. Go to the agreed location and follow the donor instructions. In-app handover confirmation is still to be developed.",
+    "ar": "ستجد الرقم والموعد في طلباتي. اذهب إلى المكان المتفق عليه واتبع تعليمات المتبرع. تأكيد التسليم داخل التطبيق ما زال قيد التطوير."
+  },
+  "Est-ce que FoodShare propose un paiement en ligne ?": {
+    "fr": "Est-ce que FoodShare propose un paiement en ligne ?",
+    "en": "Does FoodShare offer online payment?",
+    "ar": "هل توفر FoodShare الدفع عبر الإنترنت؟"
+  },
+  "FoodShare ne propose aucun paiement en ligne. Les modalités de récupération et, lorsqu’un paiement est autorisé, de règlement sur place sont précisées dans l’offre. Les dons restent gratuits, sans frais obligatoires.": {
+    "fr": "FoodShare ne propose aucun paiement en ligne. Les modalités de récupération et, lorsqu’un paiement est autorisé, de règlement sur place sont précisées dans l’offre. Les dons restent gratuits, sans frais obligatoires.",
+    "en": "FoodShare offers no online payment. Collection details and any permitted on-site payment are stated in the offer. Donations remain free, without mandatory fees.",
+    "ar": "لا توفر FoodShare أي دفع عبر الإنترنت. توضح العروض شروط الاستلام وأي تسوية مسموحة في المكان. تبقى التبرعات مجانية دون رسوم إلزامية."
+  },
+  "Comment contacter l’équipe FoodShare ?": {
+    "fr": "Comment contacter l’équipe FoodShare ?",
+    "en": "How do I contact the FoodShare team?",
+    "ar": "كيف أتواصل مع فريق FoodShare؟"
+  },
+  "Utilisez la page Nous contacter. L’envoi nécessite une adresse destinataire et un transport e-mail configurés. Si ce service est indisponible, la page vous l’indique et aucun envoi n’est annoncé.": {
+    "fr": "Utilisez la page Nous contacter. L’envoi nécessite une adresse destinataire et un transport e-mail configurés. Si ce service est indisponible, la page vous l’indique et aucun envoi n’est annoncé.",
+    "en": "Use the Contact us page. Sending requires a configured recipient address and email transport. If unavailable, the page says so and does not claim a message was sent.",
+    "ar": "استخدم صفحة اتصل بنا. يتطلب الإرسال عنوان مستلم وخدمة بريد مُعدَّين. إذا كانت الخدمة غير متاحة فستوضح الصفحة ذلك ولن تدعي إرسال رسالة."
+  },
+  "Que faire si je rencontre un problème ?": {
+    "fr": "Que faire si je rencontre un problème ?",
+    "en": "What should I do if something goes wrong?",
+    "ar": "ماذا أفعل إذا واجهت مشكلة؟"
+  },
+  "Actualisez la page et consultez État de la plateforme. Vérifiez que MySQL est démarré si le problème concerne un compte ou une réservation. La page Contact précise si l’assistance par e-mail est configurée.": {
+    "fr": "Actualisez la page et consultez État de la plateforme. Vérifiez que MySQL est démarré si le problème concerne un compte ou une réservation. La page Contact précise si l’assistance par e-mail est configurée.",
+    "en": "Reload the page and check Platform status. Make sure MySQL is running for account or reservation issues. The Contact page shows whether email support is configured.",
+    "ar": "أعد تحميل الصفحة وتحقق من حالة المنصة. تأكد من تشغيل MySQL لمشكلات الحساب والحجز. توضح صفحة الاتصال ما إذا كان دعم البريد مُعداً."
+  },
+  "Comment annuler une réservation ?": {
+    "fr": "Comment annuler une réservation ?",
+    "en": "How do I cancel a reservation?",
+    "ar": "كيف ألغي حجزاً؟"
+  },
+  "L’annulation de réservation n’est pas disponible dans cette version. Consultez vos commandes et les informations du donneur déjà communiquées. Le formulaire Contact dépend de la configuration d’envoi.": {
+    "fr": "L’annulation de réservation n’est pas disponible dans cette version. Consultez vos commandes et les informations du donneur déjà communiquées. Le formulaire Contact dépend de la configuration d’envoi.",
+    "en": "Reservation cancellation is not available in this version. Check your orders and any donor information already provided. The Contact form depends on email configuration.",
+    "ar": "إلغاء الحجز غير متاح في هذه النسخة. راجع طلباتك وأي معلومات سبق أن قدمها المتبرع. يعتمد نموذج الاتصال على إعداد البريد."
+  },
+  "Comment modifier mes informations personnelles ?": {
+    "fr": "Comment modifier mes informations personnelles ?",
+    "en": "How do I edit my personal details?",
+    "ar": "كيف أعدل معلوماتي الشخصية؟"
+  },
+  "La modification du profil n’est pas disponible dans cette version. Ne partagez jamais votre mot de passe dans le formulaire Contact.": {
+    "fr": "La modification du profil n’est pas disponible dans cette version. Ne partagez jamais votre mot de passe dans le formulaire Contact.",
+    "en": "Profile editing is not available in this version. Never share your password in the Contact form.",
+    "ar": "تعديل الملف الشخصي غير متاح في هذه النسخة. لا تشارك كلمة مرورك أبداً في نموذج الاتصال."
+  },
+  "Le partage commence avec vous": {
+    "fr": "Le partage commence avec vous",
+    "en": "Sharing starts with you",
+    "ar": "المشاركة تبدأ بك"
+  },
+  "Une seconde vie pour les aliments. Un nouveau lien entre nous.": {
+    "fr": "Une seconde vie pour les aliments. Un nouveau lien entre nous.",
+    "en": "A second life for food. A new connection between us.",
+    "ar": "حياة ثانية للطعام. ورابط جديد بيننا."
+  },
+  "Un geste simple. Une communauté plus forte.": {
+    "fr": "Un geste simple. Une communauté plus forte.",
+    "en": "One simple gesture. A stronger community.",
+    "ar": "مبادرة بسيطة ومجتمع أقوى."
+  },
+  "Heureux de vous retrouver": {
+    "fr": "Heureux de vous retrouver",
+    "en": "Happy to see you again",
+    "ar": "سعداء بعودتك"
+  },
+  "Bon retour sur FoodShare": {
+    "fr": "Bon retour sur FoodShare",
+    "en": "Welcome back to FoodShare",
+    "ar": "مرحباً بعودتك إلى FoodShare"
+  },
+  "Connectez-vous pour retrouver vos favoris et réserver des aliments près de chez vous.": {
+    "fr": "Connectez-vous pour retrouver vos favoris et réserver des aliments près de chez vous.",
+    "en": "Sign in to find your favourites and reserve food near you.",
+    "ar": "سجل الدخول للعثور على مفضلتك وحجز الطعام بالقرب منك."
+  },
+  "Adresse e-mail": {
+    "fr": "Adresse e-mail",
+    "en": "Email address",
+    "ar": "البريد الإلكتروني"
+  },
+  "Mot de passe": {
+    "fr": "Mot de passe",
+    "en": "Password",
+    "ar": "كلمة المرور"
+  },
+  "Afficher": {
+    "fr": "Afficher",
+    "en": "Show",
+    "ar": "إظهار"
+  },
+  "Se connecter": {
+    "fr": "Se connecter",
+    "en": "Sign in",
+    "ar": "تسجيل الدخول"
+  },
+  "Pas encore de compte ?": {
+    "fr": "Pas encore de compte ?",
+    "en": "No account yet?",
+    "ar": "ليس لديك حساب؟"
+  },
+  "Continuer à explorer les offres": {
+    "fr": "Continuer à explorer les offres",
+    "en": "Keep exploring offers",
+    "ar": "متابعة استكشاف العروض"
+  },
+  "Le partage commence ici": {
+    "fr": "Le partage commence ici",
+    "en": "Sharing starts here",
+    "ar": "المشاركة تبدأ هنا"
+  },
+  "Rejoignez FoodShare": {
+    "fr": "Rejoignez FoodShare",
+    "en": "Join FoodShare",
+    "ar": "انضم إلى FoodShare"
+  },
+  "Ensemble, donnons une seconde chance aux bons aliments.": {
+    "fr": "Ensemble, donnons une seconde chance aux bons aliments.",
+    "en": "Together, give good food a second chance.",
+    "ar": "معاً نمنح الطعام الجيد فرصة ثانية."
+  },
+  "Ville": {
+    "fr": "Ville",
+    "en": "City",
+    "ar": "المدينة"
+  },
+  "Téléphone (facultatif)": {
+    "fr": "Téléphone (facultatif)",
+    "en": "Phone (optional)",
+    "ar": "الهاتف (اختياري)"
+  },
+  "Type de compte": {
+    "fr": "Type de compte",
+    "en": "Account type",
+    "ar": "نوع الحساب"
+  },
+  "Bénéficiaire — réserver des aliments": {
+    "fr": "Bénéficiaire — réserver des aliments",
+    "en": "Beneficiary — reserve food",
+    "ar": "مستفيد — حجز الطعام"
+  },
+  "Donneur — particulier, professionnel ou association": {
+    "fr": "Donneur — particulier, professionnel ou association",
+    "en": "Donor — individual, professional or association",
+    "ar": "متبرع — فرد أو مهني أو جمعية"
+  },
+  "Vous représentez": {
+    "fr": "Vous représentez",
+    "en": "You represent",
+    "ar": "أنت تمثل"
+  },
+  "L’espace de publication donneur est encore en développement.": {
+    "fr": "L’espace de publication donneur est encore en développement.",
+    "en": "The donor publishing workspace is still in development.",
+    "ar": "مساحة نشر المتبرعين ما زالت قيد التطوير."
+  },
+  "Entre 10 et 72 octets. Utilisez un mot de passe unique.": {
+    "fr": "Entre 10 et 72 octets. Utilisez un mot de passe unique.",
+    "en": "Between 10 and 72 bytes. Use a unique password.",
+    "ar": "بين 10 و72 بايت. استخدم كلمة مرور فريدة."
+  },
+  "Robustesse du mot de passe": {
+    "fr": "Robustesse du mot de passe",
+    "en": "Password strength",
+    "ar": "قوة كلمة المرور"
+  },
+  "Confirmez le mot de passe": {
+    "fr": "Confirmez le mot de passe",
+    "en": "Confirm password",
+    "ar": "تأكيد كلمة المرور"
+  },
+  "J’accepte les conditions de partage et m’engage à respecter les autres membres.": {
+    "fr": "J’accepte les conditions de partage et m’engage à respecter les autres membres.",
+    "en": "I accept the sharing terms and agree to respect other members.",
+    "ar": "أوافق على شروط المشاركة وألتزم باحترام الأعضاء الآخرين."
+  },
+  "Conditions d’utilisation": {
+    "fr": "Conditions d’utilisation",
+    "en": "Terms of use",
+    "ar": "شروط الاستخدام"
+  },
+  "Confidentialité": {
+    "fr": "Confidentialité",
+    "en": "Privacy",
+    "ar": "الخصوصية"
+  },
+  "Créer mon compte": {
+    "fr": "Créer mon compte",
+    "en": "Create my account",
+    "ar": "إنشاء حسابي"
+  },
+  "Déjà membre ?": {
+    "fr": "Déjà membre ?",
+    "en": "Already a member?",
+    "ar": "لديك حساب؟"
+  },
+  "Projet de texte à valider par l’équipe avant toute utilisation publique. Ce document n’a pas fait l’objet d’une validation juridique.": {
+    "fr": "Projet de texte à valider par l’équipe avant toute utilisation publique. Ce document n’a pas fait l’objet d’une validation juridique.",
+    "en": "Draft for the team to validate before public use. This document has not undergone legal review.",
+    "ar": "مسودة يجب أن يراجعها الفريق قبل الاستخدام العام. لم تخضع هذه الوثيقة لمراجعة قانونية."
+  },
+  "Le service": {
+    "fr": "Le service",
+    "en": "The service",
+    "ar": "الخدمة"
+  },
+  "FoodShare facilite la mise en relation autour de surplus alimentaires. Cette version universitaire permet la consultation, les favoris et les réservations bénéficiaires ; elle ne garantit ni disponibilité permanente ni livraison.": {
+    "fr": "FoodShare facilite la mise en relation autour de surplus alimentaires. Cette version universitaire permet la consultation, les favoris et les réservations bénéficiaires ; elle ne garantit ni disponibilité permanente ni livraison.",
+    "en": "FoodShare connects people around surplus food. This university version supports browsing, favourites and beneficiary reservations; it does not guarantee continuous availability or delivery.",
+    "ar": "تسهل FoodShare التواصل حول الفائض الغذائي. تتيح هذه النسخة الجامعية التصفح والمفضلة وحجوزات المستفيدين؛ ولا تضمن التوفر الدائم أو التوصيل."
+  },
+  "Règles d’utilisation": {
+    "fr": "Règles d’utilisation",
+    "en": "Usage rules",
+    "ar": "قواعد الاستخدام"
+  },
+  "Fournissez des informations exactes, respectez les autres membres et ne partagez pas de contenus trompeurs. Aucun compte administrateur ne peut être créé par inscription publique.": {
+    "fr": "Fournissez des informations exactes, respectez les autres membres et ne partagez pas de contenus trompeurs. Aucun compte administrateur ne peut être créé par inscription publique.",
+    "en": "Provide accurate information, respect other members and avoid misleading content. Public registration cannot create administrator accounts.",
+    "ar": "قدم معلومات دقيقة واحترم الأعضاء وتجنب المحتوى المضلل. لا يسمح التسجيل العام بإنشاء حسابات إدارية."
+  },
+  "Sécurité alimentaire": {
+    "fr": "Sécurité alimentaire",
+    "en": "Food safety",
+    "ar": "سلامة الغذاء"
+  },
+  "Le donneur renseigne les conditions de conservation et les informations utiles. Vérifiez les dates, l’état des aliments et les allergènes auprès du donneur ; respectez les consignes de transport et de conservation. Ne proposez pas d’aliments impropres à la consommation.": {
+    "fr": "Le donneur renseigne les conditions de conservation et les informations utiles. Vérifiez les dates, l’état des aliments et les allergènes auprès du donneur ; respectez les consignes de transport et de conservation. Ne proposez pas d’aliments impropres à la consommation.",
+    "en": "Donors provide storage conditions and useful details. Check dates, food condition and allergens with the donor, and follow transport and storage instructions. Do not offer food unfit for consumption.",
+    "ar": "يوضح المتبرع شروط الحفظ والمعلومات اللازمة. تحقق من التواريخ وحالة الطعام ومسببات الحساسية معه واتبع تعليمات النقل والحفظ. لا تعرض طعاماً غير صالح للاستهلاك."
+  },
+  "Réservation et récupération": {
+    "fr": "Réservation et récupération",
+    "en": "Reservation and collection",
+    "ar": "الحجز والاستلام"
+  },
+  "Un compte bénéficiaire est nécessaire pour réserver. Respectez les quantités et le créneau convenus. Les dons sont gratuits et sans frais obligatoires. Aucun paiement en ligne n’est proposé ; les anciennes offres à prix réduit conservent leurs conditions de règlement sur place.": {
+    "fr": "Un compte bénéficiaire est nécessaire pour réserver. Respectez les quantités et le créneau convenus. Les dons sont gratuits et sans frais obligatoires. Aucun paiement en ligne n’est proposé ; les anciennes offres à prix réduit conservent leurs conditions de règlement sur place.",
+    "en": "A beneficiary account is required to reserve. Respect agreed quantities and pickup times. Donations are free, with no mandatory fees. There is no online payment; existing reduced-price offers keep their on-site payment terms.",
+    "ar": "يلزم حساب مستفيد للحجز. احترم الكميات والمواعيد المتفق عليها. التبرعات مجانية دون رسوم إلزامية. لا يوجد دفع عبر الإنترنت؛ وتحتفظ العروض المخفضة الموجودة بشروط التسوية في المكان."
+  },
+  "Données personnelles": {
+    "fr": "Données personnelles",
+    "en": "Personal data",
+    "ar": "البيانات الشخصية"
+  },
+  "Les données de compte servent à l’authentification et au suivi des réservations. Consultez la page Confidentialité pour connaître les données enregistrées et les éléments restant à définir avant une mise en production.": {
+    "fr": "Les données de compte servent à l’authentification et au suivi des réservations. Consultez la page Confidentialité pour connaître les données enregistrées et les éléments restant à définir avant une mise en production.",
+    "en": "Account data supports authentication and reservation tracking. See Privacy for stored data and details that must be defined before production.",
+    "ar": "تستخدم بيانات الحساب للمصادقة وتتبع الحجوزات. راجع الخصوصية لمعرفة البيانات المسجلة والمعلومات الواجب تحديدها قبل الإطلاق."
+  },
+  "Les informations enregistrées": {
+    "fr": "Les informations enregistrées",
+    "en": "Information stored",
+    "ar": "المعلومات المسجلة"
+  },
+  "Le compte contient le nom, le prénom, l’e-mail, le rôle et un mot de passe haché. Après la migration du profil, la ville et le téléphone facultatif peuvent aussi être enregistrés. Les réservations et favoris authentifiés sont liés au compte.": {
+    "fr": "Le compte contient le nom, le prénom, l’e-mail, le rôle et un mot de passe haché. Après la migration du profil, la ville et le téléphone facultatif peuvent aussi être enregistrés. Les réservations et favoris authentifiés sont liés au compte.",
+    "en": "Accounts store name, email, role and a hashed password. After the profile migration, city and optional phone can also be stored. Reservations and authenticated favourites are linked to the account.",
+    "ar": "يحتوي الحساب على الاسم والبريد والدور وكلمة مرور مجزأة. بعد ترحيل الملف الشخصي يمكن حفظ المدينة والهاتف الاختياري. ترتبط الحجوزات ومفضلة المستخدم المسجل بالحساب."
+  },
+  "Préférences du navigateur": {
+    "fr": "Préférences du navigateur",
+    "en": "Browser preferences",
+    "ar": "تفضيلات المتصفح"
+  },
+  "Un cookie de session protège la connexion et les formulaires. La langue est conservée dans la session et un cookie. Le thème et les favoris visiteurs utilisent le stockage local. Effacer ces données réinitialise ces préférences et peut supprimer les favoris locaux.": {
+    "fr": "Un cookie de session protège la connexion et les formulaires. La langue est conservée dans la session et un cookie. Le thème et les favoris visiteurs utilisent le stockage local. Effacer ces données réinitialise ces préférences et peut supprimer les favoris locaux.",
+    "en": "A session cookie protects sign-in and forms. Language is stored in the session and a cookie. Theme and visitor favourites use local storage. Clearing this data resets preferences and may remove local favourites.",
+    "ar": "يحمي ملف ارتباط الجلسة الدخول والنماذج. تُحفظ اللغة في الجلسة وملف ارتباط. يستخدم المظهر ومفضلة الزوار التخزين المحلي. يؤدي مسح البيانات إلى إعادة التفضيلات وقد يحذف المفضلة المحلية."
+  },
+  "Services et ressources externes": {
+    "fr": "Services et ressources externes",
+    "en": "External services and resources",
+    "ar": "الخدمات والموارد الخارجية"
+  },
+  "Le chatbot utilise uniquement une FAQ locale et n’envoie pas vos questions à un service d’intelligence artificielle. Les images sont locales. Les polices peuvent être chargées depuis Google Fonts ; des polices système prennent le relais hors connexion. La géolocalisation est facultative et utilisée dans le navigateur pour le tri.": {
+    "fr": "Le chatbot utilise uniquement une FAQ locale et n’envoie pas vos questions à un service d’intelligence artificielle. Les images sont locales. Les polices peuvent être chargées depuis Google Fonts ; des polices système prennent le relais hors connexion. La géolocalisation est facultative et utilisée dans le navigateur pour le tri.",
+    "en": "The chatbot uses a local FAQ and does not send questions to an AI service. Images are local. Fonts may load from Google Fonts; system fonts are used offline. Geolocation is optional and used in the browser for sorting.",
+    "ar": "يستخدم المساعد أسئلة محلية ولا يرسل أسئلتك إلى خدمة ذكاء اصطناعي. الصور محلية. قد تُحمّل الخطوط من Google Fonts مع بدائل نظام دون اتصال. الموقع اختياري ويستخدم في المتصفح للترتيب."
+  },
+  "À compléter avant publication": {
+    "fr": "À compléter avant publication",
+    "en": "Complete before publication",
+    "ar": "يستكمل قبل النشر"
+  },
+  "L’équipe doit renseigner le responsable du service, un contact vérifié, les durées de conservation, la procédure de demande concernant les données et les informations d’hébergement. Cette politique est un brouillon universitaire à valider.": {
+    "fr": "L’équipe doit renseigner le responsable du service, un contact vérifié, les durées de conservation, la procédure de demande concernant les données et les informations d’hébergement. Cette politique est un brouillon universitaire à valider.",
+    "en": "The team must provide the service owner, a verified contact, retention periods, the data request procedure and hosting details. This policy is a university draft to validate.",
+    "ar": "يجب على الفريق تحديد مسؤول الخدمة ووسيلة اتصال موثوقة ومدد الاحتفاظ وإجراء طلبات البيانات ومعلومات الاستضافة. هذه السياسة مسودة جامعية للمراجعة."
+  },
+  "Les ressources utilisées dans le projet sont créditées ici. Les visuels sont conservés localement.": {
+    "fr": "Les ressources utilisées dans le projet sont créditées ici. Les visuels sont conservés localement.",
+    "en": "Resources used in this project are credited here. Visual assets are stored locally.",
+    "ar": "تُذكر هنا موارد المشروع ومصادرها. تُحفظ الصور محلياً."
+  },
+  "Technologies utilisées": {
+    "fr": "Technologies utilisées",
+    "en": "Technologies used",
+    "ar": "التقنيات المستخدمة"
+  },
+  "Sans framework ni dépendance JavaScript ajoutée. Illustrations SVG et monogramme FS dessinés pour FoodShare.": {
+    "fr": "Sans framework ni dépendance JavaScript ajoutée. Illustrations SVG et monogramme FS dessinés pour FoodShare.",
+    "en": "No framework or added JavaScript dependency. SVG illustrations and the FS monogram were drawn for FoodShare.",
+    "ar": "دون إطار عمل أو اعتماد JavaScript إضافي. رُسمت صور SVG ورمز FS خصيصاً لـ FoodShare."
+  },
+  "Polices": {
+    "fr": "Polices",
+    "en": "Fonts",
+    "ar": "الخطوط"
+  },
+  "Crédits des images": {
+    "fr": "Crédits des images",
+    "en": "Image credits",
+    "ar": "مصادر الصور"
+  },
+  "hero-foodshare.jpg, pains.jpg, laitages.jpg et epicerie.jpg : images générées pour ce projet, selon les crédits déjà présents. Les références détaillées sont conservées dans assets/images/CREDITS.md.": {
+    "fr": "hero-foodshare.jpg, pains.jpg, laitages.jpg et epicerie.jpg : images générées pour ce projet, selon les crédits déjà présents. Les références détaillées sont conservées dans assets/images/CREDITS.md.",
+    "en": "hero-foodshare.jpg, pains.jpg, laitages.jpg and epicerie.jpg: images generated for this project, according to its existing credits. Detailed references are kept in assets/images/CREDITS.md.",
+    "ar": "hero-foodshare.jpg وpains.jpg وlaitages.jpg وepicerie.jpg: صور مولدة للمشروع وفق مصادره الموجودة. تُحفظ التفاصيل في assets/images/CREDITS.md."
+  },
+  "Pour aller plus loin": {
+    "fr": "Pour aller plus loin",
+    "en": "Further reading",
+    "ar": "للمزيد"
+  },
+  "Aucune statistique environnementale externe n’est utilisée sur le site. Les ressources pédagogiques supplémentaires restent à sélectionner et à vérifier par l’équipe.": {
+    "fr": "Aucune statistique environnementale externe n’est utilisée sur le site. Les ressources pédagogiques supplémentaires restent à sélectionner et à vérifier par l’équipe.",
+    "en": "No external environmental statistics are used on this site. The team still needs to select and verify additional learning resources.",
+    "ar": "لا يستخدم الموقع إحصاءات بيئية خارجية. ما زال على الفريق اختيار موارد تعليمية إضافية والتحقق منها."
+  },
+  "État de développement et vérifications effectuées à l’ouverture de cette page. Aucun historique de disponibilité ni surveillance continue.": {
+    "fr": "État de développement et vérifications effectuées à l’ouverture de cette page. Aucun historique de disponibilité ni surveillance continue.",
+    "en": "Development status and checks performed when this page opens. No uptime history or continuous monitoring.",
+    "ar": "حالة التطوير والفحوص عند فتح هذه الصفحة. لا يوجد سجل توفر أو مراقبة مستمرة."
+  },
+  "Accueil": {
+    "fr": "Accueil",
+    "en": "Home",
+    "ar": "الرئيسية"
+  },
+  "Offres": {
+    "fr": "Offres",
+    "en": "Offers",
+    "ar": "العروض"
+  },
+  "À propos": {
+    "fr": "À propos",
+    "en": "About",
+    "ar": "من نحن"
+  },
+  "Connexion": {
+    "fr": "Connexion",
+    "en": "Sign in",
+    "ar": "الدخول"
+  },
+  "Inscription": {
+    "fr": "Inscription",
+    "en": "Sign up",
+    "ar": "التسجيل"
+  },
+  "Déconnexion": {
+    "fr": "Déconnexion",
+    "en": "Sign out",
+    "ar": "الخروج"
+  },
+  "Langue": {
+    "fr": "Langue",
+    "en": "Language",
+    "ar": "اللغة"
+  },
+  "Changer de thème": {
+    "fr": "Changer de thème",
+    "en": "Toggle theme",
+    "ar": "تغيير المظهر"
+  },
+  "Navigation principale": {
+    "fr": "Navigation principale",
+    "en": "Main navigation",
+    "ar": "التنقل الرئيسي"
+  },
+  "Ouvrir le menu": {
+    "fr": "Ouvrir le menu",
+    "en": "Open menu",
+    "ar": "فتح القائمة"
+  },
+  "Aller au contenu": {
+    "fr": "Aller au contenu",
+    "en": "Skip to content",
+    "ar": "الانتقال إلى المحتوى"
+  },
+  "FoodShare, accueil": {
+    "fr": "FoodShare, accueil",
+    "en": "FoodShare home",
+    "ar": "الرئيسية FoodShare"
+  },
+  "Moins de gaspillage, plus de partage": {
+    "fr": "Moins de gaspillage, plus de partage",
+    "en": "Less waste, more sharing",
+    "ar": "هدر أقل ومشاركة أكثر"
+  },
+  "Parcourez les aliments disponibles et filtrez par ville ou catégorie.": {
+    "fr": "Parcourez les aliments disponibles et filtrez par ville ou catégorie.",
+    "en": "Browse available food and filter by city or category.",
+    "ar": "تصفح الطعام المتاح وصَفِّه حسب المدينة أو الفئة."
+  },
+  "Un compte bénéficiaire vous permet de réserver les offres disponibles.": {
+    "fr": "Un compte bénéficiaire vous permet de réserver les offres disponibles.",
+    "en": "A beneficiary account lets you reserve available offers.",
+    "ar": "يتيح لك حساب المستفيد حجز العروض المتاحة."
+  },
+  "Récupérez et partagez": {
+    "fr": "Récupérez et partagez",
+    "en": "Collect and share",
+    "ar": "استلم وشارك"
+  },
+  "Retrouvez le donneur au créneau prévu, avec un sac adapté.": {
+    "fr": "Retrouvez le donneur au créneau prévu, avec un sac adapté.",
+    "en": "Meet the donor at the agreed time, with a suitable bag.",
+    "ar": "قابل المتبرع في الموعد المحدد مع حقيبة مناسبة."
+  },
+  "Un projet, une équipe": {
+    "fr": "Un projet, une équipe",
+    "en": "One project, one team",
+    "ar": "مشروع واحد وفريق واحد"
+  },
+  "Les visages du partage": {
+    "fr": "Les visages du partage",
+    "en": "The people behind sharing",
+    "ar": "وجوه المشاركة"
+  },
+  "Les identités, rôles et photos seront complétés par les quatre membres du projet.": {
+    "fr": "Les identités, rôles et photos seront complétés par les quatre membres du projet.",
+    "en": "The four project members will complete their identities, roles and photos.",
+    "ar": "سيستكمل أعضاء المشروع الأربعة بيانات الهوية والأدوار والصور."
+  },
+  "Informations à compléter": {
+    "fr": "Informations à compléter",
+    "en": "Details to be completed",
+    "ar": "معلومات للاستكمال"
+  },
+  "Profil professionnel": {
+    "fr": "Profil professionnel",
+    "en": "Professional profile",
+    "ar": "الملف المهني"
+  },
+  "Moi": {
+    "fr": "Moi",
+    "en": "Me",
+    "ar": "أنا"
+  },
+  "Quatrième membre": {
+    "fr": "Quatrième membre",
+    "en": "Fourth member",
+    "ar": "العضو الرابع"
+  },
+  "Aliments sauvés": {
+    "fr": "Aliments sauvés",
+    "en": "Food saved",
+    "ar": "أطعمة تم إنقاذها"
+  },
+  "Repas redistribués": {
+    "fr": "Repas redistribués",
+    "en": "Meals redistributed",
+    "ar": "وجبات أعيد توزيعها"
+  },
+  "Donneurs participants": {
+    "fr": "Donneurs participants",
+    "en": "Participating donors",
+    "ar": "المتبرعون المشاركون"
+  },
+  "Impact environnemental": {
+    "fr": "Impact environnemental",
+    "en": "Environmental impact",
+    "ar": "الأثر البيئي"
+  },
+  "Non mesuré dans cette version": {
+    "fr": "Non mesuré dans cette version",
+    "en": "Not measured in this version",
+    "ar": "غير مقاس في هذه النسخة"
+  },
+  "Explorer FoodShare": {
+    "fr": "Explorer FoodShare",
+    "en": "Explore FoodShare",
+    "ar": "استكشف FoodShare"
+  },
+  "Aide & informations": {
+    "fr": "Aide & informations",
+    "en": "Help & information",
+    "ar": "المساعدة والمعلومات"
+  },
+  "Nous contacter": {
+    "fr": "Nous contacter",
+    "en": "Contact us",
+    "ar": "اتصل بنا"
+  },
+  "FAQ": {
+    "fr": "FAQ",
+    "en": "FAQ",
+    "ar": "أسئلة شائعة"
+  },
+  "Ressources & sources": {
+    "fr": "Ressources & sources",
+    "en": "Resources & sources",
+    "ar": "الموارد والمصادر"
+  },
+  "État de la plateforme": {
+    "fr": "État de la plateforme",
+    "en": "Platform status",
+    "ar": "حالة المنصة"
+  },
+  "Retour en haut": {
+    "fr": "Retour en haut",
+    "en": "Back to top",
+    "ar": "العودة إلى الأعلى"
+  },
+  "Chaque aliment mérite une seconde chance.": {
+    "fr": "Chaque aliment mérite une seconde chance.",
+    "en": "Every food item deserves a second chance.",
+    "ar": "كل طعام يستحق فرصة ثانية."
+  },
+  "FoodShare rapproche ceux qui partagent et ceux qui en ont besoin.": {
+    "fr": "FoodShare rapproche ceux qui partagent et ceux qui en ont besoin.",
+    "en": "FoodShare connects those who share with those who need it.",
+    "ar": "تربط FoodShare من يشارك بمن يحتاج."
+  },
+  "Ensemble, réduisons le gaspillage alimentaire au quotidien.": {
+    "fr": "Ensemble, réduisons le gaspillage alimentaire au quotidien.",
+    "en": "Together, reduce food waste every day.",
+    "ar": "معاً نحد من هدر الطعام كل يوم."
+  },
+  "Construisons une communauté plus solidaire et durable.": {
+    "fr": "Construisons une communauté plus solidaire et durable.",
+    "en": "Let us build a more caring, sustainable community.",
+    "ar": "لنبنِ مجتمعاً أكثر تضامناً واستدامة."
+  },
+  "Filtres": {
+    "fr": "Filtres",
+    "en": "Filters",
+    "ar": "المرشحات"
+  },
+  "Filtrer les offres": {
+    "fr": "Filtrer les offres",
+    "en": "Filter offers",
+    "ar": "تصفية العروض"
+  },
+  "Réinitialiser": {
+    "fr": "Réinitialiser",
+    "en": "Reset",
+    "ar": "إعادة الضبط"
+  },
+  "Catégories": {
+    "fr": "Catégories",
+    "en": "Categories",
+    "ar": "الفئات"
+  },
+  "Toutes les catégories": {
+    "fr": "Toutes les catégories",
+    "en": "All categories",
+    "ar": "جميع الفئات"
+  },
+  "Toutes": {
+    "fr": "Toutes",
+    "en": "All",
+    "ar": "الكل"
+  },
+  "Plats préparés": {
+    "fr": "Plats préparés",
+    "en": "Prepared meals",
+    "ar": "وجبات جاهزة"
+  },
+  "Boulangerie": {
+    "fr": "Boulangerie",
+    "en": "Bakery",
+    "ar": "مخبوزات"
+  },
+  "Fruits & légumes": {
+    "fr": "Fruits & légumes",
+    "en": "Fruit & vegetables",
+    "ar": "فواكه وخضروات"
+  },
+  "Produits laitiers": {
+    "fr": "Produits laitiers",
+    "en": "Dairy products",
+    "ar": "منتجات الألبان"
+  },
+  "Boissons": {
+    "fr": "Boissons",
+    "en": "Drinks",
+    "ar": "مشروبات"
+  },
+  "Conserves": {
+    "fr": "Conserves",
+    "en": "Canned food",
+    "ar": "معلبات"
+  },
+  "Produits secs": {
+    "fr": "Produits secs",
+    "en": "Dry goods",
+    "ar": "مواد جافة"
+  },
+  "Autres": {
+    "fr": "Autres",
+    "en": "Other",
+    "ar": "أخرى"
+  },
+  "Viandes & poissons": {
+    "fr": "Viandes & poissons",
+    "en": "Meat & fish",
+    "ar": "لحوم وأسماك"
+  },
+  "Épicerie": {
+    "fr": "Épicerie",
+    "en": "Groceries",
+    "ar": "بقالة"
+  },
+  "Disponibilité": {
+    "fr": "Disponibilité",
+    "en": "Availability",
+    "ar": "التوفر"
+  },
+  "Aujourd’hui": {
+    "fr": "Aujourd’hui",
+    "en": "Today",
+    "ar": "اليوم"
+  },
+  "Aujourd'hui": {
+    "fr": "Aujourd'hui",
+    "en": "Today",
+    "ar": "اليوم"
+  },
+  "Demain": {
+    "fr": "Demain",
+    "en": "Tomorrow",
+    "ar": "غداً"
+  },
+  "Cette semaine": {
+    "fr": "Cette semaine",
+    "en": "This week",
+    "ar": "هذا الأسبوع"
+  },
+  "Lieu": {
+    "fr": "Lieu",
+    "en": "Location",
+    "ar": "المكان"
+  },
+  "Ville ou code postal": {
+    "fr": "Ville ou code postal",
+    "en": "City or postal code",
+    "ar": "المدينة أو الرمز البريدي"
+  },
+  "Filtrer par ville ou code postal": {
+    "fr": "Filtrer par ville ou code postal",
+    "en": "Filter by city or postal code",
+    "ar": "التصفية بالمدينة أو الرمز البريدي"
+  },
+  "Type d’offreur": {
+    "fr": "Type d’offreur",
+    "en": "Donor type",
+    "ar": "نوع المتبرع"
+  },
+  "Commerçants": {
+    "fr": "Commerçants",
+    "en": "Businesses",
+    "ar": "التجار"
+  },
+  "Associations": {
+    "fr": "Associations",
+    "en": "Associations",
+    "ar": "الجمعيات"
+  },
+  "Particuliers": {
+    "fr": "Particuliers",
+    "en": "Individuals",
+    "ar": "الأفراد"
+  },
+  "Mes favoris": {
+    "fr": "Mes favoris",
+    "en": "My favourites",
+    "ar": "مفضلتي"
+  },
+  "Sans compte, les favoris restent dans ce navigateur.": {
+    "fr": "Sans compte, les favoris restent dans ce navigateur.",
+    "en": "Without an account, favourites stay in this browser.",
+    "ar": "دون حساب، تبقى المفضلة في هذا المتصفح."
+  },
+  "Aperçu : toutes les dates affichées.": {
+    "fr": "Aperçu : toutes les dates affichées.",
+    "en": "Preview: all dates shown.",
+    "ar": "معاينة: كل التواريخ معروضة."
+  },
+  "Rechercher une offre (ex. pain, fruits, repas...)": {
+    "fr": "Rechercher une offre (ex. pain, fruits, repas...)",
+    "en": "Search for food (bread, fruit, meals...)",
+    "ar": "ابحث عن طعام (خبز، فاكهة، وجبات...)"
+  },
+  "Rechercher un produit ou un mot-clé": {
+    "fr": "Rechercher un produit ou un mot-clé",
+    "en": "Search for a product or keyword",
+    "ar": "البحث عن منتج أو كلمة مفتاحية"
+  },
+  "Trier par": {
+    "fr": "Trier par",
+    "en": "Sort by",
+    "ar": "ترتيب حسب"
+  },
+  "Plus récentes": {
+    "fr": "Plus récentes",
+    "en": "Newest",
+    "ar": "الأحدث"
+  },
+  "Plus anciennes": {
+    "fr": "Plus anciennes",
+    "en": "Oldest",
+    "ar": "الأقدم"
+  },
+  "Prix croissant": {
+    "fr": "Prix croissant",
+    "en": "Price: low to high",
+    "ar": "السعر تصاعدياً"
+  },
+  "Prix décroissant": {
+    "fr": "Prix décroissant",
+    "en": "Price: high to low",
+    "ar": "السعر تنازلياً"
+  },
+  "Proches de moi": {
+    "fr": "Proches de moi",
+    "en": "Near me",
+    "ar": "الأقرب إلي"
+  },
+  "offres disponibles": {
+    "fr": "offres disponibles",
+    "en": "available offers",
+    "ar": "عروض متاحة"
+  },
+  "offre disponible": {
+    "fr": "offre disponible",
+    "en": "available offer",
+    "ar": "عرض متاح"
+  },
+  "Gratuit": {
+    "fr": "Gratuit",
+    "en": "Free",
+    "ar": "مجاني"
+  },
+  "disponible(s)": {
+    "fr": "disponible(s)",
+    "en": "available",
+    "ar": "متاح"
+  },
+  "Quantité": {
+    "fr": "Quantité",
+    "en": "Quantity",
+    "ar": "الكمية"
+  },
+  "Réservé aux bénéficiaires connectés": {
+    "fr": "Réservé aux bénéficiaires connectés",
+    "en": "For signed-in beneficiaries",
+    "ar": "للمستفيدين المسجلين"
+  },
+  "Commande après connexion": {
+    "fr": "Commande après connexion",
+    "en": "Reserve after signing in",
+    "ar": "احجز بعد الدخول"
+  },
+  "Connectez-vous pour en bénéficier": {
+    "fr": "Connectez-vous pour en bénéficier",
+    "en": "Sign in to benefit",
+    "ar": "سجل الدخول للاستفادة"
+  },
+  "Connectez-vous pour passer commande": {
+    "fr": "Connectez-vous pour passer commande",
+    "en": "Sign in to reserve",
+    "ar": "سجل الدخول للحجز"
+  },
+  "Découvrir cette offre": {
+    "fr": "Découvrir cette offre",
+    "en": "View this offer",
+    "ar": "اطلع على هذا العرض"
+  },
+  "Réservez, puis récupérez sur place": {
+    "fr": "Réservez, puis récupérez sur place",
+    "en": "Reserve, then collect on site",
+    "ar": "احجز ثم استلم في المكان"
+  },
+  "Vous devez vous connecter ou créer un compte bénéficiaire pour réserver cette offre.": {
+    "fr": "Vous devez vous connecter ou créer un compte bénéficiaire pour réserver cette offre.",
+    "en": "You must sign in or create a beneficiary account to reserve this offer.",
+    "ar": "يجب تسجيل الدخول أو إنشاء حساب مستفيد لحجز هذا العرض."
+  },
+  "La réservation est accessible aux comptes bénéficiaires. Votre compte vous permet de consulter les offres et de les enregistrer dans vos favoris.": {
+    "fr": "La réservation est accessible aux comptes bénéficiaires. Votre compte vous permet de consulter les offres et de les enregistrer dans vos favoris.",
+    "en": "Reservations require a beneficiary account. Your account can browse offers and save favourites.",
+    "ar": "الحجز متاح لحسابات المستفيدين. يمكنك تصفح العروض وحفظ المفضلة بحسابك."
+  },
+  "Cette offre n’est plus disponible.": {
+    "fr": "Cette offre n’est plus disponible.",
+    "en": "This offer is no longer available.",
+    "ar": "هذا العرض لم يعد متاحاً."
+  },
+  "Don gratuit, sans frais obligatoires. Aucun paiement en ligne.": {
+    "fr": "Don gratuit, sans frais obligatoires. Aucun paiement en ligne.",
+    "en": "Free donation with no mandatory fees. No online payment.",
+    "ar": "تبرع مجاني دون رسوم إلزامية. لا يوجد دفع عبر الإنترنت."
+  },
+  "Aucun paiement en ligne. Les conditions de règlement sur place sont précisées dans l’offre.": {
+    "fr": "Aucun paiement en ligne. Les conditions de règlement sur place sont précisées dans l’offre.",
+    "en": "No online payment. On-site payment terms are stated in the offer.",
+    "ar": "لا يوجد دفع عبر الإنترنت. توضح شروط التسوية في المكان داخل العرض."
+  },
+  "Don gratuit": {
+    "fr": "Don gratuit",
+    "en": "Free donation",
+    "ar": "تبرع مجاني"
+  },
+  "Règlement sur place": {
+    "fr": "Règlement sur place",
+    "en": "On-site payment",
+    "ar": "تسوية في المكان"
+  },
+  "Fermer": {
+    "fr": "Fermer",
+    "en": "Close",
+    "ar": "إغلاق"
+  },
+  "Date à confirmer": {
+    "fr": "Date à confirmer",
+    "en": "Date to be confirmed",
+    "ar": "التاريخ غير مؤكد"
+  },
+  "Ajouter aux favoris": {
+    "fr": "Ajouter aux favoris",
+    "en": "Add to favourites",
+    "ar": "إضافة إلى المفضلة"
+  },
+  "Retirer des favoris": {
+    "fr": "Retirer des favoris",
+    "en": "Remove from favourites",
+    "ar": "إزالة من المفضلة"
+  },
+  "cette offre": {
+    "fr": "cette offre",
+    "en": "this offer",
+    "ar": "هذا العرض"
+  },
+  "Page": {
+    "fr": "Page",
+    "en": "Page",
+    "ar": "صفحة"
+  },
+  "Page précédente": {
+    "fr": "Page précédente",
+    "en": "Previous page",
+    "ar": "الصفحة السابقة"
+  },
+  "Page suivante": {
+    "fr": "Page suivante",
+    "en": "Next page",
+    "ar": "الصفحة التالية"
+  },
+  "Aucune offre ne correspond à votre recherche": {
+    "fr": "Aucune offre ne correspond à votre recherche",
+    "en": "No offers match your search",
+    "ar": "لا توجد عروض تطابق بحثك"
+  },
+  "Essayez une autre ville ou réinitialisez vos filtres pour découvrir les offres disponibles.": {
+    "fr": "Essayez une autre ville ou réinitialisez vos filtres pour découvrir les offres disponibles.",
+    "en": "Try another city or reset filters to find available offers.",
+    "ar": "جرب مدينة أخرى أو أعد ضبط المرشحات لاكتشاف العروض المتاحة."
+  },
+  "Réinitialiser les filtres": {
+    "fr": "Réinitialiser les filtres",
+    "en": "Reset filters",
+    "ar": "إعادة ضبط المرشحات"
+  },
+  "Offre ajoutée à vos favoris.": {
+    "fr": "Offre ajoutée à vos favoris.",
+    "en": "Offer added to favourites.",
+    "ar": "تمت إضافة العرض إلى المفضلة."
+  },
+  "Offre retirée de vos favoris.": {
+    "fr": "Offre retirée de vos favoris.",
+    "en": "Offer removed from favourites.",
+    "ar": "تمت إزالة العرض من المفضلة."
+  },
+  "Impossible de modifier vos favoris.": {
+    "fr": "Impossible de modifier vos favoris.",
+    "en": "Unable to update favourites.",
+    "ar": "تعذر تعديل المفضلة."
+  },
+  "Connexion interrompue. Vos favoris n’ont pas été modifiés.": {
+    "fr": "Connexion interrompue. Vos favoris n’ont pas été modifiés.",
+    "en": "Connection interrupted. Your favourites were not changed.",
+    "ar": "انقطع الاتصال. لم يتم تعديل مفضلتك."
+  },
+  "Catalogue de démonstration : ces offres illustrent le fonctionnement du projet.": {
+    "fr": "Catalogue de démonstration : ces offres illustrent le fonctionnement du projet.",
+    "en": "Demonstration catalogue: these offers illustrate how the project works.",
+    "ar": "كتالوج تجريبي: توضح هذه العروض طريقة عمل المشروع."
+  },
+  "Données enregistrées en base : elles peuvent inclure le jeu de démonstration.": {
+    "fr": "Données enregistrées en base : elles peuvent inclure le jeu de démonstration.",
+    "en": "Database records: these may include demonstration data.",
+    "ar": "بيانات قاعدة البيانات: قد تتضمن بيانات تجريبية."
+  },
+  "Ouvrir l’assistant": {
+    "fr": "Ouvrir l’assistant",
+    "en": "Open assistant",
+    "ar": "فتح المساعد"
+  },
+  "Guide local · réponses issues de la FAQ": {
+    "fr": "Guide local · réponses issues de la FAQ",
+    "en": "Local guide · answers from the FAQ",
+    "ar": "دليل محلي · إجابات من الأسئلة الشائعة"
+  },
+  "Questions suggérées": {
+    "fr": "Questions suggérées",
+    "en": "Suggested questions",
+    "ar": "أسئلة مقترحة"
+  },
+  "Votre question": {
+    "fr": "Votre question",
+    "en": "Your question",
+    "ar": "سؤالك"
+  },
+  "Posez votre question…": {
+    "fr": "Posez votre question…",
+    "en": "Ask your question…",
+    "ar": "اطرح سؤالك…"
+  },
+  "Envoyer": {
+    "fr": "Envoyer",
+    "en": "Send",
+    "ar": "إرسال"
+  },
+  "Ouvrir la page": {
+    "fr": "Ouvrir la page",
+    "en": "Open page",
+    "ar": "فتح الصفحة"
+  },
+  "Bonjour 👋 ! Bienvenue sur FoodShare. Je suis votre assistant et je peux vous aider à comprendre le fonctionnement de notre plateforme. Comment puis-je vous aider ?": {
+    "fr": "Bonjour 👋 ! Bienvenue sur FoodShare. Je suis votre assistant et je peux vous aider à comprendre le fonctionnement de notre plateforme. Comment puis-je vous aider ?",
+    "en": "Hello 👋! Welcome to FoodShare. I am your assistant and can help you understand how our platform works. How can I help?",
+    "ar": "مرحباً 👋! أهلاً بك في FoodShare. أنا مساعدك ويمكنني مساعدتك على فهم طريقة عمل منصتنا. كيف يمكنني مساعدتك؟"
+  },
+  "Je n’ai pas reconnu cette question. Essayez une question suggérée ou consultez la FAQ.": {
+    "fr": "Je n’ai pas reconnu cette question. Essayez une question suggérée ou consultez la FAQ.",
+    "en": "I did not recognise that question. Try a suggested question or check the FAQ.",
+    "ar": "لم أتعرف على هذا السؤال. جرب سؤالاً مقترحاً أو راجع الأسئلة الشائعة."
+  },
+  "Heureux de vous revoir ! Ensemble, donnons une seconde vie aux aliments.": {
+    "fr": "Heureux de vous revoir ! Ensemble, donnons une seconde vie aux aliments.",
+    "en": "Happy to see you again! Together, give food a second life.",
+    "ar": "سعداء بعودتك! معاً نمنح الطعام حياة ثانية."
+  },
+  "Rejoignez FoodShare et participez à un monde avec moins de gaspillage et plus de partage.": {
+    "fr": "Rejoignez FoodShare et participez à un monde avec moins de gaspillage et plus de partage.",
+    "en": "Join FoodShare and help build a world with less waste and more sharing.",
+    "ar": "انضم إلى FoodShare وشارك في بناء عالم بهدر أقل ومشاركة أكثر."
+  },
+  "Prénom": {
+    "fr": "Prénom",
+    "en": "First name",
+    "ar": "الاسم الأول"
+  },
+  "Nom": {
+    "fr": "Nom",
+    "en": "Last name",
+    "ar": "الاسم العائلي"
+  },
+  "Un particulier": {
+    "fr": "Un particulier",
+    "en": "An individual",
+    "ar": "فرد"
+  },
+  "Un commerce ou un restaurant": {
+    "fr": "Un commerce ou un restaurant",
+    "en": "A business or restaurant",
+    "ar": "متجر أو مطعم"
+  },
+  "Une association": {
+    "fr": "Une association",
+    "en": "An association",
+    "ar": "جمعية"
+  },
+  "Ville et téléphone seront disponibles après la migration du profil. Vous pouvez créer votre compte sans ces champs.": {
+    "fr": "Ville et téléphone seront disponibles après la migration du profil. Vous pouvez créer votre compte sans ces champs.",
+    "en": "City and phone will be available after the profile migration. You can create an account without them.",
+    "ar": "ستتاح المدينة والهاتف بعد ترحيل الملف الشخصي. يمكنك إنشاء حساب دونهما."
+  },
+  "Masquer": {
+    "fr": "Masquer",
+    "en": "Hide",
+    "ar": "إخفاء"
+  },
+  "Très faible": {
+    "fr": "Très faible",
+    "en": "Very weak",
+    "ar": "ضعيفة جداً"
+  },
+  "Faible": {
+    "fr": "Faible",
+    "en": "Weak",
+    "ar": "ضعيفة"
+  },
+  "Moyen": {
+    "fr": "Moyen",
+    "en": "Fair",
+    "ar": "متوسطة"
+  },
+  "Bon": {
+    "fr": "Bon",
+    "en": "Good",
+    "ar": "جيدة"
+  },
+  "Fort": {
+    "fr": "Fort",
+    "en": "Strong",
+    "ar": "قوية"
+  },
+  "Traitement en cours…": {
+    "fr": "Traitement en cours…",
+    "en": "Processing…",
+    "ar": "جارٍ المعالجة…"
+  },
+  "Votre session a expiré. Réessayez.": {
+    "fr": "Votre session a expiré. Réessayez.",
+    "en": "Your session expired. Try again.",
+    "ar": "انتهت جلستك. حاول مجدداً."
+  },
+  "Saisissez une adresse e-mail valide.": {
+    "fr": "Saisissez une adresse e-mail valide.",
+    "en": "Enter a valid email address.",
+    "ar": "أدخل بريداً إلكترونياً صالحاً."
+  },
+  "Saisissez votre mot de passe.": {
+    "fr": "Saisissez votre mot de passe.",
+    "en": "Enter your password.",
+    "ar": "أدخل كلمة المرور."
+  },
+  "Trop de tentatives. Patientez une minute avant de réessayer.": {
+    "fr": "Trop de tentatives. Patientez une minute avant de réessayer.",
+    "en": "Too many attempts. Wait one minute before trying again.",
+    "ar": "محاولات كثيرة. انتظر دقيقة قبل المحاولة مجدداً."
+  },
+  "Adresse e-mail ou mot de passe incorrect.": {
+    "fr": "Adresse e-mail ou mot de passe incorrect.",
+    "en": "Incorrect email or password.",
+    "ar": "البريد الإلكتروني أو كلمة المرور غير صحيحة."
+  },
+  "Choisissez un mot de passe entre 10 et 72 caractères.": {
+    "fr": "Choisissez un mot de passe entre 10 et 72 caractères.",
+    "en": "Choose a password between 10 and 72 bytes.",
+    "ar": "اختر كلمة مرور بين 10 و72 بايت."
+  },
+  "Les deux mots de passe ne correspondent pas.": {
+    "fr": "Les deux mots de passe ne correspondent pas.",
+    "en": "The passwords do not match.",
+    "ar": "كلمتا المرور غير متطابقتين."
+  },
+  "Choisissez un type de compte valide.": {
+    "fr": "Choisissez un type de compte valide.",
+    "en": "Choose a valid account type.",
+    "ar": "اختر نوع حساب صالحاً."
+  },
+  "Choisissez un type d’offreur valide.": {
+    "fr": "Choisissez un type d’offreur valide.",
+    "en": "Choose a valid donor type.",
+    "ar": "اختر نوع متبرع صالحاً."
+  },
+  "Acceptez les conditions de partage pour continuer.": {
+    "fr": "Acceptez les conditions de partage pour continuer.",
+    "en": "Accept the sharing terms to continue.",
+    "ar": "اقبل شروط المشاركة للمتابعة."
+  },
+  "Cette adresse e-mail est déjà utilisée. Connectez-vous ou choisissez une autre adresse.": {
+    "fr": "Cette adresse e-mail est déjà utilisée. Connectez-vous ou choisissez une autre adresse.",
+    "en": "This email is already in use. Sign in or choose another address.",
+    "ar": "هذا البريد مستخدم بالفعل. سجل الدخول أو اختر عنواناً آخر."
+  },
+  "Le compte n’a pas pu être créé. Réessayez dans quelques instants.": {
+    "fr": "Le compte n’a pas pu être créé. Réessayez dans quelques instants.",
+    "en": "The account could not be created. Try again shortly.",
+    "ar": "تعذر إنشاء الحساب. حاول بعد قليل."
+  },
+  "Votre compte a été créé. Bienvenue dans la communauté FoodShare !": {
+    "fr": "Votre compte a été créé. Bienvenue dans la communauté FoodShare !",
+    "en": "Your account was created. Welcome to the FoodShare community!",
+    "ar": "تم إنشاء حسابك. مرحباً بك في مجتمع FoodShare!"
+  },
+  "La ville ne doit pas dépasser 100 caractères.": {
+    "fr": "La ville ne doit pas dépasser 100 caractères.",
+    "en": "City must not exceed 100 characters.",
+    "ar": "يجب ألا تتجاوز المدينة 100 حرف."
+  },
+  "Saisissez un numéro de téléphone valide.": {
+    "fr": "Saisissez un numéro de téléphone valide.",
+    "en": "Enter a valid phone number.",
+    "ar": "أدخل رقم هاتف صالحاً."
+  },
+  "Le stockage du profil nécessite la migration SQL.": {
+    "fr": "Le stockage du profil nécessite la migration SQL.",
+    "en": "Profile storage requires the SQL migration.",
+    "ar": "يتطلب حفظ الملف الشخصي ترحيل SQL."
+  },
+  "Le catalogue de démonstration est disponible. Pour créer un compte, se connecter ou réserver, démarrez MySQL, importez database/foodshare.sql puis renseignez config/database.php.": {
+    "fr": "Le catalogue de démonstration est disponible. Pour créer un compte, se connecter ou réserver, démarrez MySQL, importez database/foodshare.sql puis renseignez config/database.php.",
+    "en": "The demonstration catalogue is available. To create an account, sign in or reserve, start MySQL, import database/foodshare.sql and configure config/database.php.",
+    "ar": "الكتالوج التجريبي متاح. لإنشاء حساب أو الدخول أو الحجز، شغل MySQL واستورد database/foodshare.sql واضبط config/database.php."
+  },
+  "L’envoi des messages n’est pas configuré. Aucun message n’a été envoyé.": {
+    "fr": "L’envoi des messages n’est pas configuré. Aucun message n’a été envoyé.",
+    "en": "Message sending is not configured. No message has been sent.",
+    "ar": "إرسال الرسائل غير مُعدّ. لم تُرسل أي رسالة."
+  },
+  "Une question sur FoodShare ? Commencez par la FAQ ou utilisez ce formulaire si l’envoi est configuré.": {
+    "fr": "Une question sur FoodShare ? Commencez par la FAQ ou utilisez ce formulaire si l’envoi est configuré.",
+    "en": "A question about FoodShare? Start with the FAQ or use this form if sending is configured.",
+    "ar": "لديك سؤال عن FoodShare؟ ابدأ بالأسئلة الشائعة أو استخدم النموذج إذا كان الإرسال مُعداً."
+  },
+  "Ne communiquez jamais votre mot de passe ou des données sensibles dans un message.": {
+    "fr": "Ne communiquez jamais votre mot de passe ou des données sensibles dans un message.",
+    "en": "Never share your password or sensitive data in a message.",
+    "ar": "لا تشارك كلمة المرور أو بيانات حساسة في رسالة."
+  },
+  "Sujet": {
+    "fr": "Sujet",
+    "en": "Subject",
+    "ar": "الموضوع"
+  },
+  "Message": {
+    "fr": "Message",
+    "en": "Message",
+    "ar": "الرسالة"
+  },
+  "Saisissez un nom entre 2 et 100 caractères.": {
+    "fr": "Saisissez un nom entre 2 et 100 caractères.",
+    "en": "Enter a name between 2 and 100 characters.",
+    "ar": "أدخل اسماً بين حرفين و100 حرف."
+  },
+  "Saisissez un sujet entre 3 et 150 caractères.": {
+    "fr": "Saisissez un sujet entre 3 et 150 caractères.",
+    "en": "Enter a subject between 3 and 150 characters.",
+    "ar": "أدخل موضوعاً بين 3 و150 حرفاً."
+  },
+  "Saisissez un message entre 10 et 5000 caractères.": {
+    "fr": "Saisissez un message entre 10 et 5000 caractères.",
+    "en": "Enter a message between 10 and 5000 characters.",
+    "ar": "أدخل رسالة بين 10 و5000 حرف."
+  },
+  "Le formulaire n’a pas pu être envoyé.": {
+    "fr": "Le formulaire n’a pas pu être envoyé.",
+    "en": "The form could not be sent.",
+    "ar": "تعذر إرسال النموذج."
+  },
+  "Patientez une minute avant un nouvel envoi.": {
+    "fr": "Patientez une minute avant un nouvel envoi.",
+    "en": "Wait a minute before sending again.",
+    "ar": "انتظر دقيقة قبل الإرسال مجدداً."
+  },
+  "Le serveur de messagerie a accepté votre message. Sa livraison ne peut pas être garantie.": {
+    "fr": "Le serveur de messagerie a accepté votre message. Sa livraison ne peut pas être garantie.",
+    "en": "The mail server accepted your message. Delivery cannot be guaranteed.",
+    "ar": "قبل خادم البريد رسالتك. لا يمكن ضمان وصولها."
+  },
+  "Le serveur de messagerie a refusé le message. Aucun envoi n’est confirmé.": {
+    "fr": "Le serveur de messagerie a refusé le message. Aucun envoi n’est confirmé.",
+    "en": "The mail server rejected the message. Sending is not confirmed.",
+    "ar": "رفض خادم البريد الرسالة. لم يُؤكد أي إرسال."
+  },
+  "Catalogue, recherche et favoris visiteurs": {
+    "fr": "Catalogue, recherche et favoris visiteurs",
+    "en": "Catalogue, search and visitor favourites",
+    "ar": "الكتالوج والبحث ومفضلة الزوار"
+  },
+  "Langues, thèmes et FAQ locale": {
+    "fr": "Langues, thèmes et FAQ locale",
+    "en": "Languages, themes and local FAQ",
+    "ar": "اللغات والمظاهر والأسئلة المحلية"
+  },
+  "Comptes et réservations": {
+    "fr": "Comptes et réservations",
+    "en": "Accounts and reservations",
+    "ar": "الحسابات والحجوزات"
+  },
+  "Connexion vérifiée": {
+    "fr": "Connexion vérifiée",
+    "en": "Connection verified",
+    "ar": "اتصال متحقق منه"
+  },
+  "Configuration requise": {
+    "fr": "Configuration requise",
+    "en": "Configuration required",
+    "ar": "إعداد مطلوب"
+  },
+  "Ville et téléphone du profil": {
+    "fr": "Ville et téléphone du profil",
+    "en": "Profile city and phone",
+    "ar": "مدينة وهاتف الملف الشخصي"
+  },
+  "Migration détectée": {
+    "fr": "Migration détectée",
+    "en": "Migration detected",
+    "ar": "تم اكتشاف الترحيل"
+  },
+  "Migration requise": {
+    "fr": "Migration requise",
+    "en": "Migration required",
+    "ar": "ترحيل مطلوب"
+  },
+  "Envoi du formulaire Contact": {
+    "fr": "Envoi du formulaire Contact",
+    "en": "Contact form sending",
+    "ar": "إرسال نموذج الاتصال"
+  },
+  "Configuré, livraison non vérifiée": {
+    "fr": "Configuré, livraison non vérifiée",
+    "en": "Configured, delivery unverified",
+    "ar": "مُعدّ، الوصول غير متحقق منه"
+  },
+  "Publication et gestion donneur": {
+    "fr": "Publication et gestion donneur",
+    "en": "Donor publishing and management",
+    "ar": "نشر وإدارة المتبرع"
+  },
+  "Annulation et modification de profil": {
+    "fr": "Annulation et modification de profil",
+    "en": "Cancellation and profile editing",
+    "ar": "الإلغاء وتعديل الملف الشخصي"
+  },
+  "Confirmation de récupération": {
+    "fr": "Confirmation de récupération",
+    "en": "Collection confirmation",
+    "ar": "تأكيد الاستلام"
+  },
+  "Administration et modération": {
+    "fr": "Administration et modération",
+    "en": "Administration and moderation",
+    "ar": "الإدارة والإشراف"
+  },
+  "À développer": {
+    "fr": "À développer",
+    "en": "To be developed",
+    "ar": "للتطوير"
+  },
+  "Disponible": {
+    "fr": "Disponible",
+    "en": "Available",
+    "ar": "متاح"
+  },
+  "Paiement en ligne": {
+    "fr": "Paiement en ligne",
+    "en": "Online payment",
+    "ar": "الدفع عبر الإنترنت"
+  },
+  "Non prévu": {
+    "fr": "Non prévu",
+    "en": "Not planned",
+    "ar": "غير مقرر"
+  },
+  "Pas de paiement en ligne": {
+    "fr": "Pas de paiement en ligne",
+    "en": "No online payment",
+    "ar": "لا يوجد دفع عبر الإنترنت"
+  },
+  "Les dons restent gratuits": {
+    "fr": "Les dons restent gratuits",
+    "en": "Donations remain free",
+    "ar": "التبرعات تبقى مجانية"
+  },
+  "Les dons sont gratuits, sans frais obligatoires. Les anciennes offres à prix réduit conservent leurs conditions de règlement sur place. Aucun paiement en ligne.": {
+    "fr": "Les dons sont gratuits, sans frais obligatoires. Les anciennes offres à prix réduit conservent leurs conditions de règlement sur place. Aucun paiement en ligne.",
+    "en": "Donations are free, without mandatory fees. Existing reduced-price offers keep their on-site payment terms. No online payment.",
+    "ar": "التبرعات مجانية دون رسوم إلزامية. تحتفظ العروض المخفضة الموجودة بشروط التسوية في المكان. لا دفع عبر الإنترنت."
+  },
+  "En savoir plus": {
+    "fr": "En savoir plus",
+    "en": "Learn more",
+    "ar": "اعرف المزيد"
+  },
+  "Voir plus": {
+    "fr": "Voir plus",
+    "en": "See more",
+    "ar": "عرض المزيد"
+  },
+  "Comment ça marche ?": {
+    "fr": "Comment ça marche ?",
+    "en": "How does it work?",
+    "ar": "كيف تعمل المنصة؟"
+  },
+  "À propos de FoodShare": {
+    "fr": "À propos de FoodShare",
+    "en": "About FoodShare",
+    "ar": "عن FoodShare"
+  },
+  "Les offres près de chez vous": {
+    "fr": "Les offres près de chez vous",
+    "en": "Offers near you",
+    "ar": "عروض بالقرب منك"
+  },
+  "Votre espace solidaire": {
+    "fr": "Votre espace solidaire",
+    "en": "Your community space",
+    "ar": "مساحتك التضامنية"
+  },
+  "Vos prochaines découvertes vous attendent": {
+    "fr": "Vos prochaines découvertes vous attendent",
+    "en": "Your next discoveries are waiting",
+    "ar": "اكتشافاتك القادمة بانتظارك"
+  },
+  "Vous n’avez pas encore réservé d’offre. Un panier à partager est peut-être tout près !": {
+    "fr": "Vous n’avez pas encore réservé d’offre. Un panier à partager est peut-être tout près !",
+    "en": "You have not reserved an offer yet. A basket to share may be nearby!",
+    "ar": "لم تحجز عرضاً بعد. قد تكون هناك سلة للمشاركة بالقرب منك!"
+  },
+  "Retrouvez vos réservations et leurs créneaux de retrait. Aucun paiement en ligne : le règlement éventuel se fait auprès de l’offreur.": {
+    "fr": "Retrouvez vos réservations et leurs créneaux de retrait. Aucun paiement en ligne : le règlement éventuel se fait auprès de l’offreur.",
+    "en": "Find your reservations and pickup times. No online payment: any payment is made directly to the donor.",
+    "ar": "اطلع على حجوزاتك ومواعيد الاستلام. لا يوجد دفع عبر الإنترنت؛ تتم أي تسوية مباشرة مع المتبرع."
+  },
+  "Présentez le numéro de réservation à l’offreur au créneau indiqué. Prévoyez un sac adapté au transport des aliments.": {
+    "fr": "Présentez le numéro de réservation à l’offreur au créneau indiqué. Prévoyez un sac adapté au transport des aliments.",
+    "en": "Show your reservation number to the donor at the indicated time. Bring a bag suitable for food transport.",
+    "ar": "قدم رقم الحجز للمتبرع في الموعد المحدد. أحضر حقيبة مناسبة لنقل الطعام."
+  },
+  "Réservation n°": {
+    "fr": "Réservation n°",
+    "en": "Reservation no.",
+    "ar": "رقم الحجز"
+  },
+  "Offreur :": {
+    "fr": "Offreur :",
+    "en": "Donor:",
+    "ar": "المتبرع:"
+  },
+  "· Quantité :": {
+    "fr": "· Quantité :",
+    "en": "· Quantity:",
+    "ar": "· الكمية:"
+  },
+  "← Revenir aux offres": {
+    "fr": "← Revenir aux offres",
+    "en": "← Back to offers",
+    "ar": "← العودة للعروض"
+  },
+  "Se déconnecter": {
+    "fr": "Se déconnecter",
+    "en": "Sign out",
+    "ar": "تسجيل الخروج"
+  },
+  "Confirmer la déconnexion": {
+    "fr": "Confirmer la déconnexion",
+    "en": "Confirm sign out",
+    "ar": "تأكيد الخروج"
+  },
+  "Vous pourrez continuer à consulter toutes les offres.": {
+    "fr": "Vous pourrez continuer à consulter toutes les offres.",
+    "en": "You can continue browsing all offers.",
+    "ar": "يمكنك متابعة تصفح جميع العروض."
+  },
+  "Vous êtes déconnecté. À bientôt sur FoodShare !": {
+    "fr": "Vous êtes déconnecté. À bientôt sur FoodShare !",
+    "en": "You are signed out. See you soon on FoodShare!",
+    "ar": "تم تسجيل خروجك. إلى اللقاء على FoodShare!"
+  },
+  "Connectez-vous pour retrouver vos réservations.": {
+    "fr": "Connectez-vous pour retrouver vos réservations.",
+    "en": "Sign in to view your reservations.",
+    "ar": "سجل الدخول لعرض حجوزاتك."
+  },
+  "Réservation en cours…": {
+    "fr": "Réservation en cours…",
+    "en": "Reserving…",
+    "ar": "جارٍ الحجز…"
+  },
+  "La réservation n’a pas pu être enregistrée.": {
+    "fr": "La réservation n’a pas pu être enregistrée.",
+    "en": "The reservation could not be saved.",
+    "ar": "تعذر حفظ الحجز."
+  },
+  "Votre réservation est confirmée. Retrouvez-la dans votre compte.": {
+    "fr": "Votre réservation est confirmée. Retrouvez-la dans votre compte.",
+    "en": "Your reservation is confirmed. Find it in your account.",
+    "ar": "تم تأكيد حجزك. ستجده في حسابك."
+  },
+  "Réservation confirmée": {
+    "fr": "Réservation confirmée",
+    "en": "Reservation confirmed",
+    "ar": "تم تأكيد الحجز"
+  },
+  "Voir mes commandes": {
+    "fr": "Voir mes commandes",
+    "en": "View my orders",
+    "ar": "عرض طلباتي"
+  },
+  "Connexion interrompue. Réessayez dans un instant.": {
+    "fr": "Connexion interrompue. Réessayez dans un instant.",
+    "en": "Connection interrupted. Try again shortly.",
+    "ar": "انقطع الاتصال. حاول بعد قليل."
+  },
+  "Une erreur est survenue. Réessayez.": {
+    "fr": "Une erreur est survenue. Réessayez.",
+    "en": "An error occurred. Try again.",
+    "ar": "حدث خطأ. حاول مجدداً."
+  },
+  "La géolocalisation n’est pas disponible dans ce navigateur. Recherchez une ville pour trouver une offre proche.": {
+    "fr": "La géolocalisation n’est pas disponible dans ce navigateur. Recherchez une ville pour trouver une offre proche.",
+    "en": "Geolocation is not available in this browser. Search a city to find nearby offers.",
+    "ar": "تحديد الموقع غير متاح في هذا المتصفح. ابحث بمدينة للعثور على عروض قريبة."
+  },
+  "Autorisez votre position pour afficher les offres les plus proches.": {
+    "fr": "Autorisez votre position pour afficher les offres les plus proches.",
+    "en": "Allow location access to show the nearest offers.",
+    "ar": "اسمح بالوصول إلى موقعك لعرض أقرب العروض."
+  },
+  "Les offres sont triées selon votre position.": {
+    "fr": "Les offres sont triées selon votre position.",
+    "en": "Offers are sorted by your location.",
+    "ar": "تم ترتيب العروض حسب موقعك."
+  },
+  "Votre position n’a pas pu être obtenue. Vous pouvez rechercher une ville ou un code postal.": {
+    "fr": "Votre position n’a pas pu être obtenue. Vous pouvez rechercher une ville ou un code postal.",
+    "en": "Your location could not be obtained. Search by city or postal code.",
+    "ar": "تعذر الحصول على موقعك. يمكنك البحث بمدينة أو رمز بريدي."
+  },
+  "Envoyez votre réservation depuis une offre.": {
+    "fr": "Envoyez votre réservation depuis une offre.",
+    "en": "Send your reservation from an offer.",
+    "ar": "أرسل الحجز من أحد العروض."
+  },
+  "Votre session a expiré. Actualisez la page avant de réserver.": {
+    "fr": "Votre session a expiré. Actualisez la page avant de réserver.",
+    "en": "Your session expired. Reload before reserving.",
+    "ar": "انتهت جلستك. أعد تحميل الصفحة قبل الحجز."
+  },
+  "Connectez-vous avec un compte bénéficiaire pour réserver.": {
+    "fr": "Connectez-vous avec un compte bénéficiaire pour réserver.",
+    "en": "Sign in with a beneficiary account to reserve.",
+    "ar": "سجل الدخول بحساب مستفيد للحجز."
+  },
+  "Connectez-vous avec un compte bénéficiaire pour réserver une offre.": {
+    "fr": "Connectez-vous avec un compte bénéficiaire pour réserver une offre.",
+    "en": "Sign in with a beneficiary account to reserve an offer.",
+    "ar": "سجل الدخول بحساب مستفيد لحجز عرض."
+  },
+  "Les commandes sont réservées aux comptes bénéficiaires.": {
+    "fr": "Les commandes sont réservées aux comptes bénéficiaires.",
+    "en": "Orders are restricted to beneficiary accounts.",
+    "ar": "الطلبات مخصصة لحسابات المستفيدين."
+  },
+  "Choisissez une offre et une quantité entre 1 et 99.": {
+    "fr": "Choisissez une offre et une quantité entre 1 et 99.",
+    "en": "Choose an offer and a quantity between 1 and 99.",
+    "ar": "اختر عرضاً وكمية بين 1 و99."
+  },
+  "La quantité demandée n’est plus disponible.": {
+    "fr": "La quantité demandée n’est plus disponible.",
+    "en": "The requested quantity is no longer available.",
+    "ar": "الكمية المطلوبة لم تعد متاحة."
+  },
+  "Votre réservation est confirmée. Retrouvez les informations de retrait dans vos commandes.": {
+    "fr": "Votre réservation est confirmée. Retrouvez les informations de retrait dans vos commandes.",
+    "en": "Your reservation is confirmed. Find collection information in your orders.",
+    "ar": "تم تأكيد حجزك. ستجد معلومات الاستلام في طلباتك."
+  },
+  "La réservation n’a pas pu être enregistrée. Aucun stock n’a été retiré. Réessayez.": {
+    "fr": "La réservation n’a pas pu être enregistrée. Aucun stock n’a été retiré. Réessayez.",
+    "en": "The reservation could not be saved. No stock was removed. Try again.",
+    "ar": "تعذر حفظ الحجز. لم تُخصم أي كمية. حاول مجدداً."
+  },
+  "Méthode non autorisée.": {
+    "fr": "Méthode non autorisée.",
+    "en": "Method not allowed.",
+    "ar": "طريقة غير مسموحة."
+  },
+  "Votre session a expiré. Actualisez la page.": {
+    "fr": "Votre session a expiré. Actualisez la page.",
+    "en": "Your session expired. Reload the page.",
+    "ar": "انتهت جلستك. أعد تحميل الصفحة."
+  },
+  "Connectez-vous pour enregistrer vos favoris dans votre compte.": {
+    "fr": "Connectez-vous pour enregistrer vos favoris dans votre compte.",
+    "en": "Sign in to save favourites in your account.",
+    "ar": "سجل الدخول لحفظ المفضلة في حسابك."
+  },
+  "Offre invalide.": {
+    "fr": "Offre invalide.",
+    "en": "Invalid offer.",
+    "ar": "عرض غير صالح."
+  },
+  "Cette offre est introuvable.": {
+    "fr": "Cette offre est introuvable.",
+    "en": "This offer was not found.",
+    "ar": "لم يتم العثور على هذا العرض."
+  },
+  "Le favori n’a pas pu être enregistré. Réessayez.": {
+    "fr": "Le favori n’a pas pu être enregistré. Réessayez.",
+    "en": "The favourite could not be saved. Try again.",
+    "ar": "تعذر حفظ المفضلة. حاول مجدداً."
+  },
+  "Bienvenue sur FoodShare !": {
+    "fr": "Bienvenue sur FoodShare !",
+    "en": "Welcome to FoodShare!",
+    "ar": "مرحباً بك في FoodShare!"
+  },
+  "Saisissez votre prénom (100 caractères maximum).": {
+    "fr": "Saisissez votre prénom (100 caractères maximum).",
+    "en": "Enter your first name (100 characters maximum).",
+    "ar": "أدخل اسمك الأول (100 حرف كحد أقصى)."
+  },
+  "Saisissez votre nom (100 caractères maximum).": {
+    "fr": "Saisissez votre nom (100 caractères maximum).",
+    "en": "Enter your last name (100 characters maximum).",
+    "ar": "أدخل اسمك العائلي (100 حرف كحد أقصى)."
+  },
+  "Pages d’offres": {
+    "fr": "Pages d’offres",
+    "en": "Offer pages",
+    "ar": "صفحات العروض"
+  },
+  "Les offres alimentaires": {
+    "fr": "Les offres alimentaires",
+    "en": "Food offers",
+    "ar": "العروض الغذائية"
+  },
+  "Activez JavaScript pour combiner les filtres, consulter le détail et enregistrer vos favoris. Vous pouvez aussi": {
+    "fr": "Activez JavaScript pour combiner les filtres, consulter le détail et enregistrer vos favoris. Vous pouvez aussi",
+    "en": "Enable JavaScript to combine filters, view details and save favourites. You can also",
+    "ar": "فعّل JavaScript للجمع بين المرشحات وعرض التفاصيل وحفظ المفضلة. يمكنك أيضاً"
+  },
+  "consulter les 24 offres au format JSON": {
+    "fr": "consulter les 24 offres au format JSON",
+    "en": "view offers in JSON format",
+    "ar": "عرض العروض بصيغة JSON"
+  },
+  "Les commandes sont réservées aux comptes bénéficiaires. Vous êtes connecté avec un compte": {
+    "fr": "Les commandes sont réservées aux comptes bénéficiaires. Vous êtes connecté avec un compte",
+    "en": "Orders are for beneficiary accounts. You are signed in with this role:",
+    "ar": "الطلبات مخصصة لحسابات المستفيدين. دخلت بالدور:"
+  },
+  "Confirmée": {
+    "fr": "Confirmée",
+    "en": "Confirmed",
+    "ar": "مؤكد"
+  },
+  "Annulee": {
+    "fr": "Annulee",
+    "en": "Cancelled",
+    "ar": "ملغى"
+  },
+  "Recuperee": {
+    "fr": "Recuperee",
+    "en": "Collected",
+    "ar": "تم الاستلام"
+  },
+  "à régler lors du retrait": {
+    "fr": "à régler lors du retrait",
+    "en": "to pay on collection",
+    "ar": "للتسوية عند الاستلام"
+  }
+}

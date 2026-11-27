@@ -1,0 +1,15 @@
+{
+  "origin": "http://127.0.0.1:8089",
+  "checks": [
+    "24 demonstration offers, six cards, initial order and pickup labels",
+    "Case and accent insensitive search, category keywords and postal code",
+    "Combined category, provider, city and availability filters; reset restored",
+    "Empty search state and its reset action",
+    "Pagination, ascending price, oldest and geolocation sorting",
+    "Visitor favorites persist across reload; hearts do not open detail; guest ordering is gated",
+    "No overflow at 1408, 1024, 768, 390 and 320px; mobile menu and filters operate",
+    "Authentication and information pages load without overflow at desktop and mobile widths",
+    "No uncaught JavaScript exceptions"
+  ],
+  "javascriptErrors": []
+}

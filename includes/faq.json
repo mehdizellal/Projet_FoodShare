@@ -1,0 +1,272 @@
+[
+  {
+    "id": "about",
+    "question": "Qu’est-ce que FoodShare ?",
+    "answer": "FoodShare met en relation les personnes ou établissements ayant des surplus alimentaires et les bénéficiaires intéressés, pour limiter le gaspillage.",
+    "keywords": [
+      "foodshare",
+      "plateforme",
+      "platform",
+      "منصة",
+      "ما هي"
+    ],
+    "url": "a-propos.php"
+  },
+  {
+    "id": "how",
+    "question": "Comment fonctionne FoodShare ?",
+    "answer": "Découvrez une offre, consultez ses détails, connectez-vous comme bénéficiaire, réservez puis récupérez les aliments au créneau indiqué.",
+    "keywords": [
+      "fonctionne",
+      "fonctionnement",
+      "how does",
+      "how it works",
+      "تعمل",
+      "كيفية العمل"
+    ],
+    "url": "comment-ca-marche.php"
+  },
+  {
+    "id": "signup",
+    "question": "Comment créer un compte ?",
+    "answer": "Ouvrez Inscription, renseignez vos informations et choisissez un compte bénéficiaire ou donneur. Confirmez votre mot de passe et acceptez les conditions. MySQL doit être configuré.",
+    "keywords": [
+      "creer un compte",
+      "inscrire",
+      "inscription",
+      "sign up",
+      "signup",
+      "create an account",
+      "انشاء حساب",
+      "أنشئ",
+      "التسجيل"
+    ],
+    "url": "inscription.php"
+  },
+  {
+    "id": "login",
+    "question": "Comment se connecter ?",
+    "answer": "Ouvrez Connexion et saisissez l’e-mail et le mot de passe de votre compte. La récupération de mot de passe n’est pas disponible dans cette version.",
+    "keywords": [
+      "se connecter",
+      "connexion",
+      "login",
+      "log in",
+      "sign in",
+      "الدخول",
+      "تسجيل الدخول"
+    ],
+    "url": "connexion.php"
+  },
+  {
+    "id": "beneficiary",
+    "question": "Comment devenir bénéficiaire ?",
+    "answer": "Lors de l’inscription, choisissez Bénéficiaire. Seul ce rôle peut réserver les offres disponibles après connexion.",
+    "keywords": [
+      "devenir beneficiaire",
+      "become a beneficiary",
+      "اصبح مستفيدا",
+      "مستفيداً"
+    ],
+    "url": "inscription.php"
+  },
+  {
+    "id": "reserve",
+    "question": "Comment réserver une offre alimentaire ?",
+    "answer": "Pour réserver une offre, vous devez créer un compte bénéficiaire ou vous connecter. Ouvrez l’offre, choisissez la quantité disponible puis confirmez votre réservation.",
+    "keywords": [
+      "reserver",
+      "reservation",
+      "reserve",
+      "book",
+      "احجز",
+      "حجز"
+    ],
+    "url": "offres.php"
+  },
+  {
+    "id": "guest",
+    "question": "Peut-on réserver sans inscription ?",
+    "answer": "Non. Pour réserver une offre, vous devez créer un compte bénéficiaire ou vous connecter. Les visiteurs peuvent consulter, rechercher et garder des favoris locaux.",
+    "keywords": [
+      "sans inscription",
+      "sans compte",
+      "without signing",
+      "without an account",
+      "دون تسجيل",
+      "بدون حساب"
+    ],
+    "url": "inscription.php"
+  },
+  {
+    "id": "favorites",
+    "question": "Comment ajouter une offre aux favoris ?",
+    "answer": "Cliquez sur le cœur d’une offre. Le filtre Mes favoris retrouve votre sélection. Sans compte, elle reste dans ce navigateur et peut disparaître si ses données sont effacées. Les favoris d’un compte sont distincts ; aucune fusion automatique n’est effectuée.",
+    "keywords": [
+      "favori",
+      "favorite",
+      "favourite",
+      "coeur",
+      "heart",
+      "مفضلة",
+      "المفضلة"
+    ],
+    "url": "offres.php"
+  },
+  {
+    "id": "nearby",
+    "question": "Comment trouver des offres proches de chez moi ?",
+    "answer": "Saisissez une ville ou un code postal. Le tri Proches de moi utilise votre position uniquement avec votre autorisation. Aucune adresse privée de donneur n’est exposée aux visiteurs.",
+    "keywords": [
+      "proche",
+      "ville",
+      "postal",
+      "near",
+      "nearby",
+      "city",
+      "location",
+      "قريبة",
+      "مدينة",
+      "موقع"
+    ],
+    "url": "offres.php"
+  },
+  {
+    "id": "filters",
+    "question": "Comment filtrer les annonces par catégorie ?",
+    "answer": "Dans Offres, ouvrez Filtres et choisissez une catégorie. Vous pouvez combiner la ville, la disponibilité et le type de donneur, puis réinitialiser les filtres.",
+    "keywords": [
+      "filtr",
+      "categorie",
+      "category",
+      "filter",
+      "فئة",
+      "تصنيف",
+      "مرشح",
+      "اصفي"
+    ],
+    "url": "offres.php"
+  },
+  {
+    "id": "donor",
+    "question": "Comment devenir donneur ?",
+    "answer": "Choisissez un compte Donneur lors de l’inscription, puis particulier, commerce ou association. L’espace de gestion et de publication des donneurs n’est pas encore développé.",
+    "keywords": [
+      "devenir donneur",
+      "devenir offreur",
+      "become a donor",
+      "اصبح متبرعا",
+      "متبرعاً"
+    ],
+    "url": "inscription.php"
+  },
+  {
+    "id": "publish",
+    "question": "Comment publier une annonce ?",
+    "answer": "La publication et la gestion d’annonces ne sont pas disponibles dans cette version. Les comptes donneurs peuvent être créés, mais aucun bouton de publication opérationnel n’est proposé.",
+    "keywords": [
+      "publier",
+      "annonce",
+      "publish",
+      "post an offer",
+      "نشر",
+      "انشر",
+      "أنشر"
+    ],
+    "url": "status.php"
+  },
+  {
+    "id": "collect",
+    "question": "Comment récupérer une commande ?",
+    "answer": "Retrouvez le numéro et le créneau dans Mes commandes. Présentez-vous au lieu convenu et suivez les instructions du donneur. La confirmation de remise dans l’application reste à développer.",
+    "keywords": [
+      "recuperer",
+      "retrait",
+      "collect",
+      "pickup",
+      "استلم",
+      "استلام"
+    ],
+    "url": "commandes.php"
+  },
+  {
+    "id": "payment",
+    "question": "Est-ce que FoodShare propose un paiement en ligne ?",
+    "answer": "FoodShare ne propose aucun paiement en ligne. Les modalités de récupération et, lorsqu’un paiement est autorisé, de règlement sur place sont précisées dans l’offre. Les dons restent gratuits, sans frais obligatoires.",
+    "keywords": [
+      "paiement",
+      "payer",
+      "pay",
+      "payment",
+      "gratuit",
+      "free",
+      "دفع",
+      "مجاني",
+      "رسوم"
+    ],
+    "url": "offres.php"
+  },
+  {
+    "id": "contact",
+    "question": "Comment contacter l’équipe FoodShare ?",
+    "answer": "Utilisez la page Nous contacter. L’envoi nécessite une adresse destinataire et un transport e-mail configurés. Si ce service est indisponible, la page vous l’indique et aucun envoi n’est annoncé.",
+    "keywords": [
+      "contacter",
+      "contact",
+      "equipe",
+      "team",
+      "اتواصل",
+      "تواصل",
+      "فريق"
+    ],
+    "url": "contact.php"
+  },
+  {
+    "id": "problem",
+    "question": "Que faire si je rencontre un problème ?",
+    "answer": "Actualisez la page et consultez État de la plateforme. Vérifiez que MySQL est démarré si le problème concerne un compte ou une réservation. La page Contact précise si l’assistance par e-mail est configurée.",
+    "keywords": [
+      "probleme",
+      "bug",
+      "erreur",
+      "problem",
+      "error",
+      "issue",
+      "مشكلة",
+      "خطا",
+      "خطأ"
+    ],
+    "url": "status.php"
+  },
+  {
+    "id": "cancel",
+    "question": "Comment annuler une réservation ?",
+    "answer": "L’annulation de réservation n’est pas disponible dans cette version. Consultez vos commandes et les informations du donneur déjà communiquées. Le formulaire Contact dépend de la configuration d’envoi.",
+    "keywords": [
+      "annuler",
+      "annulation",
+      "cancel",
+      "الغاء",
+      "الغي",
+      "ألغي"
+    ],
+    "url": "commandes.php"
+  },
+  {
+    "id": "profile",
+    "question": "Comment modifier mes informations personnelles ?",
+    "answer": "La modification du profil n’est pas disponible dans cette version. Ne partagez jamais votre mot de passe dans le formulaire Contact.",
+    "keywords": [
+      "modifier",
+      "profil",
+      "personnelles",
+      "edit",
+      "profile",
+      "personal",
+      "اعدل",
+      "أعدل",
+      "الشخصية"
+    ],
+    "url": "status.php"
+  }
+]

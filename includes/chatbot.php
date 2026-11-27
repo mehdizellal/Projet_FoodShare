@@ -1,0 +1,7 @@
+<button class="chat-launcher" id="chat-launcher" type="button" aria-expanded="false" aria-controls="foodshare-chat" aria-label="<?= fs_text('Ouvrir l’assistant') ?>"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15a3 3 0 0 1-3 3H8l-5 4V6a3 3 0 0 1 3-3h11a3 3 0 0 1 3 3Z"/><path d="M7 8h9M7 12h6"/></svg><span>FS</span></button>
+<section id="foodshare-chat" class="chat-panel" role="dialog" aria-labelledby="chat-title" hidden>
+<header class="chat-header"><img src="<?= fs_e(fs_url('assets/images/logo.svg')) ?>" alt="" width="36" height="36"><div><h2 id="chat-title">FoodShare Assistant</h2><small><?= fs_text('Guide local · réponses issues de la FAQ') ?></small></div><button id="chat-close" class="icon-button" type="button" aria-label="<?= fs_text('Fermer') ?>"><?= fs_icon('close') ?></button></header>
+<div id="chat-messages" class="chat-messages" role="log" aria-live="polite" aria-relevant="additions"></div>
+<div id="chat-suggestions" class="chat-suggestions" aria-label="<?= fs_text('Questions suggérées') ?>"></div>
+<form id="chat-form" class="chat-form"><label class="sr-only" for="chat-input"><?= fs_text('Votre question') ?></label><input id="chat-input" name="question" maxlength="500" required autocomplete="off" placeholder="<?= fs_text('Posez votre question…') ?>"><button class="button button-primary" type="submit"><?= fs_text('Envoyer') ?></button></form>
+</section><script type="application/json" id="faq-data"><?= fs_json_html(fs_faq()) ?></script>
