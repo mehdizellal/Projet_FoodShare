@@ -1,36 +1,16 @@
 <?php
 declare(strict_types=1);
-require_once __DIR__ . '/includes/bootstrap.php';
-if (fs_current_user()) fs_redirect('offres.php');
-$errors = [];
-$email = '';
-$databaseReady = fs_is_database_available();
-if ($_SERVER['REQUEST_METHOD'] === 'POST') {
-    $email = is_string($_POST['email'] ?? null) ? trim($_POST['email']) : '';
-    $password = is_string($_POST['password'] ?? null) ? $_POST['password'] : '';
-    if (!fs_verify_csrf()) $errors[] = fs_t('Votre session a expiré. Réessayez.');
-    if (!filter_var($email, FILTER_VALIDATE_EMAIL) || strlen($email) > 190) $errors[] = fs_t('Saisissez une adresse e-mail valide.');
-    if ($password === '' || strlen($password) > 1024) $errors[] = fs_t('Saisissez votre mot de passe.');
-    if (!$databaseReady) $errors[] = fs_database_help();
-    $attempts = $_SESSION['login_attempts'] ?? ['count' => 0, 'since' => time()];
-    if (time() - (int) $attempts['since'] > 60) $attempts = ['count' => 0, 'since' => time()];
-    if ((int) $attempts['count'] >= 5) $errors[] = fs_t('Trop de tentatives. Patientez une minute avant de réessayer.');
-    if ($errors === []) {
-        $statement = fs_database()->prepare('SELECT id, prenom, nom, email, role, password_hash FROM users WHERE email = ? LIMIT 1');
-        $statement->execute([$email]);
-        $user = $statement->fetch();
-        if ($user && password_verify($password, $user['password_hash'])) {
-            if (password_needs_rehash($user['password_hash'], PASSWORD_DEFAULT)) {
-                fs_database()->prepare('UPDATE users SET password_hash = ? WHERE id = ?')->execute([password_hash($password, PASSWORD_DEFAULT), $user['id']]);
-            }
-            fs_login_user($user);
-            fs_flash('success', fs_t('Bienvenue sur FoodShare !'));
-            fs_redirect('offres.php');
-        }
-        $attempts['count']++;
-        $_SESSION['login_attempts'] = $attempts;
-        $errors[] = fs_t('Adresse e-mail ou mot de passe incorrect.');
-    }
+require_once __DIR__.'/includes/bootstrap.php';
+if($u=fs_current_user())fsRedirectByRole($u);
+$errors=[];$email='';$databaseReady=fs_is_database_available();
+if($_SERVER['REQUEST_METHOD']==='POST'){
+ $email=is_string($_POST['email']??null)?trim($_POST['email']):'';
+ try{
+  if(!fs_verify_csrf())throw new DomainException('Votre session a expiré. Réessayez.');
+  $password=$_POST['password']??null;
+  if(!is_string($password))throw new InvalidArgumentException('Mot de passe invalide.');
+  $u=fsLoginUser($email,$password);fsRedirectByRole($u);
+ }catch(Throwable $e){$errors[]=fsPublicError($e);}
 }
 $pageTitle = fs_t('Connexion');
 $activePage = 'connexion';

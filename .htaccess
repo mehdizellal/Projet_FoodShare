@@ -4,7 +4,7 @@ AddDefaultCharset UTF-8
 # Apache / XAMPP : les sources de données et fichiers internes ne sont pas publics.
 <IfModule mod_rewrite.c>
     RewriteEngine On
-    RewriteRule ^(?:config|data|database|tests|includes|Microsoft|\.git|\.codex|\.agents|\.aws)(?:/|$) - [F,L,NC]
+    RewriteRule ^(?:config|data|database|tests|includes|storage|vendor|docs|Microsoft|\.git|\.codex|\.agents|\.aws)(?:/|$) - [F,L,NC]
 </IfModule>
 <FilesMatch "^(?:\.env(?:\..*)?|README\.md|AGENTS\.md|composer\.(?:json|lock))$">
     Require all denied

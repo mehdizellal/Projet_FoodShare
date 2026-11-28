@@ -1,8 +1,10 @@
 <?php
 declare(strict_types=1);
 
-date_default_timezone_set('Europe/Paris');
+require_once dirname(__DIR__) . '/config/database.php';
+date_default_timezone_set(getenv('FOODSHARE_TIMEZONE') ?: 'Africa/Sao_Tome');
 define('FOODSHARE_ROOT', dirname(__DIR__));
+if(PHP_SAPI!=='cli'){ini_set('display_errors','0');ini_set('log_errors','1');}
 
 if (session_status() === PHP_SESSION_NONE) {
     $sessionDirectory = sys_get_temp_dir() . DIRECTORY_SEPARATOR . 'foodshare-sessions';
@@ -26,6 +28,7 @@ if (session_status() === PHP_SESSION_NONE) {
 
 function fs_e(mixed $value): string
 {
+    if (!is_scalar($value) && $value !== null) return '';
     return htmlspecialchars((string) $value, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
 }
 
@@ -57,7 +60,19 @@ function fs_verify_csrf(): bool
 
 function fs_current_user(): ?array
 {
-    return isset($_SESSION['user']) && is_array($_SESSION['user']) ? $_SESSION['user'] : null;
+    static $checked = false;
+    if (!isset($_SESSION['user']) || !is_array($_SESSION['user'])) return null;
+    if (!$checked) {
+        $checked = true; $db = fs_database();
+        if (!$db) { unset($_SESSION['user']); return null; }
+        try {
+            $s = $db->prepare('SELECT id, prenom, nom, email, role, type_offreur, statut FROM fs_users WHERE id=?');
+            $s->execute([$_SESSION['user']['id']]); $u = $s->fetch();
+            if (!$u || $u['statut'] !== 'actif') { unset($_SESSION['user']); return null; }
+            $_SESSION['user'] = $u;
+        } catch (PDOException $e) { unset($_SESSION['user']); return null; }
+    }
+    return $_SESSION['user'] ?? null;
 }
 
 function fs_flash(string $type, string $message): void
@@ -105,7 +120,7 @@ function fs_database(): ?PDO
             PDO::ATTR_TIMEOUT => 2,
         ]);
         // Le catalogue reste consultable si le schéma n'a pas encore été importé.
-        $candidate->query('SELECT id FROM offres LIMIT 1');
+
         $connection = $candidate;
     } catch (PDOException $exception) {
         $connection = null;
@@ -115,23 +130,36 @@ function fs_database(): ?PDO
 
 function fs_is_database_available(): bool
 {
-    return fs_database() !== null;
+    static $ready;
+    if($ready !== null) return $ready;
+    $db=fs_database();if(!$db)return $ready=false;
+    try{$s=$db->query("SELECT version FROM schema_migrations WHERE version='20261127_native_schema_v2'");return $ready=(bool)$s->fetchColumn();}
+    catch(PDOException $e){return $ready=false;}
 }
 
 function fs_login_user(array $user): void
 {
     session_regenerate_id(true);
-    $_SESSION['user'] = array_intersect_key($user, array_flip(['id', 'prenom', 'nom', 'email', 'role']));
+    $_SESSION['user'] = array_intersect_key($user, array_flip(['id', 'prenom', 'nom', 'email', 'role', 'type_offreur', 'statut']));
     unset($_SESSION['login_attempts']);
     $_SESSION['csrf_token'] = bin2hex(random_bytes(32));
 }
 
 function fs_database_help(): string
 {
-    return fs_t('Le catalogue de démonstration est disponible. Pour créer un compte, se connecter ou réserver, démarrez MySQL, importez database/foodshare.sql puis renseignez config/database.php.');
+    return fs_t('Base MySQL indisponible ou structure incomplète. Vérifiez .env et exécutez php database/install.php. Aucune action n’a été simulée.');
 }
 
 require_once __DIR__ . '/i18n.php';
 require_once __DIR__ . '/repository.php';
 
 require_once __DIR__ . '/faq.php';
+
+require_once __DIR__ . '/domain.php';
+
+set_exception_handler(static function(Throwable $error): void {
+    error_log('FoodShare: '.get_class($error).' code '.$error->getCode());
+    if(PHP_SAPI==='cli'){fwrite(STDERR,fsPublicError($error)."\n");exit(1);}
+    http_response_code(503);header('Content-Type: text/html; charset=utf-8');
+    echo '<p>'.fs_e(fsPublicError($error)).'</p><a href="'.fs_e(fs_url('index.php')).'">FoodShare</a>';
+});

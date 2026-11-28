@@ -122,7 +122,8 @@
             const pickup = app.pickupLabel(offer);
             const text = (value) => safe(app.t(value));
             let action;
-            if(!loggedIn){
+            if(offer.available === false){action='<p class="notice">'+text('Cette offre n’est plus disponible.')+'</p>';}
+            else if(!loggedIn){
                 action = `<div class="detail-login"><strong>${text('Réservé aux bénéficiaires connectés')}</strong><p>${text('Vous devez vous connecter ou créer un compte bénéficiaire pour réserver cette offre.')}</p><div class="detail-actions"><a class="button button-primary" href="${safe(app.url('connexion.php'))}">${text('Se connecter')}</a><a class="button button-outline" href="${safe(app.url('inscription.php'))}">${text('Créer un compte')}</a><button class="button button-outline continue-explore" type="button" data-close-dialog>${text('Continuer à explorer les offres')}</button></div></div>`;
             }else if(!beneficiary){
                 action=`<p class="detail-login">${text('La réservation est accessible aux comptes bénéficiaires. Votre compte vous permet de consulter les offres et de les enregistrer dans vos favoris.')}</p>`;
@@ -132,6 +133,14 @@
                 action=`<form class="detail-reservation" action="${safe(app.url('actions/reserver.php'))}" method="post"><input type="hidden" name="csrf_token" value="${safe(app.session.csrf)}"><input type="hidden" name="offre_id" value="${safe(offer.id)}"><label for="reservation-quantity">${text('Quantité')}</label><input id="reservation-quantity" name="quantite" type="number" value="1" min="1" max="${Math.min(99,quantity)}" required><button type="submit" class="button button-primary">${text('Réserver cette offre')}</button><p class="dialog-message" role="status" aria-live="polite"></p></form>`;
             }
             content.innerHTML = `<article class="offer-detail"><img class="detail-image" src="${safe(app.url(offer.image))}" alt="${safe(offer.title)}"><span class="detail-category">${safe(app.category(offer))}</span><h2 id="offer-dialog-title" class="detail-title">${safe(offer.title)}</h2><div class="detail-meta"><span>${safe(pickup)}</span><span> · ${safe(offer.city)} (${safe(offer.postal_code)})</span></div><p class="detail-description">${safe(offer.description)}</p><div class="detail-summary"><strong>${safe(app.money(offer.price))}</strong><span>${quantity} ${text('disponible(s)')}</span></div><p class="detail-payment">${text(Number(offer.price)===0?'Don gratuit, sans frais obligatoires. Aucun paiement en ligne.':'Aucun paiement en ligne. Les conditions de règlement sur place sont précisées dans l’offre.')}</p>${action}</article>`;
+            const detailInfo=document.createElement('p');detailInfo.className='detail-meta';
+            detailInfo.textContent=(offer.provider||'')+(offer.verified?' · '+app.t('Commerce vérifié'):'')+(offer.rating!=null?' · '+Number(offer.rating).toFixed(1)+'/5 ('+offer.reviews+')':'')+(offer.is_demo?' · '+app.t('Démonstration'):'');
+            content.querySelector('.detail-description')?.before(detailInfo);
+            for(const [label,value] of [[app.t('Allergènes'),offer.allergens],[app.t('Conservation'),offer.conservation],[app.t('Régime'),offer.regime]])if(value){const p=document.createElement('p');p.className='detail-meta';p.textContent=label+' : '+value;content.querySelector('.detail-description')?.after(p);}
+            const quantityInput=content.querySelector('[name="quantite"]');
+            if(quantityInput){const recap=document.createElement('output');recap.className='detail-meta';quantityInput.closest('form').append(recap);const refresh=()=>{recap.textContent=app.t('Récapitulatif')+' : '+quantityInput.value+' '+(offer.unit||'')+' · '+app.money(Number(quantityInput.value)*Number(offer.price));};quantityInput.addEventListener('input',refresh);refresh();}
+            const view=new FormData();view.set('csrf_token',app.session.csrf);view.set('offre_id',offer.id);
+            fetch(app.url('actions/vue.php'),{method:'POST',body:view,headers:{Accept:'application/json'}}).catch(()=>{});
             dialogOpener = opener;
             dialog.setAttribute('aria-labelledby', 'offer-dialog-title');
             if (!dialog.open) {

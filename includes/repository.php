@@ -3,20 +3,9 @@ declare(strict_types=1);
 
 function fs_offers(): array
 {
-    $database = fs_database();
-    if ($database === null) {
-        return require FOODSHARE_ROOT . '/data/demo-offres.php';
-    }
-    $statement = $database->query("SELECT o.*, c.nom AS category, c.slug AS category_slug, u.type_offreur AS provider_type FROM offres o JOIN categories c ON c.id = o.categorie_id JOIN users u ON u.id = o.offreur_id WHERE o.statut = 'active' AND o.quantite_disponible > 0 AND o.date_disponibilite >= CURRENT_DATE ORDER BY o.created_at DESC, o.id ASC");
-    return array_map(static fn (array $row): array => [
-        'id' => (int) $row['id'], 'title' => $row['titre'], 'description' => $row['description'],
-        'category' => $row['category'], 'category_slug' => $row['category_slug'], 'image' => $row['image'],
-        'price' => (float) $row['prix'], 'quantity' => (int) $row['quantite_disponible'],
-        'city' => $row['ville'], 'postal_code' => $row['code_postal'], 'date' => $row['date_disponibilite'],
-        'start_time' => substr($row['heure_debut'], 0, 5), 'end_time' => substr($row['heure_fin'], 0, 5),
-        'provider_type' => $row['provider_type'], 'latitude' => (float) $row['latitude'],
-        'longitude' => (float) $row['longitude'], 'created_at' => $row['created_at'],
-    ], $statement->fetchAll());
+    if (!fs_database()) return [];
+    try { return fsGetAvailableListings([],1,24)['offers']; }
+    catch (PDOException $e) { return []; }
 }
 
 function fs_normalize(string $value): string
@@ -95,8 +84,8 @@ function fs_favorite_ids(): array
 {
     $user = fs_current_user();
     $database = fs_database();
-    if ($user === null || $database === null) return [];
-    $statement = $database->prepare('SELECT offre_id FROM favoris WHERE user_id = ? ORDER BY created_at DESC');
+    if ($user === null || $user['role'] !== 'beneficiaire' || $database === null) return [];
+    $statement = $database->prepare('SELECT offre_id FROM fs_favoris WHERE user_id = ? ORDER BY created_at DESC');
     $statement->execute([$user['id']]);
     return array_map('intval', $statement->fetchAll(PDO::FETCH_COLUMN));
 }
@@ -104,7 +93,7 @@ function fs_favorite_ids(): array
 /** Additive profile storage, optional for compatibility with existing databases. */
 function fs_profiles_available(): bool {
  $db=fs_database(); if(!$db)return false;
- try {$db->query('SELECT user_id, ville, telephone FROM user_profiles LIMIT 0'); return true;}
+ try {$db->query('SELECT user_id, ville, telephone FROM fs_user_profiles LIMIT 0'); return true;}
  catch(PDOException $e){return false;}
 }
 function fs_categories(): array {

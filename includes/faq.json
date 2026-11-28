@@ -150,7 +150,7 @@
   {
     "id": "donor",
     "question": "Comment devenir donneur ?",
-    "answer": "Choisissez un compte Donneur lors de l’inscription, puis particulier, commerce ou association. L’espace de gestion et de publication des donneurs n’est pas encore développé.",
+    "answer": "Choisissez un compte donneur particulier ou professionnel, configurez votre profil puis créez une annonce. Un professionnel doit être validé par l’équipe avant de publier.",
     "keywords": [
       "devenir donneur",
       "devenir offreur",
@@ -158,7 +158,7 @@
       "اصبح متبرعا",
       "متبرعاً"
     ],
-    "url": "inscription.php"
+    "url": "profil-donneur.php"
   },
   {
     "id": "publish",
@@ -241,7 +241,7 @@
   {
     "id": "cancel",
     "question": "Comment annuler une réservation ?",
-    "answer": "L’annulation de réservation n’est pas disponible dans cette version. Consultez vos commandes et les informations du donneur déjà communiquées. Le formulaire Contact dépend de la configuration d’envoi.",
+    "answer": "Ouvrez Mes réservations pour annuler avant le début du créneau de retrait. Le stock est rétabli et l’événement est conservé dans l’historique.",
     "keywords": [
       "annuler",
       "annulation",
@@ -255,7 +255,7 @@
   {
     "id": "profile",
     "question": "Comment modifier mes informations personnelles ?",
-    "answer": "La modification du profil n’est pas disponible dans cette version. Ne partagez jamais votre mot de passe dans le formulaire Contact.",
+    "answer": "Ouvrez Mon profil pour modifier vos informations. Le mot de passe actuel est requis pour changer l’e-mail ou le mot de passe. Ne partagez jamais ce mot de passe dans un message.",
     "keywords": [
       "modifier",
       "profil",
@@ -267,6 +267,6 @@
       "أعدل",
       "الشخصية"
     ],
-    "url": "status.php"
+    "url": "profil.php"
   }
 ]

@@ -1,0 +1,7 @@
+{
+  "name": "foodshare/foodshare",
+  "description": "Plateforme universitaire de partage alimentaire PHP/MySQL",
+  "type": "project",
+  "require": {"php": ">=8.1", "ext-pdo": "*", "ext-pdo_mysql": "*", "ext-fileinfo": "*", "dompdf/dompdf": "^3.1"},
+  "config": {"sort-packages": true}
+}

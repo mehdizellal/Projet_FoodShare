@@ -6,3 +6,16 @@ Thumbs.db
 .DS_Store
 /tests/chrome-profile/
 /tests/tmp/
+
+/vendor/
+/storage/*
+!/storage/.htaccess
+/uploads/*
+!/uploads/.htaccess
+/Microsoft/
+/tests/runtime/
+/tests/test-results.json
+
+.env.*
+!.env.example
+/tests/screenshots/members-failure.png

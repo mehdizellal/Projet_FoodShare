@@ -2063,5 +2063,445 @@
     "fr": "à régler lors du retrait",
     "en": "to pay on collection",
     "ar": "للتسوية عند الاستلام"
+  },
+"Tableau de bord": {
+    "fr": "Tableau de bord",
+    "en": "Dashboard",
+    "ar": "لوحة التحكم"
+  },
+  "Mes annonces": {
+    "fr": "Mes annonces",
+    "en": "My listings",
+    "ar": "إعلاناتي"
+  },
+  "Ajouter une annonce": {
+    "fr": "Ajouter une annonce",
+    "en": "Add a listing",
+    "ar": "إضافة إعلان"
+  },
+  "Réservations": {
+    "fr": "Réservations",
+    "en": "Reservations",
+    "ar": "الحجوزات"
+  },
+  "Statistiques": {
+    "fr": "Statistiques",
+    "en": "Statistics",
+    "ar": "الإحصائيات"
+  },
+  "Mon profil": {
+    "fr": "Mon profil",
+    "en": "My profile",
+    "ar": "ملفي الشخصي"
+  },
+  "Mes réservations": {
+    "fr": "Mes réservations",
+    "en": "My reservations",
+    "ar": "حجوزاتي"
+  },
+  "Carte": {
+    "fr": "Carte",
+    "en": "Map",
+    "ar": "الخريطة"
+  },
+  "Administration": {
+    "fr": "Administration",
+    "en": "Administration",
+    "ar": "الإدارة"
+  },
+  "Donneur particulier": {
+    "fr": "Donneur particulier",
+    "en": "Individual donor",
+    "ar": "متبرع فرد"
+  },
+  "Donneur professionnel": {
+    "fr": "Donneur professionnel",
+    "en": "Professional donor",
+    "ar": "متبرع مهني"
+  },
+  "Mon espace bénéficiaire": {
+    "fr": "Mon espace bénéficiaire",
+    "en": "My beneficiary space",
+    "ar": "مساحتي كمستفيد"
+  },
+  "Tableau de bord donneur": {
+    "fr": "Tableau de bord donneur",
+    "en": "Donor dashboard",
+    "ar": "لوحة تحكم المتبرع"
+  },
+  "Mon profil donneur": {
+    "fr": "Mon profil donneur",
+    "en": "My donor profile",
+    "ar": "ملفي كمتبرع"
+  },
+  "Configurer mon profil donneur": {
+    "fr": "Configurer mon profil donneur",
+    "en": "Set up my donor profile",
+    "ar": "إعداد ملف المتبرع"
+  },
+  "Mon profil personnel": {
+    "fr": "Mon profil personnel",
+    "en": "My personal profile",
+    "ar": "ملفي الشخصي"
+  },
+  "Commerce vérifié": {
+    "fr": "Commerce vérifié",
+    "en": "Verified business",
+    "ar": "متجر موثق"
+  },
+  "Démonstration": {
+    "fr": "Démonstration",
+    "en": "Demonstration",
+    "ar": "بيانات تجريبية"
+  },
+  "Quantité disponible": {
+    "fr": "Quantité disponible",
+    "en": "Available quantity",
+    "ar": "الكمية المتاحة"
+  },
+  "Donneurs les mieux notés": {
+    "fr": "Donneurs les mieux notés",
+    "en": "Top rated donors",
+    "ar": "المتبرعون الأعلى تقييما"
+  },
+  "Les plus réservées": {
+    "fr": "Les plus réservées",
+    "en": "Most reserved",
+    "ar": "الأكثر حجزا"
+  },
+  "Aucune offre disponible pour le moment.": {
+    "fr": "Aucune offre disponible pour le moment.",
+    "en": "No offers available at the moment.",
+    "ar": "لا توجد عروض متاحة حاليا."
+  },
+  "Recommandées près de votre ville": {
+    "fr": "Recommandées près de votre ville",
+    "en": "Recommended near your city",
+    "ar": "عروض مقترحة قرب مدينتك"
+  },
+  "Offres récemment publiées": {
+    "fr": "Offres récemment publiées",
+    "en": "Recently published offers",
+    "ar": "عروض منشورة حديثا"
+  },
+  "Tous mes favoris": {
+    "fr": "Tous mes favoris",
+    "en": "All my favorites",
+    "ar": "كل مفضلاتي"
+  },
+  "Mes réservations et mon historique": {
+    "fr": "Mes réservations et mon historique",
+    "en": "My reservations and history",
+    "ar": "حجوزاتي وسجلي"
+  },
+  "Contacter l’équipe": {
+    "fr": "Contacter l’équipe",
+    "en": "Contact the team",
+    "ar": "التواصل مع الفريق"
+  },
+  "Importer les favoris de ce navigateur": {
+    "fr": "Importer les favoris de ce navigateur",
+    "en": "Import this browser’s favorites",
+    "ar": "استيراد مفضلات هذا المتصفح"
+  },
+  "Mes réservations en cours": {
+    "fr": "Mes réservations en cours",
+    "en": "My current reservations",
+    "ar": "حجوزاتي الحالية"
+  },
+  "Aucune réservation en cours.": {
+    "fr": "Aucune réservation en cours.",
+    "en": "No current reservations.",
+    "ar": "لا توجد حجوزات حالية."
+  },
+  "Donneurs proches": {
+    "fr": "Donneurs proches",
+    "en": "Nearby donors",
+    "ar": "المتبرعون القريبون"
+  },
+  "Utiliser ma position": {
+    "fr": "Utiliser ma position",
+    "en": "Use my location",
+    "ar": "استخدام موقعي"
+  },
+  "Rechercher les donneurs": {
+    "fr": "Rechercher les donneurs",
+    "en": "Search donors",
+    "ar": "البحث عن متبرعين"
+  },
+  "Voir les offres": {
+    "fr": "Voir les offres",
+    "en": "View offers",
+    "ar": "عرض العروض"
+  },
+  "Rayon de recherche": {
+    "fr": "Rayon de recherche",
+    "en": "Search radius",
+    "ar": "نطاق البحث"
+  },
+  "Ville (si vous ne partagez pas votre position)": {
+    "fr": "Ville (si vous ne partagez pas votre position)",
+    "en": "City (if you do not share your location)",
+    "ar": "المدينة إذا لم تشارك موقعك"
+  },
+  "Latitude": {
+    "fr": "Latitude",
+    "en": "Latitude",
+    "ar": "خط العرض"
+  },
+  "Longitude": {
+    "fr": "Longitude",
+    "en": "Longitude",
+    "ar": "خط الطول"
+  },
+  "Position du lieu de retrait": {
+    "fr": "Position du lieu de retrait",
+    "en": "Pickup location",
+    "ar": "موقع الاستلام"
+  },
+  "Valider un retrait": {
+    "fr": "Valider un retrait",
+    "en": "Validate a pickup",
+    "ar": "تأكيد استلام"
+  },
+  "Réservations reçues": {
+    "fr": "Réservations reçues",
+    "en": "Received reservations",
+    "ar": "الحجوزات المستلمة"
+  },
+  "Modifier une annonce": {
+    "fr": "Modifier une annonce",
+    "en": "Edit a listing",
+    "ar": "تعديل إعلان"
+  },
+  "Enregistrer l’annonce": {
+    "fr": "Enregistrer l’annonce",
+    "en": "Save listing",
+    "ar": "حفظ الإعلان"
+  },
+  "Mes statistiques": {
+    "fr": "Mes statistiques",
+    "en": "My statistics",
+    "ar": "إحصائياتي"
+  },
+  "Télécharger mon rapport PDF": {
+    "fr": "Télécharger mon rapport PDF",
+    "en": "Download my PDF report",
+    "ar": "تنزيل تقريري بصيغة PDF"
+  },
+  "Actualiser": {
+    "fr": "Actualiser",
+    "en": "Refresh",
+    "ar": "تحديث"
+  },
+  "Année": {
+    "fr": "Année",
+    "en": "Year",
+    "ar": "السنة"
+  },
+  "Année entière": {
+    "fr": "Année entière",
+    "en": "Whole year",
+    "ar": "السنة كاملة"
+  },
+  "Ou choisir une plage de dates": {
+    "fr": "Ou choisir une plage de dates",
+    "en": "Or choose a date range",
+    "ar": "أو اختر فترة زمنية"
+  },
+  "Annonces publiées": {
+    "fr": "Annonces publiées",
+    "en": "Published listings",
+    "ar": "الإعلانات المنشورة"
+  },
+  "Annonces actives": {
+    "fr": "Annonces actives",
+    "en": "Active listings",
+    "ar": "الإعلانات النشطة"
+  },
+  "Annonces expirées": {
+    "fr": "Annonces expirées",
+    "en": "Expired listings",
+    "ar": "الإعلانات المنتهية"
+  },
+  "Sans réservation": {
+    "fr": "Sans réservation",
+    "en": "Without reservations",
+    "ar": "دون حجوزات"
+  },
+  "Avec réservation": {
+    "fr": "Avec réservation",
+    "en": "With reservations",
+    "ar": "مع حجوزات"
+  },
+  "Demandes en attente": {
+    "fr": "Demandes en attente",
+    "en": "Pending requests",
+    "ar": "الطلبات المعلقة"
+  },
+  "Réservations confirmées": {
+    "fr": "Réservations confirmées",
+    "en": "Confirmed reservations",
+    "ar": "الحجوزات المؤكدة"
+  },
+  "Retraits effectués": {
+    "fr": "Retraits effectués",
+    "en": "Completed pickups",
+    "ar": "عمليات الاستلام المكتملة"
+  },
+  "Quantités redistribuées": {
+    "fr": "Quantités redistribuées",
+    "en": "Redistributed quantities",
+    "ar": "الكميات المعاد توزيعها"
+  },
+  "Consultations dédupliquées": {
+    "fr": "Consultations dédupliquées",
+    "en": "Deduplicated views",
+    "ar": "المشاهدات بعد إزالة التكرار"
+  },
+  "Note moyenne": {
+    "fr": "Note moyenne",
+    "en": "Average rating",
+    "ar": "متوسط التقييم"
+  },
+  "Bénéficiaires ayant retiré": {
+    "fr": "Bénéficiaires ayant retiré",
+    "en": "Beneficiaries with pickups",
+    "ar": "المستفيدون الذين استلموا"
+  },
+  "Activité mensuelle": {
+    "fr": "Activité mensuelle",
+    "en": "Monthly activity",
+    "ar": "النشاط الشهري"
+  },
+  "Réservations par statut": {
+    "fr": "Réservations par statut",
+    "en": "Reservations by status",
+    "ar": "الحجوزات حسب الحالة"
+  },
+  "Annonces les plus consultées": {
+    "fr": "Annonces les plus consultées",
+    "en": "Most viewed listings",
+    "ar": "الإعلانات الأكثر مشاهدة"
+  },
+  "Catégories les plus demandées": {
+    "fr": "Catégories les plus demandées",
+    "en": "Most requested categories",
+    "ar": "الفئات الأكثر طلبا"
+  },
+  "Impact alimentaire par mois et unité": {
+    "fr": "Impact alimentaire par mois et unité",
+    "en": "Food impact by month and unit",
+    "ar": "الأثر الغذائي حسب الشهر والوحدة"
+  },
+  "Consulter les données": {
+    "fr": "Consulter les données",
+    "en": "View data",
+    "ar": "عرض البيانات"
+  },
+  "Aucune donnée pour cette période.": {
+    "fr": "Aucune donnée pour cette période.",
+    "en": "No data for this period.",
+    "ar": "لا توجد بيانات لهذه الفترة."
+  },
+  "Dernières notifications": {
+    "fr": "Dernières notifications",
+    "en": "Latest notifications",
+    "ar": "آخر الإشعارات"
+  },
+  "Derniers avis reçus": {
+    "fr": "Derniers avis reçus",
+    "en": "Latest reviews received",
+    "ar": "آخر التقييمات المستلمة"
+  },
+  "Aucun avis après retrait pour le moment.": {
+    "fr": "Aucun avis après retrait pour le moment.",
+    "en": "No pickup reviews yet.",
+    "ar": "لا توجد تقييمات بعد الاستلام حتى الآن."
+  },
+  "Enregistrer mon profil": {
+    "fr": "Enregistrer mon profil",
+    "en": "Save my profile",
+    "ar": "حفظ ملفي"
+  },
+  "Enregistrer mes informations": {
+    "fr": "Enregistrer mes informations",
+    "en": "Save my information",
+    "ar": "حفظ معلوماتي"
+  },
+  "Informations personnelles et mot de passe": {
+    "fr": "Informations personnelles et mot de passe",
+    "en": "Personal information and password",
+    "ar": "المعلومات الشخصية وكلمة المرور"
+  },
+  "Confirmer": {
+    "fr": "Confirmer",
+    "en": "Confirm",
+    "ar": "تأكيد"
+  },
+  "Refuser": {
+    "fr": "Refuser",
+    "en": "Reject",
+    "ar": "رفض"
+  },
+  "Historique": {
+    "fr": "Historique",
+    "en": "History",
+    "ar": "السجل"
+  },
+  "Annuler ma réservation": {
+    "fr": "Annuler ma réservation",
+    "en": "Cancel my reservation",
+    "ar": "إلغاء حجزي"
+  },
+  "Donner mon avis après ce retrait": {
+    "fr": "Donner mon avis après ce retrait",
+    "en": "Review this pickup",
+    "ar": "تقييم هذا الاستلام"
+  },
+  "Publier mon avis": {
+    "fr": "Publier mon avis",
+    "en": "Publish my review",
+    "ar": "نشر تقييمي"
+  },
+  "Historique de la réservation": {
+    "fr": "Historique de la réservation",
+    "en": "Reservation history",
+    "ar": "سجل الحجز"
+  },
+  "Récapitulatif": {
+    "fr": "Récapitulatif",
+    "en": "Summary",
+    "ar": "الملخص"
+  },
+  "Allergènes": {
+    "fr": "Allergènes",
+    "en": "Allergens",
+    "ar": "المواد المسببة للحساسية"
+  },
+  "Conservation": {
+    "fr": "Conservation",
+    "en": "Storage",
+    "ar": "الحفظ"
+  },
+  "Régime": {
+    "fr": "Régime",
+    "en": "Diet",
+    "ar": "النظام الغذائي"
+  },
+  "Choisissez un compte donneur particulier ou professionnel, configurez votre profil puis créez une annonce. Un professionnel doit être validé par l’équipe avant de publier.": {
+    "fr": "Choisissez un compte donneur particulier ou professionnel, configurez votre profil puis créez une annonce. Un professionnel doit être validé par l’équipe avant de publier.",
+    "en": "Choose an individual or professional donor account, complete your profile, then create a listing. Professionals must be approved by the team before publishing.",
+    "ar": "اختر حساب متبرع فرد أو مهني وأكمل ملفك ثم أنشئ إعلانا. يحتاج المهنيون إلى موافقة الفريق قبل النشر."
+  },
+  "Ouvrez Mes réservations pour annuler avant le début du créneau de retrait. Le stock est rétabli et l’événement est conservé dans l’historique.": {
+    "fr": "Ouvrez Mes réservations pour annuler avant le début du créneau de retrait. Le stock est rétabli et l’événement est conservé dans l’historique.",
+    "en": "Open My reservations to cancel before the pickup window begins. Stock is restored and the event is recorded in the history.",
+    "ar": "افتح حجوزاتي للإلغاء قبل بداية وقت الاستلام. تتم إعادة المخزون وتسجيل الحدث في السجل."
+  },
+  "Ouvrez Mon profil pour modifier vos informations. Le mot de passe actuel est requis pour changer l’e-mail ou le mot de passe. Ne partagez jamais ce mot de passe dans un message.": {
+    "fr": "Ouvrez Mon profil pour modifier vos informations. Le mot de passe actuel est requis pour changer l’e-mail ou le mot de passe. Ne partagez jamais ce mot de passe dans un message.",
+    "en": "Open My profile to edit your information. Your current password is required to change your email or password. Never share it in a message.",
+    "ar": "افتح ملفي الشخصي لتعديل معلوماتك. تلزم كلمة المرور الحالية لتغيير البريد أو كلمة المرور. لا تشاركها أبدا في رسالة."
   }
 }

@@ -1,0 +1,750 @@
+{
+  "fsDb": {
+    "goal": "Obtenir la connexion PDO centrale.",
+    "steps": [
+      "Appeler fs_database",
+      "Refuser une connexion indisponible",
+      "Renvoyer la même instance PDO."
+    ],
+    "result": "PDO disponible.",
+    "security": "Ne crée aucune connexion parallèle et ne divulgue aucun secret.",
+    "errors": "RuntimeException si MySQL est indisponible."
+  },
+  "fsRows": {
+    "goal": "Lire plusieurs lignes par requête préparée.",
+    "steps": [
+      "Préparer le SQL",
+      "Lier les paramètres puis exécuter",
+      "Récupérer les lignes associatives."
+    ],
+    "result": "Liste de lignes, éventuellement vide.",
+    "security": "Les valeurs sont liées par PDO et les noms SQL viennent du code.",
+    "errors": "PDOException ou indisponibilité."
+  },
+  "fsOne": {
+    "goal": "Lire une ligne métier optionnelle.",
+    "steps": [
+      "Déléguer à fsRows",
+      "Prendre le premier résultat",
+      "Renvoyer null en son absence."
+    ],
+    "result": "Ligne associative ou null.",
+    "security": "Même préparation PDO que fsRows.",
+    "errors": "Erreur PDO."
+  },
+  "fsExec": {
+    "goal": "Exécuter une écriture préparée.",
+    "steps": [
+      "Préparer le SQL",
+      "Exécuter avec les valeurs liées",
+      "Renvoyer le nombre de lignes affectées."
+    ],
+    "result": "Nombre de lignes affectées.",
+    "security": "Aucune concaténation de valeurs utilisateur dans le SQL.",
+    "errors": "Erreur PDO."
+  },
+  "fsTransaction": {
+    "goal": "Rendre atomique un traitement composé.",
+    "steps": [
+      "Ouvrir une transaction",
+      "Exécuter le traitement et valider",
+      "Annuler et relancer toute exception."
+    ],
+    "result": "Résultat du traitement fourni.",
+    "security": "Rollback sur toute erreur, jamais de validation partielle.",
+    "errors": "Exception du traitement ou PDO."
+  },
+  "fsHashPassword": {
+    "goal": "Valider puis hacher un mot de passe.",
+    "steps": [
+      "Contrôler 10 à 72 octets",
+      "Exiger majuscule, minuscule, chiffre et symbole",
+      "Hacher avec PASSWORD_DEFAULT."
+    ],
+    "result": "Hachage sécurisé utilisable par password_verify.",
+    "security": "Primitives cryptographiques natives, aucun hachage artisanal.",
+    "errors": "InvalidArgumentException pour une valeur faible."
+  },
+  "fsVerifyPassword": {
+    "goal": "Comparer un secret fourni à un hachage.",
+    "steps": [
+      "Refuser vide ou taille excessive",
+      "Appeler password_verify",
+      "Renvoyer le résultat booléen."
+    ],
+    "result": "Vrai seulement si le secret correspond.",
+    "security": "Comparaison cryptographique native et aucune sortie du secret.",
+    "errors": "Faux pour un secret non valide."
+  },
+  "fsTextInput": {
+    "goal": "Valider un champ texte métier.",
+    "steps": [
+      "Lire le champ et imposer un texte",
+      "Retirer les espaces de bord",
+      "Vérifier présence et longueur Unicode."
+    ],
+    "result": "Texte validé.",
+    "security": "Rejette les tableaux et entrées trop longues, échappement séparé en sortie.",
+    "errors": "InvalidArgumentException."
+  },
+  "fsRegisterUser": {
+    "goal": "Créer un compte et son profil personnel.",
+    "steps": [
+      "Valider identité, ville, téléphone, rôle et consentement",
+      "Valider puis hacher le mot de passe",
+      "Insérer compte et profil dans une transaction."
+    ],
+    "result": "Utilisateur sans le hachage destiné à ouvrir la session.",
+    "security": "Liste blanche des rôles, email unique en base, insertion atomique.",
+    "errors": "E-mail dupliqué, données invalides ou PDO."
+  },
+  "fsLoginUser": {
+    "goal": "Authentifier un utilisateur et ouvrir sa session.",
+    "steps": [
+      "Contrôler les tentatives sous verrou",
+      "Vérifier hachage et statut du compte",
+      "Réinitialiser le compteur, rehacher si nécessaire et ouvrir la session."
+    ],
+    "result": "Utilisateur authentifié.",
+    "security": "Limite persistante par e-mail, comparaison native, identifiant de session régénéré.",
+    "errors": "DomainException sur identifiants ou limite, erreurs PDO."
+  },
+  "fsRoleHome": {
+    "goal": "Choisir la destination d’un rôle.",
+    "steps": [
+      "Reconnaître administrateur ou donneur",
+      "Vérifier l’existence du profil donneur",
+      "Choisir le tableau de bord ou la configuration initiale."
+    ],
+    "result": "Route locale autorisée.",
+    "security": "Aucune destination externe fournie par le navigateur.",
+    "errors": "Erreur PDO lors de la recherche du profil."
+  },
+  "fsRedirectByRole": {
+    "goal": "Rediriger après authentification.",
+    "steps": [
+      "Déterminer la route avec fsRoleHome",
+      "Construire l’URL locale",
+      "Envoyer une redirection 303 et arrêter."
+    ],
+    "result": "Aucun retour, fin de requête.",
+    "security": "Pas de redirection ouverte vers une URL externe.",
+    "errors": "Erreur de résolution du profil."
+  },
+  "fsRequireRole": {
+    "goal": "Protéger une route HTTP privée.",
+    "steps": [
+      "Interdire le cache privé",
+      "Vérifier la session et le rôle relus",
+      "Rediriger les visiteurs ou refuser par 403."
+    ],
+    "result": "Utilisateur autorisé.",
+    "security": "Contrôle serveur même pour une URL saisie manuellement.",
+    "errors": "Réponse 401, 403 ou redirection."
+  },
+  "fsAssertActor": {
+    "goal": "Vérifier le compte acteur d’une opération métier.",
+    "steps": [
+      "Relire le compte en base",
+      "Vérifier le statut actif",
+      "Comparer le rôle aux rôles autorisés."
+    ],
+    "result": "Compte métier actif.",
+    "security": "Ne fait pas confiance à un rôle issu du formulaire.",
+    "errors": "DomainException ou PDO."
+  },
+  "fsPublicError": {
+    "goal": "Produire une erreur affichable sans secret.",
+    "steps": [
+      "Reconnaître les erreurs SQL",
+      "Choisir une explication générique pour les erreurs internes",
+      "Conserver les messages métier validés."
+    ],
+    "result": "Message public.",
+    "security": "Ne renvoie pas le texte d’une erreur PDO contenant requêtes ou identifiants techniques.",
+    "errors": "Aucune exception attendue."
+  },
+  "fsNotify": {
+    "goal": "Créer une notification persistante.",
+    "steps": [
+      "Recevoir le destinataire et le message métier",
+      "Préparer l’insertion",
+      "Enregistrer la notification."
+    ],
+    "result": "Aucun retour.",
+    "security": "Destinataire issu du traitement autorisé et message échappé lors de l’affichage.",
+    "errors": "Erreur PDO."
+  },
+  "fsValidateImageUpload": {
+    "goal": "Contrôler une vraie photo téléversée.",
+    "steps": [
+      "Vérifier erreur, origine HTTP et taille",
+      "Identifier MIME et dimensions",
+      "Autoriser JPEG, PNG ou WebP dans les limites."
+    ],
+    "result": "Fichier temporaire et extension autorisée.",
+    "security": "Rejette SVG, scripts, faux fichiers et images excessives.",
+    "errors": "InvalidArgumentException."
+  },
+  "fsStoreUpload": {
+    "goal": "Enregistrer un fichier avec un nom sûr.",
+    "steps": [
+      "Valider photo ou justificatif PDF/image",
+      "Créer le répertoire adapté et un nom aléatoire",
+      "Déplacer le téléversement HTTP."
+    ],
+    "result": "Chemin relatif enregistré en base.",
+    "security": "Justificatifs privés, aucune utilisation du nom fourni par le client.",
+    "errors": "Fichier invalide ou échec de stockage."
+  },
+  "fsUploadedPhotos": {
+    "goal": "Normaliser les fichiers multiples d’une annonce.",
+    "steps": [
+      "Contrôler le maximum de cinq fichiers",
+      "Ignorer les champs sans fichier",
+      "Valider chaque photo avant stockage."
+    ],
+    "result": "Liste des téléversements normalisés.",
+    "security": "Contrôle de tous les fichiers, pas seulement du premier.",
+    "errors": "InvalidArgumentException."
+  },
+  "fsCoordinates": {
+    "goal": "Valider une paire GPS.",
+    "steps": [
+      "Accepter une paire vide si facultative",
+      "Convertir les deux valeurs numériques",
+      "Contrôler latitude et longitude."
+    ],
+    "result": "Paire de nombres ou paire null.",
+    "security": "Aucune coordonnée inventée, pas de paire partielle.",
+    "errors": "InvalidArgumentException."
+  },
+  "fsSaveDonorLocation": {
+    "goal": "Enregistrer le GPS d’un donneur.",
+    "steps": [
+      "Vérifier le rôle et le statut",
+      "Contrôler la paire GPS",
+      "Mettre à jour le profil du seul donneur."
+    ],
+    "result": "Aucun retour.",
+    "security": "Identifiant acteur fourni par le contrôleur authentifié.",
+    "errors": "DomainException, validation GPS ou PDO."
+  },
+  "fsCreateDonorProfile": {
+    "goal": "Créer ou modifier le profil du donneur.",
+    "steps": [
+      "Valider activité, contact et localisation",
+      "Stocker photo et justificatif si présents",
+      "Enregistrer le profil et réinitialiser la vérification professionnelle."
+    ],
+    "result": "Aucun retour.",
+    "security": "Type lié au compte, statut calculé côté serveur et justificatif privé.",
+    "errors": "Champs, documents ou coordonnées invalides."
+  },
+  "fsCanPublish": {
+    "goal": "Vérifier le droit de publier.",
+    "steps": [
+      "Relire le compte actif",
+      "Exiger un profil configuré",
+      "Exiger une validation réelle pour les professionnels."
+    ],
+    "result": "Profil donneur autorisé.",
+    "security": "Un simple champ POST ne peut pas donner le statut vérifié.",
+    "errors": "DomainException."
+  },
+  "fsDate": {
+    "goal": "Normaliser une date et heure de formulaire.",
+    "steps": [
+      "Convertir le séparateur datetime-local",
+      "Analyser strictement le calendrier",
+      "Renvoyer un horodatage SQL."
+    ],
+    "result": "Date au format Y-m-d H:i:s.",
+    "security": "Rejette dates impossibles et formats non cohérents.",
+    "errors": "InvalidArgumentException."
+  },
+  "fsValidateListingData": {
+    "goal": "Valider tous les champs d’une annonce.",
+    "steps": [
+      "Valider textes, catégorie, quantité et unité",
+      "Contrôler dates, retrait et conformité",
+      "Contrôler gratuité, plafond et allergènes."
+    ],
+    "result": "Tableau de valeurs métier normalisées.",
+    "security": "Pas de quantité nulle, date périmée ni offre payante sans activation explicite.",
+    "errors": "InvalidArgumentException ou PDO."
+  },
+  "fsWriteListing": {
+    "goal": "Écrire une annonce en respectant stock et propriété.",
+    "steps": [
+      "Valider le profil, les champs et photos",
+      "Verrouiller l’annonce et vérifier les réservations existantes",
+      "Insérer ou modifier puis associer photos et allergènes."
+    ],
+    "result": "Identifiant de l’annonce commune.",
+    "security": "Propriété vérifiée, champs critiques verrouillés et écriture transactionnelle.",
+    "errors": "Données invalides, droits, stock ou PDO."
+  },
+  "fsCreateListing": {
+    "goal": "Publier ou enregistrer le brouillon d’un donneur.",
+    "steps": [
+      "Recevoir le donneur authentifié",
+      "Appeler fsWriteListing sans identifiant",
+      "Renvoyer l’identifiant créé."
+    ],
+    "result": "Identifiant de nouvelle annonce.",
+    "security": "La validation et les autorisations restent centralisées.",
+    "errors": "Exceptions de fsWriteListing."
+  },
+  "fsUpdateListing": {
+    "goal": "Modifier une annonce appartenant au donneur.",
+    "steps": [
+      "Recevoir l’identifiant et le propriétaire",
+      "Appeler fsWriteListing en modification",
+      "Renvoyer le même identifiant."
+    ],
+    "result": "Identifiant de l’annonce modifiée.",
+    "security": "Aucune modification d’une annonce d’autrui.",
+    "errors": "Exceptions de fsWriteListing."
+  },
+  "fsListingStatus": {
+    "goal": "Annuler ou republier une annonce.",
+    "steps": [
+      "Verrouiller l’annonce du propriétaire",
+      "Refuser des réservations encore actives",
+      "Annuler ou revérifier publication, dates et stock."
+    ],
+    "result": "Aucun retour.",
+    "security": "Pas de suppression de l’historique et pas de republication périmée.",
+    "errors": "DomainException, action invalide ou PDO."
+  },
+  "fsCalculateDistance": {
+    "goal": "Calculer la distance Haversine en kilomètres.",
+    "steps": [
+      "Valider les deux positions",
+      "Convertir les angles en radians",
+      "Calculer puis retourner la distance sphérique."
+    ],
+    "result": "Distance en kilomètres.",
+    "security": "Bornes GPS vérifiées et arrondis numériques protégés.",
+    "errors": "InvalidArgumentException."
+  },
+  "fsPublicListingWhere": {
+    "goal": "Centraliser les conditions de visibilité publique.",
+    "steps": [
+      "Exiger publication, stock et conformité",
+      "Vérifier toutes les échéances et le donneur",
+      "Appliquer la gratuité par défaut."
+    ],
+    "result": "Fragment SQL provenant du code.",
+    "security": "Aucune valeur client dans le fragment et aucun contournement de vérification.",
+    "errors": "Aucune exception attendue."
+  },
+  "fsListingPayload": {
+    "goal": "Construire les données publiques d’une annonce.",
+    "steps": [
+      "Convertir les types et horaires",
+      "Ajouter donneur public et réputation réelle",
+      "Supprimer le GPS des particuliers et toutes les adresses exactes."
+    ],
+    "result": "Tableau public pour cartes et JSON.",
+    "security": "Aucun justificatif, hachage ou adresse privée dans le résultat.",
+    "errors": "Données SQL attendues correctement formées."
+  },
+  "fsGetAvailableListings": {
+    "goal": "Rechercher un catalogue SQL paginé.",
+    "steps": [
+      "Construire les filtres autorisés et le comptage",
+      "Choisir un tri en liste blanche",
+      "Limiter la requête et sérialiser les offres publiques."
+    ],
+    "result": "Offres, total, page et nombre de pages.",
+    "security": "Paramètres préparés, pagination bornée et visibilité commune.",
+    "errors": "Coordonnées invalides pour tri distance ou PDO."
+  },
+  "fsGetNearbyDonors": {
+    "goal": "Rechercher les donneurs FoodShare pertinents.",
+    "steps": [
+      "Vérifier position ou ville et rayon",
+      "Sélectionner les donneurs avec offres disponibles",
+      "Calculer les distances autorisées et trier."
+    ],
+    "result": "Donneurs publics avec liens et distances éventuelles.",
+    "security": "Aucun GPS de particulier et aucun restaurant provenant d’un annuaire externe.",
+    "errors": "Entrées GPS/rayon invalides ou PDO."
+  },
+  "fsRecordView": {
+    "goal": "Enregistrer une consultation dédupliquée.",
+    "steps": [
+      "Vérifier la visibilité de l’offre",
+      "Ignorer le propriétaire et hacher une clé de session aléatoire",
+      "Insérer une seule vue par annonce et jour."
+    ],
+    "result": "Aucun retour.",
+    "security": "Aucune IP conservée, contrainte unique empêchant les répétitions.",
+    "errors": "Erreur PDO."
+  },
+  "fsGetFavoriteListings": {
+    "goal": "Lire les favoris d’un bénéficiaire avec disponibilité.",
+    "steps": [
+      "Vérifier le rôle",
+      "Joindre favoris et annonces du compte",
+      "Renvoyer une page en marquant les offres indisponibles."
+    ],
+    "result": "Liste des offres sauvegardées.",
+    "security": "Favoris filtrés par le compte acteur et adresses non exposées.",
+    "errors": "Droits ou PDO."
+  },
+  "fsAddFavorite": {
+    "goal": "Ajouter un favori sans doublon.",
+    "steps": [
+      "Vérifier le compte bénéficiaire",
+      "Vérifier l’offre",
+      "Insérer en respectant la clé unique."
+    ],
+    "result": "Aucun retour.",
+    "security": "Association utilisateur/offre unique en base.",
+    "errors": "Offre inconnue, rôle ou PDO."
+  },
+  "fsRemoveFavorite": {
+    "goal": "Retirer un favori du compte.",
+    "steps": [
+      "Vérifier le rôle bénéficiaire",
+      "Limiter la suppression au couple utilisateur/offre",
+      "Exécuter la suppression préparée."
+    ],
+    "result": "Aucun retour.",
+    "security": "Ne peut pas supprimer les favoris d’un autre compte.",
+    "errors": "Rôle ou PDO."
+  },
+  "fsCheckReservationLimit": {
+    "goal": "Imposer trois réservations actives maximum.",
+    "steps": [
+      "Compter demandes et confirmations encore dans leur délai",
+      "Comparer à trois",
+      "Refuser si le plafond est atteint."
+    ],
+    "result": "Aucun retour si autorisé.",
+    "security": "Appelée après verrouillage du bénéficiaire pour résister aux courses.",
+    "errors": "DomainException ou PDO."
+  },
+  "fsCheckAvailability": {
+    "goal": "Vérifier une offre avant réservation.",
+    "steps": [
+      "Contrôler quantité, état et dates",
+      "Vérifier stock, gratuité et donneur",
+      "Contrôler le plafond propre à l’annonce."
+    ],
+    "result": "Aucun retour si disponible.",
+    "security": "Appelée sous verrou d’annonce, contrôle serveur complet.",
+    "errors": "DomainException ou donnée invalide."
+  },
+  "fsReservationHistory": {
+    "goal": "Historiser une transition de réservation.",
+    "steps": [
+      "Recevoir réservation, acteur et états",
+      "Préparer l’événement",
+      "Insérer le motif et la date."
+    ],
+    "result": "Aucun retour.",
+    "security": "Acteur nullable seulement pour la tâche système et clé étrangère vers la réservation.",
+    "errors": "Erreur PDO."
+  },
+  "fsCreateReservation": {
+    "goal": "Réserver atomiquement des aliments.",
+    "steps": [
+      "Verrouiller bénéficiaire puis annonce",
+      "Vérifier limites et disponibilité puis créer un instantané",
+      "Décrémenter le stock et écrire historique/notification."
+    ],
+    "result": "Identifiant, quantité restante et statut.",
+    "security": "Transaction, interdiction des doublons actifs, code aléatoire à confirmation.",
+    "errors": "Stock, limite, compte non autorisé ou PDO."
+  },
+  "fsLockedReservation": {
+    "goal": "Verrouiller une réservation dans un ordre commun.",
+    "steps": [
+      "Trouver les identifiants de rattachement",
+      "Verrouiller bénéficiaire puis annonce",
+      "Verrouiller la réservation et relire son état."
+    ],
+    "result": "Réservation verrouillée avec propriétaire de l’annonce.",
+    "security": "À utiliser dans une transaction pour éviter les cycles de verrouillage.",
+    "errors": "Réservation introuvable ou PDO."
+  },
+  "fsChangeReservation": {
+    "goal": "Gérer confirmation, refus, annulation ou absence.",
+    "steps": [
+      "Verrouiller et contrôler l’acteur/propriété",
+      "Vérifier la transition, le délai et le motif",
+      "Modifier l’état, rendre le stock si nécessaire et historiser."
+    ],
+    "result": "Aucun retour.",
+    "security": "Machine d’états contrôlée et restitution une seule fois.",
+    "errors": "Transition ou acteur refusé, motif invalide, PDO."
+  },
+  "fsCancelReservation": {
+    "goal": "Annuler la réservation du bénéficiaire.",
+    "steps": [
+      "Recevoir la demande et le bénéficiaire",
+      "Déléguer la transition annuler",
+      "Appliquer les règles de délai et restitution."
+    ],
+    "result": "Aucun retour.",
+    "security": "Le contrôle de propriété est dans la transition centrale.",
+    "errors": "DomainException ou PDO."
+  },
+  "fsValidatePickup": {
+    "goal": "Confirmer une remise réelle avec un code unique.",
+    "steps": [
+      "Contrôler format et tentatives",
+      "Verrouiller la réservation du donneur et vérifier créneau/statut",
+      "Enregistrer retrait, éventuelles espèces réelles et historique."
+    ],
+    "result": "Identifiant de la réservation terminée.",
+    "security": "Code non réutilisable, propriétaire contrôlé et remise attestée.",
+    "errors": "Code, créneau ou statut invalide, espèces non confirmées, PDO."
+  },
+  "fsRateDonor": {
+    "goal": "Enregistrer une évaluation après retrait.",
+    "steps": [
+      "Valider les cinq notes et le commentaire",
+      "Verrouiller la réservation de l’auteur",
+      "Exiger un retrait réel et insérer un avis unique."
+    ],
+    "result": "Aucun retour.",
+    "security": "Pas d’avis sans remise et contrainte anti-doublon.",
+    "errors": "Note invalide, retrait manquant, doublon ou PDO."
+  },
+  "fsExpireReservations": {
+    "goal": "Traiter les délais dépassés en ligne de commande.",
+    "steps": [
+      "Sélectionner les demandes dépassées",
+      "Verrouiller et expirer avec restitution/historique",
+      "Fermer les offres expirées et purger les anciens compteurs."
+    ],
+    "result": "Nombre de réservations expirées.",
+    "security": "Réservée au CLI, rejouable et ne déclare jamais une absence automatiquement.",
+    "errors": "Usage HTTP refusé ou PDO."
+  },
+  "fsUpdateUserProfile": {
+    "goal": "Modifier identité, photo et préférences du compte.",
+    "steps": [
+      "Valider les informations et téléversements",
+      "Exiger le mot de passe actuel pour les changements sensibles",
+      "Mettre à jour dans une transaction et renouveler la session."
+    ],
+    "result": "Aucun retour.",
+    "security": "Rôle et statut non modifiables par le formulaire.",
+    "errors": "Données, ancien mot de passe, email unique ou PDO."
+  },
+  "fsReportPeriod": {
+    "goal": "Déterminer les bornes d’un rapport.",
+    "steps": [
+      "Valider mois et année",
+      "Accepter une plage de dates stricte si fournie",
+      "Renvoyer début inclus et fin exclue."
+    ],
+    "result": "Deux dates SQL.",
+    "security": "Bornes de calendrier et ordre de la période contrôlés.",
+    "errors": "InvalidArgumentException."
+  },
+  "fsGetDonorStatistics": {
+    "goal": "Calculer des indicateurs à partir des données réelles.",
+    "steps": [
+      "Vérifier le donneur et la période",
+      "Agréger annonces, réservations, vues et avis",
+      "Grouper publications, catégories et retraits par unité."
+    ],
+    "result": "Tableau des métriques et séries des cinq graphiques.",
+    "security": "Toutes les requêtes filtrent le donneur, aucune quantité fictive.",
+    "errors": "Compte non autorisé ou PDO."
+  },
+  "fsGenerateDonorPdfReport": {
+    "goal": "Produire un véritable rapport PDF.",
+    "steps": [
+      "Charger Dompdf et les statistiques du donneur",
+      "Composer logo, période, indicateurs et tableaux d’évolution",
+      "Rendre le document A4 et renvoyer les octets."
+    ],
+    "result": "Octets PDF, préfixe %PDF.",
+    "security": "Ressources distantes/PHP désactivées, sorties échappées et accès du propriétaire.",
+    "errors": "Dompdf absent, stockage temporaire ou rendu impossible."
+  },
+  "fsValidateProfessional": {
+    "goal": "Consigner une décision administrative professionnelle.",
+    "steps": [
+      "Vérifier administrateur et décision motivée",
+      "Verrouiller le profil avec justificatif",
+      "Enregistrer statut, date, historique et notification."
+    ],
+    "result": "Aucun retour.",
+    "security": "Seul un compte administrateur actif est accepté.",
+    "errors": "Décision, justificatif, rôle ou PDO."
+  },
+"fs_database": {
+    "goal": "Partager une seule connexion PDO par requête.",
+    "steps": [
+      "Lire les paramètres centralisés",
+      "Ouvrir une connexion avec erreurs exceptionnelles et préparations natives",
+      "Mémoriser le résultat et ne pas relancer une connexion échouée."
+    ],
+    "result": "PDO ou null si connexion impossible.",
+    "security": "Aucun mot de passe dans les sorties, aucun DDL lors d’une page.",
+    "errors": "Retour null en cas de refus MySQL."
+  },
+  "fs_is_database_available": {
+    "goal": "Vérifier la connexion et la migration attendue.",
+    "steps": [
+      "Obtenir le PDO central",
+      "Lire schema_migrations sans modifier la base",
+      "Mémoriser la présence de la version attendue."
+    ],
+    "result": "Booléen indiquant un schéma utilisable.",
+    "security": "Contrôle en lecture seule, aucune fausse disponibilité basée sur le seul port réseau.",
+    "errors": "Retour false si connexion ou schéma absent."
+  },
+  "fs_e": {
+    "goal": "Échapper les données avant inclusion HTML.",
+    "steps": [
+      "Refuser les valeurs non scalaires",
+      "Convertir en texte",
+      "Encoder les caractères HTML spéciaux en UTF-8."
+    ],
+    "result": "Texte HTML sûr.",
+    "security": "ENT_QUOTES et ENT_SUBSTITUTE contre les injections HTML.",
+    "errors": "Aucune exception métier attendue."
+  },
+  "fs_url": {
+    "goal": "Construire une URL locale dans le dossier courant.",
+    "steps": [
+      "Lire le chemin du script",
+      "Remonter depuis actions si nécessaire",
+      "Ajouter le chemin relatif demandé."
+    ],
+    "result": "URL relative à FoodShare.",
+    "security": "Routes internes uniquement, aucune origine fournie par l’utilisateur.",
+    "errors": "Aucune exception métier attendue."
+  },
+  "fs_csrf_token": {
+    "goal": "Créer ou conserver un jeton de formulaire.",
+    "steps": [
+      "Vérifier la présence du jeton de session",
+      "Générer 32 octets aléatoires si nécessaire",
+      "Renvoyer leur encodage hexadécimal."
+    ],
+    "result": "Jeton CSRF de la session.",
+    "security": "Aléa cryptographique et renouvellement à l’authentification.",
+    "errors": "Erreur du générateur aléatoire."
+  },
+  "fs_verify_csrf": {
+    "goal": "Vérifier un jeton POST ou un en-tête AJAX.",
+    "steps": [
+      "Lire le jeton soumis",
+      "Exiger une chaîne",
+      "Comparer au jeton de session avec hash_equals."
+    ],
+    "result": "Booléen de validité.",
+    "security": "Rejet des tableaux, comparaison résistante aux différences temporelles.",
+    "errors": "False pour un jeton absent ou invalide."
+  },
+  "fs_current_user": {
+    "goal": "Relire l’identité et la suspension d’une session.",
+    "steps": [
+      "Vérifier la présence de la session",
+      "Relire compte, rôle et statut en base",
+      "Supprimer l’identité si le compte est absent, suspendu ou la base indisponible."
+    ],
+    "result": "Identité limitée ou null.",
+    "security": "Pas de hachage de mot de passe dans la session publique.",
+    "errors": "Null si vérification impossible."
+  },
+  "fs_login_user": {
+    "goal": "Établir une session après vérification d’identité.",
+    "steps": [
+      "Régénérer l’identifiant de session",
+      "Garder uniquement les champs autorisés",
+      "Renouveler le jeton CSRF et effacer les anciens compteurs locaux."
+    ],
+    "result": "Aucun retour.",
+    "security": "Ne doit recevoir qu’un utilisateur authentifié par le traitement serveur.",
+    "errors": "Échec de session PHP possible."
+  },
+  "fs_flash": {
+    "goal": "Conserver un message après redirection.",
+    "steps": [
+      "Recevoir le type et le texte",
+      "Ajouter le message à la session",
+      "Laisser la page suivante le consommer."
+    ],
+    "result": "Aucun retour.",
+    "security": "Les messages sont échappés dans le composant d’affichage.",
+    "errors": "Stockage de session indisponible."
+  },
+  "fs_flashes": {
+    "goal": "Consommer les messages de session une seule fois.",
+    "steps": [
+      "Lire la liste des messages",
+      "La retirer de la session",
+      "Renvoyer la liste au header."
+    ],
+    "result": "Liste de messages.",
+    "security": "Pas de conservation répétée de notifications sensibles dans la page.",
+    "errors": "Aucune exception métier attendue."
+  },
+  "fs_redirect": {
+    "goal": "Arrêter le traitement après une redirection locale.",
+    "steps": [
+      "Construire l’URL FoodShare",
+      "Envoyer Location avec le code 303",
+      "Terminer la requête."
+    ],
+    "result": "Aucun retour.",
+    "security": "Évite les doubles soumissions et destinations externes.",
+    "errors": "En-têtes déjà envoyés si mal appelée."
+  },
+  "fs_json": {
+    "goal": "Envoyer une réponse JSON non mise en cache.",
+    "steps": [
+      "Fixer statut et type de contenu",
+      "Encoder le tableau en UTF-8",
+      "Arrêter la requête."
+    ],
+    "result": "Aucun retour.",
+    "security": "Cache-Control no-store et erreurs d’encodage exceptionnelles.",
+    "errors": "JsonException si données non encodables."
+  },
+  "fs_database_help": {
+    "goal": "Expliquer les prérequis d’une base indisponible.",
+    "steps": [
+      "Construire un message sans identifiants",
+      "Appliquer la traduction disponible",
+      "Indiquer .env et la commande d’installation."
+    ],
+    "result": "Texte d’aide public.",
+    "security": "Aucun secret ou détail de connexion affiché.",
+    "errors": "Aucune exception métier attendue."
+  },
+  "fs_filter_offers": {
+    "goal": "Conserver le filtre pur pour les tests de compatibilité historiques.",
+    "steps": [
+      "Normaliser mots-clés, catégories et villes",
+      "Combiner les filtres sur la liste reçue",
+      "Calculer les distances et appliquer le tri demandé."
+    ],
+    "result": "Liste filtrée et triée.",
+    "security": "N’effectue aucune écriture, le catalogue de production utilise le filtre SQL paginé.",
+    "errors": "Données de test mal formées."
+  },
+  "fs_favorite_ids": {
+    "goal": "Lire les identifiants des favoris de la session.",
+    "steps": [
+      "Vérifier un compte bénéficiaire et le PDO",
+      "Sélectionner ses favoris",
+      "Convertir les identifiants en entiers."
+    ],
+    "result": "Liste d’identifiants.",
+    "security": "Filtrage par compte, aucun favori d’un autre utilisateur.",
+    "errors": "Erreur PDO si schéma incohérent."
+  }
+}
