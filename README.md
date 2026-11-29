@@ -1,140 +1,217 @@
 # FoodShare
 
-Plateforme universitaire unique en PHP 8.1+, MySQL/PDO, HTML, CSS et JavaScript. Les pages publiques existantes, le logo, la palette, le footer, les langues FR/EN/AR et le thème clair/sombre sont conservés. Les donneurs et bénéficiaires utilisent les mêmes lignes de la table native `listings`.
+FoodShare est une plateforme universitaire de partage alimentaire. Elle permet aux donneurs de publier leurs surplus et aux bénéficiaires de rechercher des offres, de réserver une quantité disponible et de confirmer un retrait. L’administration valide les professionnels et gère les catégories, les comptes et les messages de contact.
 
-## Installation dans XAMPP
+Le projet utilise PHP, MySQL/PDO, HTML, CSS et JavaScript. Les interfaces sont disponibles en français, anglais et arabe, avec prise en charge du RTL et des thèmes clair/sombre.
 
-Depuis `C:\xampp\htdocs\Projet_FoodShare` :
+## Fonctionnalités et rôles
+
+| Rôle | Principales possibilités |
+| --- | --- |
+| Visiteur | Catalogue SQL paginé, recherche, filtres, détail des offres, favoris locaux, informations et contact |
+| Bénéficiaire | Favoris du compte, recherche par ville ou carte, réservations, historique, code de retrait, avis après retrait et profil |
+| Donneur particulier | Profil donneur, publication et gestion des annonces, suivi des demandes, confirmation du retrait, statistiques et export PDF |
+| Donneur professionnel | Fonctions donneur ; justificatif et validation administrative nécessaires pour publier |
+| Administrateur | Validation/refus motivé des professionnels, historique des décisions, catégories, statut des utilisateurs et messages |
+
+L’inscription publique propose uniquement bénéficiaire, donneur particulier et donneur professionnel. Le rôle administrateur est attribué côté serveur par le propriétaire du projet.
+
+## Technologies et prérequis
+
+- **PHP 8.3 conseillé**, version utilisée pour les vérifications documentées. Le minimum déclaré dans `composer.json` est PHP 8.1.
+- **MySQL 8.0** pour le schéma natif documenté ; serveur local configuré sur **127.0.0.1:3306**. Vérifier le moteur et le port utilisés par XAMPP : une instance MariaDB distincte ne partage pas automatiquement cette base.
+- **Composer** pour restaurer les versions verrouillées dans `composer.lock`.
+- Extensions PHP : **PDO, pdo_mysql, fileinfo, DOM, mbstring et iconv**. L’extension **cURL** est nécessaire aux suites de tests HTTP.
+- **Apache/XAMPP**, ou le serveur de développement PHP avec `router.php`.
+- Un navigateur récent. **Node.js 22** et Chrome sont utilisés par certaines suites navigateur ; ils ne sont pas nécessaires au fonctionnement PHP du site.
+
+Dompdf est installé dans `vendor/` par Composer. **Leaflet 1.9.4** et **Chart.js 4.5.1** sont fournis dans `assets/vendor/` avec leurs licences ; ce dossier fait partie des sources nécessaires. Les tuiles OpenStreetMap nécessitent un accès Internet.
+
+## Structure du projet
+
+```text
+Projet_FoodShare/
+├── *.php               Pages publiques, authentification et espaces privés
+├── actions/            Points d’entrée des actions et recherches AJAX
+├── includes/           Bootstrap, fonctions métier et composants de présentation
+├── config/             Chargement de configuration et paramètres sans secrets
+├── assets/             CSS, JavaScript, images, bibliothèques et licences
+├── data/               Fixtures de démonstration utilisées par les scripts/tests
+├── database/           Schéma natif, migrations et scripts CLI
+├── docs/               Documentation technique, MLD et rapport PDF
+├── tests/              Tests PHP et scripts navigateur
+├── storage/            Sauvegardes, justificatifs et fichiers locaux privés
+├── uploads/            Fichiers téléversés localement
+├── vendor/             Dépendances restaurées par Composer
+├── .env.example        Modèle de configuration sans identifiants réels
+├── .htaccess           Protection des chemins internes sous Apache
+└── router.php          Routeur et protection du serveur PHP de développement
+```
+
+Les contenus locaux de `storage/`, `uploads/` et `vendor/` ne sont pas distribués avec le code source ; conserver leurs fichiers de protection versionnés. Aucun compte utilisateur ni fichier privé de la base locale n’est nécessaire pour publier les sources.
+
+## Installation avec XAMPP
+
+### 1. Préparer PHP et la configuration locale
+
+Placer le projet dans `C:\xampp\htdocs\Projet_FoodShare`, puis ouvrir PowerShell dans ce dossier :
 
 ```powershell
+Set-Location C:\xampp\htdocs\Projet_FoodShare
+php -v
+php --ini
+composer --version
 if (-not (Test-Path -LiteralPath '.env')) { Copy-Item -LiteralPath '.env.example' -Destination '.env' }
+```
+
+**Éditer ensuite `.env` avant de lancer l’installation.** Remplacer tous les placeholders par les paramètres de son propre serveur MySQL :
+
+```env
+FOODSHARE_DB_HOST=127.0.0.1
+FOODSHARE_DB_PORT=3306
+FOODSHARE_DB_NAME=foodshare
+FOODSHARE_DB_USER=VOTRE_UTILISATEUR_MYSQL
+FOODSHARE_DB_PASSWORD=VOTRE_MOT_DE_PASSE
+```
+
+Le site utilise `FOODSHARE_DB_USER` et `FOODSHARE_DB_PASSWORD`. Les variables optionnelles `FOODSHARE_DB_ADMIN_USER` et `FOODSHARE_DB_ADMIN_PASSWORD` servent à la maintenance et aux migrations. Remplacer également leurs placeholders si ces lignes sont conservées ; les retirer ou les commenter pour utiliser le compte principal lors de l’installation.
+
+Le compte applicatif doit disposer des droits SELECT, INSERT, UPDATE et DELETE sur la base cible. Le compte de maintenance doit disposer en plus des droits nécessaires au schéma : CREATE, ALTER, INDEX, REFERENCES et CREATE VIEW. Le provisionnement relève du propriétaire du serveur. Le script facultatif `database/provision-user.php` est spécifique à la base `foodshare` et au nom applicatif prévu dans son code ; il crée un compte MySQL et modifie la configuration locale. Il n’est pas une étape automatique de ce guide.
+
+Les variables d’environnement déjà définies dans le système ont priorité sur `.env`. Ce fichier reste local et ne doit jamais être envoyé sur GitHub. Le PHP utilisé par Apache et celui utilisé en ligne de commande peuvent avoir des versions et des extensions différentes : vérifier les deux installations.
+
+### 2. Restaurer les dépendances
+
+```powershell
 composer install --no-interaction --prefer-dist
+composer check-platform-reqs
+```
+
+Composer restaure `vendor/` depuis le fichier verrouillé. Aucune installation npm n’est requise pour lancer l’application.
+
+### 3. Préparer ou mettre à niveau la base
+
+**Base existante FoodShare :** sélectionner le serveur et le port qui contiennent réellement cette base. Ne pas réimporter `schema.sql` ni les anciens jeux de démonstration. Sauvegarder la base avant toute opération de maintenance.
+
+**Nouvelle installation :** créer avec l’outil MySQL de son choix une base **vide et dédiée**, avec le jeu de caractères `utf8mb4`. Dans cette base vide uniquement, importer `database/schema.sql`. Ce fichier contient la structure native, sans comptes ni données personnelles. Configurer les droits et les variables `.env` pour cette même base.
+
+Dans les deux cas, lancer ensuite l’installateur CLI sur la base cible :
+
+```powershell
 php database/install.php
 ```
 
-La configuration locale vérifiée est **127.0.0.1:3306**, base **foodshare**, compte applicatif **foodshare_app**. Le choix du serveur 3306 conserve la base existante ; MariaDB sur 3307 ne contient pas foodshare. Tous les secrets restent dans **.env**, ignoré par Git. Les variables système sont prioritaires.
+L’installateur exige une base existante et les tables natives `users`, `listings` et `reservations`. Il détecte le schéma, prend un verrou MySQL, sauvegarde les tables dans `storage/database/` avant une nouvelle migration et applique la version `20261127_native_schema_v2`, notamment ses vues de lecture. Une seconde exécution ne réimporte pas les données. Les DDL MySQL ne sont pas transactionnels ; les contrôles permettent une reprise après une interruption. Aucun DDL n’est exécuté lors d’une visite du site.
 
-L’installateur utilise les variables locales optionnelles FOODSHARE_DB_ADMIN_USER / FOODSHARE_DB_ADMIN_PASSWORD pour les migrations ; le site utilise uniquement FOODSHARE_DB_USER / FOODSHARE_DB_PASSWORD. Il exige la base existante, détecte son schéma natif, sauvegarde ses tables dans storage/database avant toute nouvelle migration, puis applique **20261127_native_schema_v2**. Il ne crée aucune seconde structure users/offres/commandes et ne touche pas aux autres bases. Un verrou MySQL empêche deux installations simultanées. Les DDL ne sont pas transactionnels ; les ajouts sont contrôlés pour permettre une reprise.
+**Limite de l’installation neuve :** `schema.sql` et l’installateur ne peuplent pas les catégories ni les allergènes. Le catalogue reste vide au départ ; ajouter les catégories depuis l’administration avant de publier des annonces. Les scripts de démonstration nécessitent leurs référentiels attendus : ils ne constituent pas une initialisation universelle d’une base vide.
 
-La connexion, l’installation et **34 contrôles HTTP/MySQL ont réussi sur cette base réelle**, avec deux comptes et une annonce TEST-CONNEXION fictifs. Consulter le [diagnostic MySQL et les corrections](docs/MYSQL-REPAIR.md). Aucun DDL n’est exécuté pendant une visite.
+`database/foodshare.sql` et les migrations anciennes sont conservés comme archives de l’évolution du projet. Leur schéma diffère du schéma natif actuel : ne pas les appliquer à la suite de cette procédure.
 
-Une fois Apache et MySQL démarrés dans XAMPP, ouvrir :
+### 4. Démarrer et ouvrir le site
 
-**http://localhost/Projet_FoodShare/index.php**
+Dans XAMPP, démarrer Apache et le serveur MySQL configuré, puis ouvrir :
 
-Ou utiliser le serveur PHP local :
+- Accueil : **http://localhost/Projet_FoodShare/index.php**
+- Connexion : **http://localhost/Projet_FoodShare/connexion.php**
+- Administration : **http://localhost/Projet_FoodShare/admin.php**, après authentification avec un compte autorisé.
+
+Le serveur PHP local constitue une autre possibilité :
 
 ```powershell
 Set-Location C:\xampp\htdocs\Projet_FoodShare
 php -S 127.0.0.1:8088 -t . router.php
 ```
 
-Ouvrir **http://127.0.0.1:8088/index.php**, arrêter par Ctrl+C. Le routeur bloque les configurations, données, sources internes et justificatifs ; Apache utilise les .htaccess.
+Ouvrir **http://127.0.0.1:8088/index.php** ; arrêter le serveur avec Ctrl+C. Le routeur protège les configurations et chemins internes. Apache utilise les `.htaccess` : activer leur prise en compte et les modules de réécriture nécessaires dans sa configuration locale.
 
-Les extensions PHP PDO MySQL, fileinfo, mbstring et DOM sont utilisées. Composer installe Dompdf et ses dépendances dans `vendor/`. Leaflet 1.9.4 et Chart.js 4.5.1 sont fournis localement sous `assets/vendor/` avec leurs licences ; OpenStreetMap fournit les tuiles en ligne. Les fichiers SQL initiaux `database/foodshare.sql` et les migrations de 20261106 restent des archives du projet : **ne pas réimporter le jeu initial dans une base existante**. Utiliser le nouvel installateur.
+## Architecture et administration
 
-## Compte MySQL dédié et droits
-
-Le compte **foodshare_app@localhost** a été créé avec un secret aléatoire distinct et uniquement SELECT, INSERT, UPDATE, DELETE sur foodshare.*. Aucun droit global, CREATE, ALTER ou GRANT OPTION ne lui est accordé. La connexion a été vérifiée avant la mise à jour de .env.
-
-Les migrations utilisent le compte de maintenance conservé uniquement dans .env. Celui-ci doit disposer des droits de lecture/écriture, CREATE, ALTER, INDEX, REFERENCES et CREATE VIEW. Le script CLI `php database/provision-user.php` prépare le compte applicatif depuis un compte administrateur local ; il ne remplace jamais le mot de passe d’un compte existant. Le mot de passe root n’a pas été changé.
-
-## Architecture et routes
-
-| Espace | Pages et responsabilités |
+| Espace ou couche | Fichiers principaux |
 | --- | --- |
-| Visiteur | index.php, offres.php, a-propos.php, comment-ca-marche.php, contact.php ; catalogue SQL paginé, recherche, filtres, détails, favoris localStorage |
-| Authentification | inscription.php, connexion.php, deconnexion.php ; trois choix publics : bénéficiaire, donneur particulier, donneur professionnel |
-| Donneur | profil-donneur.php (premier accès), donneur.php, annonces.php, annonce.php, reservations-donneur.php, retrait.php, statistiques.php, rapport.php |
-| Bénéficiaire | beneficiaire.php, favoris.php, carte.php, commandes.php, profil.php |
-| Administrateur | admin.php et justificatif.php ; validation/refus motivé, historique, catégories, utilisateurs, messages |
-| Métier | includes/auth.php, listings.php, reservations.php, statistics.php chargés depuis domain.php/bootstrap.php |
-| Stockage | config/database.php lit .env ; fs_database() est l’unique connexion PDO partagée pendant une requête web |
-| Composants | header/footer/offre-card existants, space-ui.php, stats-panel.php, map-panel.php ; mêmes styles et mécanismes de langue/thème |
-| Actions | actions/reserver.php, toggle_favori.php, sync-favoris.php, rechercher_offres.php, donneurs-proches.php, vue.php |
-| Installation | database/install.php, schema.sql, migrations/20261127_native.php et 20261127_native_views.php |
+| Public | `index.php`, `offres.php`, `a-propos.php`, `comment-ca-marche.php`, `contact.php` |
+| Authentification | `inscription.php`, `connexion.php`, `deconnexion.php` |
+| Donneur | `profil-donneur.php`, `donneur.php`, `annonces.php`, `annonce.php`, `reservations-donneur.php`, `retrait.php`, `statistiques.php`, `rapport.php` |
+| Bénéficiaire | `beneficiaire.php`, `favoris.php`, `carte.php`, `commandes.php`, `profil.php` |
+| Administration | `admin.php`, `justificatif.php` ; présentation dédiée dans `assets/css/admin.css` |
+| Métier | `includes/auth.php`, `includes/listings.php`, `includes/reservations.php`, `includes/statistics.php` |
+| Initialisation | `includes/bootstrap.php`, `includes/domain.php`, `config/database.php` |
+| Composants | `includes/header.php`, `footer.php`, `offre-card.php`, `space-ui.php`, `stats-panel.php`, `map-panel.php` |
+| Actions | `actions/reserver.php`, `toggle_favori.php`, `sync-favoris.php`, `rechercher_offres.php`, `donneurs-proches.php`, `vue.php` et `langue.php` |
 
-Les clés utilisées dans les interfaces restent compatibles grâce à 14 vues de lecture fs_*. Les tables natives conservent leurs noms et données : users, listings, reservations, favorites, business_profiles. Les rôles SQL donneur_particulier / donneur_pro sont présentés comme offreur dans le PHP ; admin devient administrateur. Les écritures visent explicitement les tables natives. Le statut utilisateur est relu à chaque requête.
+Les écritures visent les tables natives `users`, `listings`, `reservations`, `favorites` et `business_profiles`. **14 vues de lecture `fs_*`** adaptent leurs noms aux fonctions PHP : `donneur_particulier` et `donneur_pro` deviennent `offreur`, tandis que le rôle SQL **`admin` devient `administrateur`** dans `fs_users`. Le statut utilisateur est relu à chaque requête.
 
-Pour disposer d’un administrateur, créer un compte dédié sans activité donneur ni réservation, puis exécuter **uniquement sur le serveur, avec l’autorité de son propriétaire** :
+Le propriétaire du serveur attribue les accès administratifs. Aucun compte administrateur ni mot de passe réel n’est fourni dans ce dépôt. Le script CLI existant `database/admin.php --promote-existing` **promeut un compte existant** sans activité donneur ni réservation ; il ne crée pas directement un nouvel utilisateur administrateur. Il ne doit pas être présenté comme une procédure de création directe. Aucun rôle administratif n’est ajouté au formulaire public.
 
-```powershell
-php database/admin.php --promote-existing adresse-du-compte-dedie
-```
+L’[interface Admin](admin.php) dispose d’une navigation par sections, de cartes de validation, de catégories et de tableaux adaptés aux petits écrans ; ses [styles dédiés](assets/css/admin.css) sont chargés sur cette page. Les espaces Donneur et Bénéficiaire utilisent leurs propres feuilles de présentation.
 
-Se reconnecter ensuite. La commande ne fonctionne pas par HTTP.
+## Règles métier et sécurité
 
-## Base de données et MLD
+- Une publication exige un profil donneur configuré ; un professionnel doit être validé. Une modification du profil professionnel le replace en attente de validation.
+- Le catalogue sélectionne les annonces publiées, conformes, disponibles, non expirées et disposant de stock. Recherche et pagination sont effectuées en SQL.
+- Les demandes en attente réservent aussi le stock. Les transactions et verrouillages protègent les quantités ; un bénéficiaire possède au maximum trois réservations actives et une seule demande active par offre.
+- Les annulations, refus motivés et expirations restituent le stock une seule fois. Une absence est déclarée par le donneur après la fin du créneau.
+- La confirmation est automatique ou manuelle selon l’annonce. Un code de retrait de six caractères est validé une seule fois, pendant le créneau, par le propriétaire de l’annonce avec attestation de remise réelle.
+- Un avis est autorisé après le retrait confirmé, une fois par auteur et réservation. Les statistiques proviennent des données enregistrées ; kg, portions et pièces restent séparés.
+- Les favoris visiteurs sont locaux. Leur import dans le compte bénéficiaire est explicite et dédupliqué.
+- L’adresse exacte et le GPS des particuliers sont exclus du catalogue et de la carte publics. La position de recherche du bénéficiaire n’est pas conservée.
+- Les contrôles serveur utilisent requêtes préparées, rôles et propriété des ressources, CSRF, échappement HTML, cookies HttpOnly/SameSite et régénération de session à la connexion. Les échecs d’authentification sont limités par e-mail et fenêtre temporelle.
+- Les photos JPEG/PNG/WebP sont contrôlées par MIME et dimensions, avec limites de taille et noms aléatoires. Les justificatifs sont stockés dans un emplacement privé et servis à l’administrateur authentifié.
+- Les PDF donneurs sont générés par Dompdf, avec scripts PHP et ressources distantes désactivés.
 
-Le [MLD réel et ses correspondances](docs/MLD.md) décrit les **23 tables natives**, **27 clés étrangères compatibles** et **14 vues de lecture**. La migration ajoute seulement les champs et les deux tables manquantes listing_views et verification_history. Les 8 catégories, les 6 allergènes, les trois migrations historiques et toutes les données préexistantes sont conservés. Les PK/FK historiques INT signés ne sont pas convertis en UNSIGNED.
+`FOODSHARE_ALLOW_PAID=0` est la configuration par défaut. Les données historiques de prix restent conservées ; l’éventuelle activation des offres payantes relève d’une décision explicite du projet. Le fonctionnement prévu utilise les espèces au retrait ; aucun paiement en ligne n’est implémenté.
 
-## Règles fonctionnelles et sécurité
+L’expiration planifiée utilise `php database/expire.php`, à programmer toutes les cinq minutes sur l’installation cible. **Cette commande écrit en base** : elle expire les demandes, restitue leur stock et ferme les offres expirées ; elle ne déclare pas automatiquement d’absence.
 
-- Une publication exige un profil configuré ; un professionnel doit être réellement validé. Les données soumises ne peuvent pas changer son statut de vérification. Toute modification du profil professionnel le replace en attente.
-- Une annonce disponible est publiée, certifiée, non expirée, dans sa période de disponibilité, avec du stock et un donneur actif autorisé. Recherche et pagination se font en SQL avec PDO.
-- Les demandes en attente réservent aussi le stock. Verrouillage commun : bénéficiaire, annonce, réservation ; trois réservations actives maximum et une demande active par offre et bénéficiaire. Les tests utilisent deux processus réellement simultanés.
-- Annulation avant le début du retrait ; refus motivé d’une demande en attente ; absence déclarée par le donneur après la fin du créneau. Le stock est rendu une seule fois. Les changements sont historisés.
-- Confirmation automatique par défaut, ou manuelle si choisie dans l’annonce. Le code aléatoire de 6 caractères est délivré à la confirmation, validé une seule fois par le propriétaire de l’annonce pendant le créneau, avec attestation de remise réelle.
-- Un avis par auteur/réservation, uniquement après retrait confirmé. Les notes viennent des avis enregistrés ; aucun classement inventé.
-- Les favoris visiteurs restent locaux ; leur import vers le compte bénéficiaire est explicite et sans doublon. Les favoris indisponibles restent consultables.
-- Les coordonnées GPS des particuliers et leur adresse exacte sont exclues du catalogue et de la carte publics. La recherche par ville les liste sans marqueur. Les professionnels peuvent apparaître sur la carte et dans la recherche par rayon ; la position du bénéficiaire n’est pas enregistrée.
-- Requêtes préparées, contrôles serveur de rôle/propriété, CSRF, échappement HTML, cookies HttpOnly/SameSite, régénération de session à la connexion, destruction à la déconnexion. Dix échecs de connexion par e-mail sur cinq minutes sont contrôlés en base.
-- Photos JPEG/PNG/WebP, 5 Mo et 24 mégapixels maximum, cinq par annonce ; MIME et dimensions contrôlés, noms générés aléatoirement. Justificatifs PDF/images dans storage/verification, inaccessibles directement, téléchargés par l’administrateur authentifié uniquement.
-- Statistiques par période ; graphiques accessibles aussi sous forme de listes. Les quantités sont des entiers ; kg, portions et pièces restent séparés. Les vues sont dédupliquées par session/jour, sans adresse IP ; ce ne sont pas des personnes uniques garanties.
-- Les PDF utilisent Dompdf, avec scripts PHP et ressources distantes désactivés, racine locale limitée et données du seul donneur connecté.
-
-### Dons gratuits et paiement
-
-`FOODSHARE_ALLOW_PAID=0` par défaut : les annonces et réservations payantes sont refusées, y compris les anciennes offres payantes dans le catalogue. Les données historiques de prix restent conservées en base.
-
-Les champs `type_offre`, `prix`, `prix_unitaire`, `montant_total` et `cash_received_at` préparent une éventuelle évolution. **Activer FOODSHARE_ALLOW_PAID=1 requiert une autorisation explicite du projet.** Dans ce cas, prix avant réservation et montant figé, espèces au retrait seulement ; aucun paiement en ligne ni reçu d’espèces anticipé.
-
-### Expiration planifiée
-
-```powershell
-php database/expire.php
-```
-
-Planifier cette commande toutes les cinq minutes dans le Planificateur de tâches Windows avec le dossier du projet comme répertoire de démarrage. Elle expire les demandes dépassées, restitue le stock une seule fois et ferme les offres expirées. Elle ne déclare jamais automatiquement une absence. La visibilité et la réservation vérifient déjà les dates même si la tâche n’a pas encore été exécutée.
-
-### Contact
-
-Chaque message validé est enregistré dans `contact_messages` et consultable dans l’administration. Si `FOODSHARE_CONTACT_ENABLED=1`, `FOODSHARE_CONTACT_TO` et `FOODSHARE_CONTACT_FROM` sont renseignés et le transport PHP `mail()` opérationnel, un envoi est aussi tenté. L’interface distingue enregistrement en base, acceptation par le serveur de messagerie et absence d’envoi confirmé. Aucun transport SMTP n’a été configuré ou validé sur cette machine.
+Les messages de contact sont enregistrés dans `contact_messages`. Un envoi complémentaire par `mail()` nécessite `FOODSHARE_CONTACT_ENABLED=1`, les adresses locales de configuration et un transport de messagerie opérationnel. L’enregistrement d’un message ne prouve pas sa livraison par e-mail.
 
 ## Démonstration facultative
 
-```powershell
-php database/seed-demo.php
-```
+Les scripts `database/seed-demo.php` et `database/seed-realistic-demo.php` sont des **imports explicites qui écrivent en base**. Les utiliser uniquement sur une installation de test dédiée, avec les catégories et allergènes attendus déjà présents, après lecture de leurs contrôles et de leurs options. Ils ne s’exécutent jamais lors d’une visite.
 
-Import explicite et rejouable : deux comptes identifiés comme fictifs et six annonces gratuites portant la mention DÉMONSTRATION. Aucun GPS ni commerce réel inventé ; les annonces n’ont pas de localisation précise. L’import ne s’exécute jamais lors d’une visite et ne réinitialise aucun compte existant. Les dates des annonces déjà importées ne sont pas rafraîchies silencieusement.
+`seed-demo.php` crée des comptes fictifs et des annonces marquées DÉMONSTRATION. Son mot de passe de démonstration peut être fourni localement via `FOODSHARE_DEMO_PASSWORD` ; aucun compte de démonstration ne doit être réutilisé pour des accès réels. `seed-realistic-demo.php` possède des préconditions plus précises : consulter le script avant exécution. Ne pas exécuter ces imports sur une base contenant des utilisateurs réels pour simplement essayer le projet.
 
-| Compte fictif | E-mail | Mot de passe de démonstration uniquement |
-| --- | --- | --- |
-| Donneur particulier | demo-donneur@foodshare.test | DemoFood!2026 |
-| Bénéficiaire | demo-beneficiaire@foodshare.test | DemoFood!2026 |
+## Tests et résultats documentés
 
-On peut fournir un autre mot de passe de démonstration par `FOODSHARE_DEMO_PASSWORD` avant l’import. Ces comptes ne doivent pas servir à une mise en production.
+Les [vérifications MySQL](docs/MYSQL-REPAIR.md) et le [rapport des tests](docs/TESTS.md) décrivent les résultats réellement obtenus **le 27 novembre 2026**, dont 34 contrôles HTTP/MySQL sur le schéma natif. Les [vérifications de présentation](docs/UI-REFRESH.md) datent du 28 novembre 2026. Ces documents historiques ne constituent pas une nouvelle validation de la version publiée.
 
-## Vérifications exécutées
-
-Voir le [rapport actuel](docs/MYSQL-REPAIR.md) et le [rapport des vérifications](docs/TESTS.md). Le contrôle du 27 novembre 2026 a utilisé Apache et la base **foodshare:3306**, avec des fixtures identifiées TEST-CONNEXION. Les bases foodshare_demo et les bases de tests n’ont pas été modifiées.
-
-Commande de reproduction, qui ajoute explicitement de nouvelles fixtures dans foodshare :
+Exemples de vérifications de syntaxe, sans exécution du code applicatif :
 
 ```powershell
-C:\php83\php.exe tests/mysql-native-http.php --allow-foodshare-fixtures
+php -l index.php
+php -l admin.php
+php -l router.php
+node --check assets/js/main.js
 ```
 
-Elle vérifie inscription/connexion des deux rôles, hachage, redirections, profil, publication dans listings, affichage public, favoris, réservation et accès aux pages. Le rapport sans mot de passe est enregistré dans storage/tests/mysql-native-http-latest.json. Les anciennes suites dédiées au schéma français sur 33077 restent des archives et n’ont pas été relancées pour cette correction.
+Ces commandes vérifient uniquement les fichiers cités. Les suites métier nécessitent une installation et des fixtures adaptées :
 
-## Limites et préparation locale restante
+| Suite | Préconditions et effets |
+| --- | --- |
+| `tests/mysql-native-http.php --allow-foodshare-fixtures` | Apache et schéma natif ; exige explicitement la base `foodshare` sur 3306 et le compte attendu dans le script. Ajoute des comptes, annonces, favoris et réservations de test à chaque relance. À réserver à une installation de test dédiée. |
+| `tests/verify-realistic-demo.php` | Démonstration marocaine déjà importée ; vérifie les données et parcours HTTP locaux, avec traces normales d’authentification. |
+| `tests/backend-smoke.php`, `tests/public-backend.php` | Contrôles de compatibilité, traductions et fonctions publiques ; certaines options de tests publics activent des parcours SQL/HTTP. |
+| `tests/ui-presentation-contracts.php` | Compare les vues à un commit Git et à un périmètre historiques précis ; ce n’est pas un contrôle global de la version publiée. |
+| Anciennes suites MySQL/concurrence et navigateur | Plusieurs ciblent le schéma français historique et une instance isolée sur 33077. Vérifier leur compatibilité et leur configuration avant toute exécution. |
 
-La connexion et les migrations du MySQL principal sont terminées. Aucune intervention sur un mot de passe n’est requise. Les tuiles OpenStreetMap nécessitent Internet ; sans accès, la liste par ville et la saisie manuelle GPS restent disponibles. Les particuliers sont recherchables par ville et ne sont pas localisables avec un rayon GPS exact. Il n’y a pas de QR code optionnel ; le code de retrait texte fonctionne.
+Les rapports, cookies de tests et captures locales placés dans `storage/` ou dans des répertoires temporaires ne sont pas nécessaires à la publication et restent exclus. Aucun test métier ni aucune migration ne doit être lancé pour réaliser une simple opération Git.
 
-Les quantités sont entières, y compris les kg. Les nouveaux titres et éléments principaux sont traduits ; certains messages métier ajoutés restent en français si aucune traduction n’est définie. La modification des quantités/créneaux d’une réservation passe par annulation avant le début du retrait puis nouvelle demande. Aucun avis donneur-sur-bénéficiaire n’a été ajouté : ce rôle n’en disposait pas dans l’existant. Les fichiers remplacés peuvent rester sur disque pour éviter une suppression prématurée ; prévoir une politique de conservation avant publication. Les données légales, l’équipe et les contacts de production restent à compléter comme dans le projet initial.
+## Documentation technique et MLD
 
-Sauvegarde Git initiale : `0c49170`. La liste des fichiers ajoutés/modifiés et le bilan sont dans [docs/IMPLEMENTATION.md](docs/IMPLEMENTATION.md).
+- [Rapport technique complet en PDF](docs/rapport/FoodShare_Rapport_Technique_Complet.pdf) : architecture, pages, fonctions PHP/JavaScript, flux, sécurité, dictionnaire SQL et limites observées.
+- [MLD et correspondances natives](docs/MLD.md) : **23 tables, 27 clés étrangères et 14 vues** dans le schéma documenté.
+- MLD général : [SVG](docs/rapport/FoodShare_MLD.svg), [PNG](docs/rapport/FoodShare_MLD.png) ; vues détaillées [comptes](docs/rapport/FoodShare_MLD_comptes.svg), [annonces](docs/rapport/FoodShare_MLD_annonces.svg), [réservations](docs/rapport/FoodShare_MLD_reservations.svg) et [extensions](docs/rapport/FoodShare_MLD_extensions.svg).
+- [Bilan d’implémentation](docs/IMPLEMENTATION.md), [diagnostic MySQL](docs/MYSQL-REPAIR.md), [tests historiques](docs/TESTS.md) et [refonte Donneur/Bénéficiaire](docs/UI-REFRESH.md).
+- [Fonctions PHP personnalisées](#fonctions-php-personnalisées-développées-par-notre-équipe), documentées ci-dessous.
+
+Le rapport technique est une analyse datée du code et du schéma : consulter les sources actuelles pour les évolutions postérieures, notamment la présentation de l’espace Admin.
+
+## Limites connues
+
+Les quantités saisies sont entières, y compris pour les kg. Les tuiles de carte nécessitent Internet ; la recherche par ville et la saisie manuelle restent disponibles. Les particuliers ne disposent pas d’une localisation GPS publique précise. Le retrait utilise un code texte, sans scanner QR.
+
+Certains messages métier restent en français. Modifier la quantité ou le créneau d’une réservation nécessite son annulation avant le retrait, puis une nouvelle demande. Il n’existe pas d’avis donneur-sur-bénéficiaire. Le rapport technique relève également des défauts préexistants, dont la requête d’enregistrement des vues d’annonces ; la publication Git ne corrige pas ces traitements.
+
+Les fichiers téléversés remplacés peuvent rester sur disque ; définir une conservation adaptée avant un déploiement avec de vraies données. Compléter les informations légales et les contacts propres à l’installation. L’envoi d’e-mails et la géolocalisation sur appareil physique nécessitent une validation dans l’environnement cible.
 
 ## Références des bibliothèques
 
@@ -143,6 +220,9 @@ Sauvegarde Git initiale : `0c49170`. La liste des fichiers ajoutés/modifiés et
 ## Fonctions PHP personnalisées développées par notre équipe
 
 Cette section est produite par `php database/document-functions.php` à partir des signatures et appels réels, avec les explications métier ci-dessous. Les exemples emploient les variables du module appelant ; aucun secret n’est fourni. Les fonctions utilisent des primitives PHP sûres et ajoutent validation, autorisation, transactions et traitement métier ; aucun algorithme cryptographique artisanal.
+
+Cette documentation conserve ses signatures et exemples historiques. Dans certaines listes intitulées « fonctions PHP natives », les noms COUNT, DATE, DATE_FORMAT ou autres expressions en capitales désignent des fonctions SQL ; les appels PDO sont des méthodes. La vue fs_user_profiles ne stocke pas de profil séparé. Le rapport technique distingue ces catégories et précise les limites relevées dans le code.
+
 <!-- generated-functions -->
 
 ### fsDb()
@@ -357,7 +437,7 @@ Cette section est produite par `php database/document-functions.php` à partir d
 
 **Fichier :** [includes/auth.php](includes/auth.php) · ligne 33.
 
-**Objectif :** Créer un compte et son profil personnel.
+**Objectif :** Créer un compte utilisateur dans la table users.
 
 **Paramètres :** array $data
 
@@ -367,7 +447,7 @@ Cette section est produite par `php database/document-functions.php` à partir d
 
 1. Valider identité, ville, téléphone, rôle et consentement.
 2. Valider puis hacher le mot de passe.
-3. Insérer compte et profil dans une transaction.
+3. Insérer le compte dans users dans une transaction, puis relire son identité via fs_users.
 
 **Fonctions PHP natives :** `filter_var()`, `in_array()`, `is_string()`, `preg_match()`, `strtolower()`.
 

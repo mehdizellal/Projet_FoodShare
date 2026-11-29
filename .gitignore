@@ -19,3 +19,17 @@ Thumbs.db
 .env.*
 !.env.example
 /tests/screenshots/members-failure.png
+# Publication publique : dependances restaurables et fichiers locaux.
+/node_modules/
+*.tmp
+*.bak
+*.orig
+*.rej
+*.swp
+*.swo
+*.pid
+.phpunit.result.cache
+/.phpunit.cache/
+
+# Intermediaires de generation du rapport ; PDF, HTML et MLD restent publies.
+/docs/rapport/_build/
